@@ -73,6 +73,9 @@ def record(name, slot):
         for _ in range(60):
             try: urllib.request.urlopen(f"http://127.0.0.1:{metrics}/actuator/health", timeout=2); break
             except Exception: time.sleep(.5)
+        # Warm up before taking traffic, as a careful release does. A cold start causes timeouts that have nothing to do with the failure.
+        with ThreadPoolExecutor(4) as warm:
+            for i in range(160): warm.submit(lambda: urllib.request.urlopen(base + "/products/search?q=none", timeout=8).read())
         return p, t
 
     def call():
@@ -93,6 +96,7 @@ def record(name, slot):
         samples.append((time.time(), time.time() - t, ok))
 
     def visitor(i):
+        time.sleep(i % 30 / 15)   # arrive one after another
         while not stop.is_set():
             if paused.is_set() or i >= 30 * load[0]: time.sleep(.1); continue
             call(); time.sleep(.35 * rnd.random() if load[0] == 1 else .05)
@@ -102,7 +106,8 @@ def record(name, slot):
         except Exception: return None
 
     process, reader = start(False)
-    call(); lines.clear(); samples.clear()
+    for _ in range(40): call()   # a few of every kind of request
+    time.sleep(1); lines.clear(); samples.clear()
     begin, series = time.time(), {}
     def watch():
         n = 0
@@ -145,11 +150,12 @@ def record(name, slot):
     for t, line in lines:
         if t > end: break
         if re.match(r"\d\d:\d\d:\d\d\.\d{3} ", line) or not groups: groups.append([line])
-        elif len(groups[-1]) < 14 and line.strip(): groups[-1].append(line)
+        elif len(groups[-1]) < 40 and line.strip(): groups[-1].append(line)
     seen, log = {}, []
     for g in groups:
-        kind = re.sub(r"\[[^\]]*\]|\d+|by \w+|pay_\w+", "#", g[0][13:]); n = seen[kind] = seen.get(kind, 0) + 1
-        if n <= 6 or n % (40 if " INFO " in g[0] else 25) == 0: log += g if n <= 2 else g[:1]
+        about = [l for l in g if not l[:1].isspace()]   # the message and its exceptions, without the "at ..." lines
+        kind = re.sub(r"\[[^\]]*\]|@[0-9a-f]+|\d+|by \w+|pay_\w+", "#", "\n".join(about)[13:]); n = seen[kind] = seen.get(kind, 0) + 1
+        if n <= 6 or n % (40 if " INFO " in g[0] else 25) == 0: log += g if n <= 2 else about
     # Numbers that only exist because of the recording set-up are replaced by what a real one would show.
     clean = lambda s: s.replace(f"localhost:{pay + 1000}", "payments.internal:8128").replace(f"localhost:{pay}", "payments.internal:8182").replace("localhost:55440", "db.internal:5432").replace(db, "shop").replace(str(port), "8080")
     rnd2 = random.Random(name + "changes")
