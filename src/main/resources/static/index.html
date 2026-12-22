@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Faultline: find out why it broke</title>
+  <meta name="description" content="Faultline reads the logs, metrics and recent changes of a broken app, names the likely cause, and shows the lines that prove it.">
+  <meta name="theme-color" content="#1B1E4B">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="#/"><img src="/favicon.svg" alt="" width="30" height="30">Faultline</a>
+    <nav aria-label="Main">
+      <a href="#/">Incidents</a>
+      <a href="#/how">How it works</a>
+      <a href="#/new">Try your own log</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1"><p class="wait">Loading the recordings…</p></main>
+  <footer class="bottom">
+    <p>The shop and its customers are made up. The failures are real: I broke a small Spring Boot shop 20 times and recorded what happened.</p>
+    <p><a href="https://github.com/harg-15/faultline">Code on GitHub</a></p>
+  </footer>
+  <div id="live" class="sr" aria-live="polite"></div>
+  <noscript><p class="wait">This page needs JavaScript.</p></noscript>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
