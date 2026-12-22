@@ -2,7 +2,7 @@
  "id": "recursion",
  "title": "Category pages fail",
  "symptom": "Opening a category shows an error page.",
- "failureStartsAtSecond": 30,
+ "failureStartsAtSecond": 34,
  "releasedDuringIncident": true,
  "changes": [
   {
@@ -40,165 +40,157 @@
   "open_requests": [
    [
     3,
-    13
+    17
    ],
    [
     6,
-    13
+    17
    ],
    [
     9,
-    11
+    15
    ],
    [
     12,
-    11
+    10
    ],
    [
     15,
-    12
+    15
    ],
    [
     18,
-    18
-   ],
-   [
-    30,
-    5
-   ],
-   [
-    33,
-    22
+    15
    ],
    [
     36,
-    28
+    11
    ],
    [
     39,
-    29
+    17
    ],
    [
     42,
-    23
+    10
    ],
    [
     45,
-    24
+    11
    ],
    [
     48,
-    23
+    6
    ],
    [
     51,
-    27
+    13
    ],
    [
     54,
-    26
+    10
    ],
    [
     57,
-    23
+    12
    ],
    [
     60,
-    23
+    9
    ],
    [
     63,
-    23
+    18
    ],
    [
     66,
-    27
+    9
    ],
    [
     69,
-    27
+    13
+   ],
+   [
+    72,
+    7
    ]
   ],
   "heap_used_mb": [
    [
     3,
-    30.9
+    38.4
    ],
    [
     6,
-    36.5
+    35.1
    ],
    [
     9,
-    39.1
+    39.5
    ],
    [
     12,
-    26.4
+    32.0
    ],
    [
     15,
-    28.7
+    39.6
    ],
    [
     18,
-    29.2
-   ],
-   [
-    30,
-    27.7
-   ],
-   [
-    33,
-    31.9
+    33.4
    ],
    [
     36,
-    46.4
+    30.0
    ],
    [
     39,
-    60.9
+    37.1
    ],
    [
     42,
-    73.5
+    27.2
    ],
    [
     45,
-    99.3
+    28.6
    ],
    [
     48,
-    62.6
+    37.8
    ],
    [
     51,
-    82.9
+    39.3
    ],
    [
     54,
-    104.9
+    43.6
    ],
    [
     57,
-    124.6
+    30.9
    ],
    [
     60,
-    132.8
+    36.8
    ],
    [
     63,
-    122.6
+    35.0
    ],
    [
     66,
-    88.2
+    28.9
    ],
    [
     69,
-    135.5
+    41.9
+   ],
+   [
+    72,
+    44.2
    ]
   ],
   "heap_max_mb": [
@@ -227,14 +219,6 @@
     164.4
    ],
    [
-    30,
-    164.4
-   ],
-   [
-    33,
-    164.4
-   ],
-   [
     36,
     164.4
    ],
@@ -281,20 +265,24 @@
    [
     69,
     164.4
+   ],
+   [
+    72,
+    164.4
    ]
   ],
   "db_connections_active": [
    [
     3,
-    6.0
+    9.0
    ],
    [
     6,
-    5.0
+    4.0
    ],
    [
     9,
-    5.0
+    4.0
    ],
    [
     12,
@@ -302,39 +290,31 @@
    ],
    [
     15,
-    7.0
+    10.0
    ],
    [
     18,
-    10.0
-   ],
-   [
-    30,
-    0.0
-   ],
-   [
-    33,
-    10.0
+    8.0
    ],
    [
     36,
-    9.0
+    6.0
    ],
    [
     39,
-    10.0
+    9.0
    ],
    [
     42,
-    10.0
+    4.0
    ],
    [
     45,
-    9.0
+    5.0
    ],
    [
     48,
-    9.0
+    1.0
    ],
    [
     51,
@@ -342,7 +322,7 @@
    ],
    [
     54,
-    10.0
+    5.0
    ],
    [
     57,
@@ -350,7 +330,7 @@
    ],
    [
     60,
-    10.0
+    6.0
    ],
    [
     63,
@@ -358,11 +338,15 @@
    ],
    [
     66,
-    10.0
+    8.0
    ],
    [
     69,
-    10.0
+    9.0
+   ],
+   [
+    72,
+    4.0
    ]
   ],
   "db_connections_waiting": [
@@ -384,67 +368,63 @@
    ],
    [
     15,
-    0.0
+    1.0
    ],
    [
     18,
-    6.0
-   ],
-   [
-    30,
-    30.0
-   ],
-   [
-    33,
-    9.0
+    0.0
    ],
    [
     36,
-    16.0
+    0.0
    ],
    [
     39,
-    21.0
+    0.0
    ],
    [
     42,
-    35.0
+    0.0
    ],
    [
     45,
-    19.0
+    0.0
    ],
    [
     48,
-    15.0
+    0.0
    ],
    [
     51,
-    23.0
+    0.0
    ],
    [
     54,
-    28.0
+    0.0
    ],
    [
     57,
-    31.0
+    0.0
    ],
    [
     60,
-    36.0
+    0.0
    ],
    [
     63,
-    19.0
+    3.0
    ],
    [
     66,
-    23.0
+    0.0
    ],
    [
     69,
-    27.0
+    0.0
+   ],
+   [
+    72,
+    0.0
    ]
   ],
   "db_connections_max": [
@@ -473,14 +453,6 @@
     10.0
    ],
    [
-    30,
-    10.0
-   ],
-   [
-    33,
-    10.0
-   ],
-   [
     36,
     10.0
    ],
@@ -526,89 +498,89 @@
    ],
    [
     69,
+    10.0
+   ],
+   [
+    72,
     10.0
    ]
   ],
   "web_threads_busy": [
    [
     3,
-    9.0
-   ],
-   [
-    6,
-    14.0
-   ],
-   [
-    9,
-    8.0
-   ],
-   [
-    12,
-    13.0
-   ],
-   [
-    15,
     11.0
    ],
    [
+    6,
+    12.0
+   ],
+   [
+    9,
+    9.0
+   ],
+   [
+    12,
+    9.0
+   ],
+   [
+    15,
+    12.0
+   ],
+   [
     18,
-    18.0
-   ],
-   [
-    30,
-    30.0
-   ],
-   [
-    33,
-    21.0
+    12.0
    ],
    [
     36,
-    27.0
+    7.0
    ],
    [
     39,
-    33.0
+    14.0
    ],
    [
     42,
-    48.0
+    10.0
    ],
    [
     45,
-    31.0
+    10.0
    ],
    [
     48,
-    25.0
+    5.0
    ],
    [
     51,
-    34.0
+    16.0
    ],
    [
     54,
-    39.0
+    12.0
    ],
    [
     57,
-    42.0
+    12.0
    ],
    [
     60,
-    50.0
+    10.0
    ],
    [
     63,
-    34.0
+    18.0
    ],
    [
     66,
-    37.0
+    13.0
    ],
    [
     69,
-    38.0
+    16.0
+   ],
+   [
+    72,
+    7.0
    ]
   ],
   "web_threads_max": [
@@ -637,14 +609,6 @@
     60.0
    ],
    [
-    30,
-    60.0
-   ],
-   [
-    33,
-    60.0
-   ],
-   [
     36,
     60.0
    ],
@@ -690,173 +654,169 @@
    ],
    [
     69,
+    60.0
+   ],
+   [
+    72,
     60.0
    ]
   ],
   "cpu_percent": [
    [
     3,
-    96.2
+    78.0
    ],
    [
     6,
-    73.2
+    81.8
    ],
    [
     9,
-    38.0
+    66.9
    ],
    [
     12,
-    40.7
+    58.1
    ],
    [
     15,
-    37.5
+    64.2
    ],
    [
     18,
-    43.8
-   ],
-   [
-    30,
-    95.9
-   ],
-   [
-    33,
-    100.0
+    60.9
    ],
    [
     36,
-    98.5
+    91.6
    ],
    [
     39,
-    100.0
+    83.5
    ],
    [
     42,
-    99.8
+    74.1
    ],
    [
     45,
-    98.3
+    58.9
    ],
    [
     48,
-    100.0
+    61.4
    ],
    [
     51,
-    99.1
+    54.3
    ],
    [
     54,
-    94.5
+    56.3
    ],
    [
     57,
-    98.7
+    46.8
    ],
    [
     60,
-    99.8
+    49.3
    ],
    [
     63,
-    91.8
+    40.0
    ],
    [
     66,
-    92.8
+    41.1
    ],
    [
     69,
-    98.7
+    43.7
+   ],
+   [
+    72,
+    48.3
    ]
   ],
   "requests_per_second": [
    [
     3,
-    77.0
+    68.0
    ],
    [
     6,
-    102.0
+    84.7
    ],
    [
     9,
-    103.0
+    89.3
    ],
    [
     12,
-    110.0
+    89.0
    ],
    [
     15,
-    103.0
+    103.3
    ],
    [
     18,
-    91.0
-   ],
-   [
-    33,
-    40.7
-   ],
-   [
-    36,
-    24.3
+    89.7
    ],
    [
     39,
-    6.7
+    81.7
    ],
    [
     42,
-    24.3
+    99.0
    ],
    [
     45,
-    28.7
+    99.3
    ],
    [
     48,
-    35.3
+    102.0
    ],
    [
     51,
-    26.7
+    98.7
    ],
    [
     54,
-    19.7
+    98.0
    ],
    [
     57,
-    22.0
+    95.0
    ],
    [
     60,
-    34.3
+    108.0
    ],
    [
     63,
-    46.7
+    100.7
    ],
    [
     66,
-    24.7
+    108.7
    ],
    [
     69,
-    15.3
+    79.0
+   ],
+   [
+    72,
+    99.0
    ]
   ],
   "error_rate_percent": [
    [
     3,
-    0.9
+    0.0
    ],
    [
     6,
@@ -879,277 +839,178 @@
     0.0
    ],
    [
-    33,
-    11.5
-   ],
-   [
-    36,
-    0.0
-   ],
-   [
     39,
-    10.0
-   ],
-   [
-    42,
-    26.0
-   ],
-   [
-    45,
-    12.8
-   ],
-   [
-    48,
-    8.5
-   ],
-   [
-    51,
-    7.5
-   ],
-   [
-    54,
-    15.3
-   ],
-   [
-    57,
-    15.2
-   ],
-   [
-    60,
-    10.7
-   ],
-   [
-    63,
     11.4
    ],
    [
+    42,
+    14.1
+   ],
+   [
+    45,
+    10.1
+   ],
+   [
+    48,
+    14.7
+   ],
+   [
+    51,
+    10.5
+   ],
+   [
+    54,
+    12.9
+   ],
+   [
+    57,
+    13.3
+   ],
+   [
+    60,
+    11.7
+   ],
+   [
+    63,
+    7.9
+   ],
+   [
     66,
-    4.1
+    14.4
    ],
    [
     69,
-    10.9
+    11.4
+   ],
+   [
+    72,
+    11.4
    ]
   ],
   "response_time_p95_ms": [
    [
     3,
-    859.5
+    391.1
    ],
    [
     6,
-    337.7
+    504.7
    ],
    [
     9,
-    332.1
+    412.6
    ],
    [
     12,
-    278.9
+    457.0
    ],
    [
     15,
-    407.3
+    329.3
    ],
    [
     18,
-    488.2
-   ],
-   [
-    33,
-    847.3
-   ],
-   [
-    36,
-    501.0
+    457.9
    ],
    [
     39,
-    8011.8
+    603.7
    ],
    [
     42,
-    8010.1
+    436.9
    ],
    [
     45,
-    8007.8
+    402.1
    ],
    [
     48,
-    3989.1
+    387.1
    ],
    [
     51,
-    8008.2
+    372.0
    ],
    [
     54,
-    8010.3
+    407.7
    ],
    [
     57,
-    8010.8
+    402.9
    ],
    [
     60,
-    8009.3
+    309.3
    ],
    [
     63,
-    5143.9
+    363.2
    ],
    [
     66,
-    624.4
+    384.8
    ],
    [
     69,
-    8008.2
+    520.4
+   ],
+   [
+    72,
+    409.7
    ]
   ]
  },
  "log": [
-  "16:46:24.636 WARN  [http-nio-8080-exec-2] ShopController - GET /categories/77/path not found",
-  "16:46:24.784 WARN  [http-nio-8080-exec-21] ShopController - GET /categories/77/path not found",
-  "16:46:24.818 WARN  [http-nio-8080-exec-4] ShopController - GET /categories/77/path not found",
-  "16:46:25.418 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5007 placed by vikram, total 547, payment pay_113998",
-  "16:46:25.420 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-5006 placed by zoya, total 105, payment pay_401422",
-  "16:46:25.422 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-5009 placed by neel, total 98, payment pay_160748",
-  "16:46:25.422 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5018 placed by asha, total 134, payment pay_814109",
-  "16:46:25.422 INFO  [http-nio-8080-exec-27] OrderService - Order ORD-5003 placed by ishaan, total 115, payment pay_996119",
-  "16:46:25.422 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5005 placed by zoya, total 287, payment pay_339082",
-  "16:46:25.434 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
-  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:396)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:480)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:490)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:522)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:528)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=6, active=6, idle=0, waiting=10)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
-  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
-  "16:46:25.585 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:396)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:480)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:490)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:522)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:528)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 501ms (total=7, active=7, idle=0, waiting=10)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
-  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
-  "16:46:25.588 WARN  [http-nio-8080-exec-2] CatalogService - Slow query took 505 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:46:25.653 INFO  [http-nio-8080-exec-8] ReportService - Report for day 7 rendered",
-  "16:46:25.885 WARN  [http-nio-8080-exec-23] ShopController - GET /categories/77/path not found",
-  "16:46:26.038 INFO  [http-nio-8080-exec-18] ReportService - Report for day 20 rendered",
-  "16:46:26.200 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5045 placed by neel, total 226, payment pay_028649",
-  "16:46:26.547 WARN  [http-nio-8080-exec-26] ShopController - GET /categories/77/path not found",
-  "16:46:26.982 WARN  [http-nio-8080-exec-8] ShopController - GET /categories/77/path not found",
-  "16:46:27.097 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-5085 placed by zoya, total 256, payment pay_288534",
-  "16:46:27.593 INFO  [http-nio-8080-exec-26] ReportService - Report for day 28 rendered",
-  "16:46:27.915 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5118 placed by ishaan, total 372, payment pay_049588",
-  "16:46:28.483 INFO  [http-nio-8080-exec-22] ReportService - Report for day 27 rendered",
-  "16:46:28.690 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5162 placed by neel, total 220, payment pay_481607",
-  "16:46:29.064 INFO  [http-nio-8080-exec-16] ReportService - Report for day 8 rendered",
-  "16:46:29.276 INFO  [http-nio-8080-exec-22] ReportService - Report for day 8 rendered",
-  "16:46:29.452 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5201 placed by tara, total 158, payment pay_704903",
-  "16:46:30.242 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5248 placed by neel, total 106, payment pay_370792",
-  "16:46:30.981 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5272 placed by ishaan, total 794, payment pay_040071",
-  "16:46:31.660 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5320 placed by vikram, total 269, payment pay_850549",
-  "16:46:32.426 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-5364 placed by zoya, total 117, payment pay_856581",
-  "16:46:33.108 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-5403 placed by zoya, total 129, payment pay_579848",
-  "16:46:33.845 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5443 placed by asha, total 276, payment pay_229542",
-  "16:46:34.617 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5485 placed by ishaan, total 133, payment pay_145852",
-  "16:46:35.317 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5519 placed by ishaan, total 267, payment pay_099809",
-  "16:46:36.062 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5562 placed by neel, total 124, payment pay_367893",
-  "16:46:36.752 INFO  [http-nio-8080-exec-27] OrderService - Order ORD-5595 placed by zoya, total 804, payment pay_753504",
-  "16:46:37.706 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-5646 placed by asha, total 263, payment pay_805067",
-  "16:46:38.477 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5676 placed by asha, total 757, payment pay_742406",
-  "16:46:39.238 WARN  [http-nio-8080-exec-7] ShopController - GET /categories/77/path not found",
-  "16:46:39.241 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5721 placed by asha, total 279, payment pay_172013",
-  "16:46:40.269 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5737 placed by ishaan, total 619, payment pay_449889",
-  "16:46:40.956 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5800 placed by tara, total 283, payment pay_870392",
-  "16:46:41.827 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5849 placed by zoya, total 131, payment pay_573539",
-  "16:46:42.941 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-5861 placed by neel, total 406, payment pay_005288",
-  "16:46:43.765 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-5920 placed by vikram, total 789, payment pay_371875",
-  "16:46:44.479 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-5966 placed by asha, total 266, payment pay_546190",
-  "16:46:45.363 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...",
-  "16:46:45.375 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.",
-  "16:46:47.760 INFO  [main] ShopApplication - Starting ShopApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/shop.jar started by root in /)",
-  "16:46:47.767 INFO  [main] ShopApplication - No active profile set, falling back to 1 default profile: \"default\"",
-  "16:46:53.850 INFO  [main] ShopApplication - Started ShopApplication in 7.041 seconds (process running for 7.944)",
-  "16:46:54.686 INFO  [http-nio-8080-exec-7] HikariDataSource - HikariPool-1 - Starting...",
-  "16:46:54.786 INFO  [http-nio-8080-exec-7] HikariDataSource - HikariPool-1 - Start completed.",
-  "16:46:55.260 WARN  [http-nio-8080-exec-22] CatalogService - Slow query took 567 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:46:55.263 WARN  [http-nio-8080-exec-30] CatalogService - Slow query took 568 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:46:55.265 WARN  [http-nio-8080-exec-7] CatalogService - Slow query took 623 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:46:55.277 WARN  [http-nio-8080-exec-27] CatalogService - Slow query took 584 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:46:55.278 WARN  [http-nio-8080-exec-25] CatalogService - Slow query took 586 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:46:55.376 ERROR [http-nio-8080-exec-17] ShopController - GET /products/search failed with 500",
-  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:721)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:798)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForList(JdbcTemplate.java:937)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 501ms (total=1, active=1, idle=0, waiting=12)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
-  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
-  "16:46:55.384 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
-  "16:46:55.347 ERROR [http-nio-8080-exec-6] ShopController - GET /products/search failed with 500",
-  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:721)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:798)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForList(JdbcTemplate.java:937)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 501ms (total=1, active=0, idle=0, waiting=14)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
-  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
-  "16:46:55.384 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
-  "16:46:55.348 ERROR [http-nio-8080-exec-13] ShopController - GET /products/search failed with 500",
-  "16:46:55.376 ERROR [http-nio-8080-exec-1] ShopController - GET /products/search failed with 500",
-  "16:46:55.375 ERROR [http-nio-8080-exec-18] ShopController - GET /categories/3/path failed with 500",
-  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:721)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:882)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForMap(JdbcTemplate.java:911)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 501ms (total=1, active=1, idle=0, waiting=12)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
-  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
-  "16:46:55.375 ERROR [http-nio-8080-exec-4] ShopController - GET /products/search failed with 500",
-  "16:46:55.386 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:46:55.376 ERROR [http-nio-8080-exec-15] ShopController - GET /products/search failed with 500",
-  "16:46:55.384 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
-  "16:46:56.241 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-6003 placed by tara, total 96, payment pay_286726",
-  "16:46:57.776 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-6039 placed by zoya, total 830, payment pay_877996",
-  "16:47:00.741 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-6080 placed by zoya, total 469, payment pay_477346",
-  "16:47:06.340 INFO  [http-nio-8080-exec-43] OrderService - Order ORD-6121 placed by zoya, total 252, payment pay_950900",
-  "16:47:07.795 ERROR [http-nio-8080-exec-20] ShopController - GET /categories/5/path failed with 500",
+  "17:31:00.670 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5026 placed by neel, total 120, payment pay_882792",
+  "17:31:00.709 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5025 placed by tara, total 520, payment pay_751131",
+  "17:31:00.740 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5027 placed by neel, total 144, payment pay_703915",
+  "17:31:00.857 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5028 placed by ishaan, total 239, payment pay_855725",
+  "17:31:00.978 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5029 placed by asha, total 856, payment pay_411339",
+  "17:31:00.984 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5031 placed by ishaan, total 137, payment pay_646350",
+  "17:31:01.198 WARN  [http-nio-8080-exec-9] ShopController - GET /categories/77/path not found",
+  "17:31:01.297 WARN  [http-nio-8080-exec-6] ShopController - GET /categories/77/path not found",
+  "17:31:01.434 INFO  [http-nio-8080-exec-9] ReportService - Report for day 2 rendered",
+  "17:31:02.258 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5067 placed by zoya, total 130, payment pay_953666",
+  "17:31:02.618 WARN  [http-nio-8080-exec-5] ShopController - GET /categories/77/path not found",
+  "17:31:02.774 WARN  [http-nio-8080-exec-6] ShopController - GET /categories/77/path not found",
+  "17:31:02.858 INFO  [http-nio-8080-exec-17] ReportService - Report for day 22 rendered",
+  "17:31:03.084 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5107 placed by zoya, total 224, payment pay_755484",
+  "17:31:03.144 WARN  [http-nio-8080-exec-7] ShopController - GET /categories/77/path not found",
+  "17:31:03.965 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5152 placed by neel, total 140, payment pay_484182",
+  "17:31:04.132 INFO  [http-nio-8080-exec-8] ReportService - Report for day 28 rendered",
+  "17:31:04.418 INFO  [http-nio-8080-exec-15] ReportService - Report for day 25 rendered",
+  "17:31:04.787 INFO  [http-nio-8080-exec-19] ReportService - Report for day 22 rendered",
+  "17:31:04.925 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5175 placed by neel, total 766, payment pay_032350",
+  "17:31:05.213 INFO  [http-nio-8080-exec-12] ReportService - Report for day 17 rendered",
+  "17:31:05.998 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5223 placed by vikram, total 114, payment pay_309695",
+  "17:31:06.471 WARN  [http-nio-8080-exec-17] ShopController - GET /categories/77/path not found",
+  "17:31:06.946 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5257 placed by tara, total 479, payment pay_885123",
+  "17:31:07.783 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5308 placed by asha, total 250, payment pay_738183",
+  "17:31:08.808 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-5350 placed by tara, total 217, payment pay_141424",
+  "17:31:09.706 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5386 placed by asha, total 242, payment pay_863334",
+  "17:31:10.810 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5422 placed by ishaan, total 796, payment pay_893584",
+  "17:31:11.692 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5455 placed by zoya, total 509, payment pay_200366",
+  "17:31:12.508 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5511 placed by tara, total 242, payment pay_793804",
+  "17:31:13.321 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-5546 placed by ishaan, total 112, payment pay_565806",
+  "17:31:14.089 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5582 placed by asha, total 425, payment pay_849600",
+  "17:31:14.846 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5628 placed by ishaan, total 150, payment pay_919474",
+  "17:31:15.778 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-5658 placed by vikram, total 755, payment pay_307695",
+  "17:31:16.600 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5701 placed by neel, total 595, payment pay_039761",
+  "17:31:17.444 WARN  [http-nio-8080-exec-3] ShopController - GET /categories/77/path not found",
+  "17:31:17.697 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5747 placed by vikram, total 134, payment pay_940566",
+  "17:31:18.577 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5787 placed by tara, total 232, payment pay_071801",
+  "17:31:19.376 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5829 placed by neel, total 147, payment pay_704761",
+  "17:31:20.205 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5855 placed by tara, total 817, payment pay_486046",
+  "17:31:21.335 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...",
+  "17:31:21.342 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.",
+  "17:31:26.529 INFO  [main] ShopApplication - Starting ShopApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/shop.jar started by root in /)",
+  "17:31:26.543 INFO  [main] ShopApplication - No active profile set, falling back to 1 default profile: \"default\"",
+  "17:31:32.526 INFO  [main] ShopApplication - Started ShopApplication in 7.882 seconds (process running for 9.929)",
+  "17:31:33.215 INFO  [http-nio-8080-exec-4] HikariDataSource - HikariPool-1 - Starting...",
+  "17:31:33.240 INFO  [http-nio-8080-exec-4] HikariDataSource - HikariPool-1 - Start completed.",
+  "17:31:34.337 ERROR [http-nio-8080-exec-7] ShopController - GET /categories/3/path failed with 500",
   "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
   "\tat org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:967)",
   "\tat org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:855)",
@@ -1158,253 +1019,145 @@
   "\tat jakarta.servlet.http.HttpServlet.service(HttpServlet.java:637)",
   "\tat org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:861)",
   "Caused by: java.lang.StackOverflowError",
-  "\tat java.base/java.lang.invoke.VarHandleInts$FieldInstanceReadWrite.getAndBitwiseOr(Unknown Source)",
-  "\tat java.base/java.net.Socket.getAndBitwiseOrState(Unknown Source)",
-  "\tat java.base/java.net.Socket.close(Unknown Source)",
-  "\tat org.postgresql.core.QueryExecutorCloseAction.abort(QueryExecutorCloseAction.java:50)",
-  "\tat org.postgresql.core.QueryExecutorBase.abort(QueryExecutorBase.java:163)",
-  "16:47:07.799 WARN  [http-nio-8080-exec-25] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@753d2b48 marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:07.887 WARN  [http-nio-8080-exec-36] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@1ca756e5 marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:07.887 ERROR [http-nio-8080-exec-14] ShopController - GET /categories/2/path failed with 500",
-  "16:47:07.888 ERROR [http-nio-8080-exec-25] ShopController - GET /categories/5/path failed with 500",
-  "16:47:07.889 ERROR [http-nio-8080-exec-36] ShopController - GET /categories/2/path failed with 500",
-  "16:47:08.045 WARN  [http-nio-8080-exec-1] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@1c745a14 marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:08.078 ERROR [http-nio-8080-exec-28] ShopController - GET /categories/2/path failed with 500",
-  "16:47:08.101 WARN  [http-nio-8080-exec-4] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@6bc2c7c2 marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:08.290 WARN  [http-nio-8080-exec-2] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@616dfbcd marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:08.382 WARN  [http-nio-8080-exec-29] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@5e14bb43 marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:08.539 WARN  [http-nio-8080-exec-10] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@6cd07fc4 marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:08.545 WARN  [http-nio-8080-exec-9] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@5f2e1957 marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:08.688 WARN  [http-nio-8080-exec-41] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@56efab0d marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:08.781 WARN  [http-nio-8080-exec-40] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@761a4f3c marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:08.896 WARN  [http-nio-8080-exec-39] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@6e30412d marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:09.243 WARN  [http-nio-8080-exec-17] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@57362d24 marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:09.278 ERROR [http-nio-8080-exec-17] ShopController - GET /categories/3/path failed with 500",
-  "16:47:09.502 WARN  [http-nio-8080-exec-11] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@bf1b4c8 marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:09.848 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-6162 placed by zoya, total 103, payment pay_943972",
-  "16:47:10.381 WARN  [http-nio-8080-exec-50] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@239ec8b8 marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:10.502 WARN  [http-nio-8080-exec-22] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@2c47971 marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:10.578 WARN  [http-nio-8080-exec-37] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@530adbc8 marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:11.556 WARN  [http-nio-8080-exec-48] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@6bd575a marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:12.258 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-6202 placed by ishaan, total 116, payment pay_162778",
-  "16:47:12.257 WARN  [http-nio-8080-exec-1] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@bd86892 marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:12.358 WARN  [http-nio-8080-exec-17] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@2c14dfcf marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:15.241 INFO  [http-nio-8080-exec-39] OrderService - Order ORD-6241 placed by ishaan, total 132, payment pay_146652",
-  "16:47:16.602 WARN  [http-nio-8080-exec-41] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@19e0b22e marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.createStatement(PgConnection.java:1917)",
-  "\tat org.postgresql.jdbc.PgConnection.createStatement(PgConnection.java:571)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.createStatement(ProxyConnection.java:285)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.createStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:399)",
-  "16:47:16.641 WARN  [http-nio-8080-exec-45] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@933f0d7 marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:20.040 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-6281 placed by zoya, total 154, payment pay_676101",
-  "16:47:20.595 WARN  [http-nio-8080-exec-38] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@1d8c66c9 marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:21.955 WARN  [http-nio-8080-exec-15] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@241f11f9 marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:22.853 INFO  [http-nio-8080-exec-40] OrderService - Order ORD-6323 placed by zoya, total 506, payment pay_620175",
-  "16:47:24.642 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-6360 placed by tara, total 298, payment pay_307837",
-  "16:47:24.780 INFO  [http-nio-8080-exec-39] ReportService - Report for day 4 rendered",
-  "16:47:24.956 WARN  [http-nio-8080-exec-16] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@7426a116 marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:24.958 ERROR [http-nio-8080-exec-16] ShopController - GET /categories/5/path failed with 500",
-  "16:47:25.186 WARN  [http-nio-8080-exec-40] ShopController - GET /categories/77/path not found",
-  "16:47:25.957 ERROR [http-nio-8080-exec-15] ShopController - GET /categories/3/path failed with 500",
-  "16:47:26.841 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-6401 placed by neel, total 551, payment pay_060528",
-  "16:47:27.416 WARN  [http-nio-8080-exec-8] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@2e234610 marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:28.590 WARN  [http-nio-8080-exec-37] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@1fdb5e8c marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:29.035 INFO  [http-nio-8080-exec-44] OrderService - Order ORD-6440 placed by vikram, total 368, payment pay_130590",
-  "16:47:29.585 WARN  [http-nio-8080-exec-13] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@2767ced7 marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:31.893 WARN  [http-nio-8080-exec-14] ProxyConnection - HikariPool-1 - Connection org.postgresql.jdbc.PgConnection@7f6b387c marked as broken because of SQLSTATE(08003), ErrorCode(0)",
-  "org.postgresql.util.PSQLException: This connection has been closed.",
-  "\tat org.postgresql.jdbc.PgConnection.checkClosed(PgConnection.java:1050)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:1924)",
-  "\tat org.postgresql.jdbc.PgConnection.prepareStatement(PgConnection.java:576)",
-  "\tat com.zaxxer.hikari.pool.ProxyConnection.prepareStatement(ProxyConnection.java:328)",
-  "\tat com.zaxxer.hikari.pool.HikariProxyConnection.prepareStatement(HikariProxyConnection.java)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate$SimplePreparedStatementCreator.createPreparedStatement(JdbcTemplate.java:1700)",
-  "16:47:33.077 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-6480 placed by zoya, total 499, payment pay_475517"
+  "\tat java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(Unknown Source)",
+  "\tat com.shop.CatalogService.path(CatalogService.java:40)",
+  "\tat com.shop.CatalogService.path(CatalogService.java:44)",
+  "\tat com.shop.CatalogService.path(CatalogService.java:44)",
+  "\tat com.shop.CatalogService.path(CatalogService.java:44)",
+  "\tat com.shop.CatalogService.path(CatalogService.java:44)",
+  "17:31:34.337 ERROR [http-nio-8080-exec-27] ShopController - GET /categories/5/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "\tat org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:967)",
+  "\tat org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:855)",
+  "\tat org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:990)",
+  "\tat org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:879)",
+  "\tat jakarta.servlet.http.HttpServlet.service(HttpServlet.java:637)",
+  "\tat org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:861)",
+  "Caused by: java.lang.StackOverflowError",
+  "\tat java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(Unknown Source)",
+  "\tat com.shop.CatalogService.path(CatalogService.java:40)",
+  "\tat com.shop.CatalogService.path(CatalogService.java:44)",
+  "\tat com.shop.CatalogService.path(CatalogService.java:44)",
+  "\tat com.shop.CatalogService.path(CatalogService.java:44)",
+  "\tat com.shop.CatalogService.path(CatalogService.java:44)",
+  "17:31:34.337 ERROR [http-nio-8080-exec-11] ShopController - GET /categories/5/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "Caused by: java.lang.StackOverflowError",
+  "17:31:34.415 ERROR [http-nio-8080-exec-21] ShopController - GET /categories/4/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "Caused by: java.lang.StackOverflowError",
+  "17:31:34.424 ERROR [http-nio-8080-exec-25] ShopController - GET /categories/3/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "Caused by: java.lang.StackOverflowError",
+  "17:31:34.524 ERROR [http-nio-8080-exec-6] ShopController - GET /categories/3/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "Caused by: java.lang.StackOverflowError",
+  "17:31:35.220 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5913 placed by vikram, total 110, payment pay_891274",
+  "17:31:35.919 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5949 placed by tara, total 274, payment pay_308264",
+  "17:31:36.447 ERROR [http-nio-8080-exec-1] ShopController - GET /categories/1/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "Caused by: java.lang.StackOverflowError",
+  "17:31:36.860 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-5991 placed by vikram, total 232, payment pay_049875",
+  "17:31:37.710 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-6026 placed by tara, total 271, payment pay_468780",
+  "17:31:38.830 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-6072 placed by neel, total 134, payment pay_451053",
+  "17:31:39.161 ERROR [http-nio-8080-exec-4] ShopController - GET /categories/4/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "Caused by: java.lang.StackOverflowError",
+  "17:31:39.720 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-6097 placed by zoya, total 781, payment pay_785055",
+  "17:31:40.518 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-6143 placed by zoya, total 510, payment pay_065732",
+  "17:31:41.148 ERROR [http-nio-8080-exec-24] ShopController - GET /categories/4/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "Caused by: java.lang.StackOverflowError",
+  "17:31:41.409 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-6186 placed by asha, total 222, payment pay_236795",
+  "17:31:42.055 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-6228 placed by zoya, total 267, payment pay_875563",
+  "17:31:42.909 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-6262 placed by zoya, total 757, payment pay_846873",
+  "17:31:42.961 ERROR [http-nio-8080-exec-27] ShopController - GET /categories/5/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "Caused by: java.lang.StackOverflowError",
+  "17:31:43.697 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-6306 placed by neel, total 492, payment pay_924866",
+  "17:31:44.424 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-6341 placed by ishaan, total 742, payment pay_166204",
+  "17:31:45.134 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-6389 placed by zoya, total 131, payment pay_973582",
+  "17:31:45.353 ERROR [http-nio-8080-exec-25] ShopController - GET /categories/3/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "Caused by: java.lang.StackOverflowError",
+  "17:31:45.942 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-6427 placed by zoya, total 135, payment pay_383576",
+  "17:31:46.287 WARN  [http-nio-8080-exec-8] ShopController - GET /categories/77/path not found",
+  "17:31:46.668 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-6468 placed by ishaan, total 253, payment pay_602333",
+  "17:31:47.156 ERROR [http-nio-8080-exec-8] ShopController - GET /categories/3/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "Caused by: java.lang.StackOverflowError",
+  "17:31:47.382 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-6505 placed by neel, total 524, payment pay_442412",
+  "17:31:48.324 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-6544 placed by asha, total 118, payment pay_970889",
+  "17:31:48.872 ERROR [http-nio-8080-exec-8] ShopController - GET /categories/5/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "Caused by: java.lang.StackOverflowError",
+  "17:31:49.006 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-6585 placed by ishaan, total 248, payment pay_981471",
+  "17:31:49.660 INFO  [http-nio-8080-exec-11] ReportService - Report for day 8 rendered",
+  "17:31:49.852 INFO  [http-nio-8080-exec-27] OrderService - Order ORD-6616 placed by asha, total 479, payment pay_165917",
+  "17:31:50.603 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-6664 placed by tara, total 874, payment pay_506751",
+  "17:31:50.790 ERROR [http-nio-8080-exec-11] ShopController - GET /categories/2/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "Caused by: java.lang.StackOverflowError",
+  "17:31:51.369 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-6702 placed by zoya, total 820, payment pay_568848",
+  "17:31:52.168 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-6743 placed by asha, total 818, payment pay_987954",
+  "17:31:52.910 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-6785 placed by tara, total 127, payment pay_088553",
+  "17:31:53.525 ERROR [http-nio-8080-exec-26] ShopController - GET /categories/4/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "Caused by: java.lang.StackOverflowError",
+  "17:31:53.872 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-6828 placed by tara, total 144, payment pay_032311",
+  "17:31:54.839 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-6865 placed by zoya, total 568, payment pay_721637",
+  "17:31:55.251 ERROR [http-nio-8080-exec-12] ShopController - GET /categories/5/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "Caused by: java.lang.StackOverflowError",
+  "17:31:55.638 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-6911 placed by zoya, total 131, payment pay_793374",
+  "17:31:56.412 INFO  [http-nio-8080-exec-27] OrderService - Order ORD-6946 placed by tara, total 127, payment pay_763207",
+  "17:31:57.145 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-6983 placed by tara, total 491, payment pay_343291",
+  "17:31:57.258 ERROR [http-nio-8080-exec-4] ShopController - GET /categories/5/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "Caused by: java.lang.StackOverflowError",
+  "17:31:57.965 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-7032 placed by ishaan, total 148, payment pay_739801",
+  "17:31:58.701 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-7068 placed by zoya, total 236, payment pay_016354",
+  "17:31:59.454 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-7109 placed by tara, total 129, payment pay_921727",
+  "17:31:59.711 ERROR [http-nio-8080-exec-24] ShopController - GET /categories/3/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "Caused by: java.lang.StackOverflowError",
+  "17:32:00.257 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-7139 placed by ishaan, total 676, payment pay_725952",
+  "17:32:00.918 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-7183 placed by neel, total 538, payment pay_377499",
+  "17:32:01.625 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-7215 placed by zoya, total 734, payment pay_167431",
+  "17:32:01.881 ERROR [http-nio-8080-exec-28] ShopController - GET /categories/3/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "Caused by: java.lang.StackOverflowError",
+  "17:32:02.468 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-7271 placed by asha, total 270, payment pay_837250",
+  "17:32:02.929 WARN  [http-nio-8080-exec-15] ShopController - GET /categories/77/path not found",
+  "17:32:03.250 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-7309 placed by tara, total 250, payment pay_705925",
+  "17:32:03.946 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-7341 placed by neel, total 201, payment pay_342666",
+  "17:32:04.174 ERROR [http-nio-8080-exec-11] ShopController - GET /categories/5/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "Caused by: java.lang.StackOverflowError",
+  "17:32:04.809 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-7382 placed by tara, total 706, payment pay_584030",
+  "17:32:05.565 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-7431 placed by neel, total 135, payment pay_265432",
+  "17:32:05.779 ERROR [http-nio-8080-exec-10] ShopController - GET /categories/4/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "Caused by: java.lang.StackOverflowError",
+  "17:32:06.225 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-7449 placed by neel, total 509, payment pay_441474",
+  "17:32:07.082 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-7494 placed by vikram, total 523, payment pay_773938",
+  "17:32:07.565 ERROR [http-nio-8080-exec-12] ShopController - GET /categories/5/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "Caused by: java.lang.StackOverflowError",
+  "17:32:07.971 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-7545 placed by vikram, total 112, payment pay_807678",
+  "17:32:08.882 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-7589 placed by tara, total 141, payment pay_738991",
+  "17:32:09.629 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-7611 placed by tara, total 779, payment pay_815453",
+  "17:32:10.489 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-7668 placed by tara, total 259, payment pay_725007",
+  "17:32:10.866 ERROR [http-nio-8080-exec-27] ShopController - GET /categories/1/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "Caused by: java.lang.StackOverflowError",
+  "17:32:11.219 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-7704 placed by neel, total 518, payment pay_804328",
+  "17:32:12.013 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-7743 placed by ishaan, total 573, payment pay_187133",
+  "17:32:12.667 ERROR [http-nio-8080-exec-11] ShopController - GET /categories/2/path failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+  "Caused by: java.lang.StackOverflowError",
+  "17:32:12.864 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-7790 placed by asha, total 258, payment pay_328650",
+  "17:32:13.650 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-7830 placed by asha, total 385, payment pay_122810"
  ],
  "answer": {
   "category": "CODE_BUG",

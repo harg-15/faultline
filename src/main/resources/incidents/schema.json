@@ -2,7 +2,7 @@
  "id": "schema",
  "title": "No order can be placed",
  "symptom": "Every order fails. Browsing still works.",
- "failureStartsAtSecond": 30,
+ "failureStartsAtSecond": 36,
  "releasedDuringIncident": true,
  "changes": [
   {
@@ -40,43 +40,35 @@
   "open_requests": [
    [
     3,
-    14
+    15
    ],
    [
     6,
-    14
+    19
    ],
    [
     9,
-    10
+    11
    ],
    [
     12,
-    13
+    17
    ],
    [
     15,
-    8
+    12
    ],
    [
     18,
-    20
-   ],
-   [
-    33,
-    16
-   ],
-   [
-    36,
-    14
+    11
    ],
    [
     39,
-    8
+    16
    ],
    [
     42,
-    9
+    15
    ],
    [
     45,
@@ -84,113 +76,121 @@
    ],
    [
     48,
-    6
-   ],
-   [
-    51,
-    17
-   ],
-   [
-    54,
-    12
-   ],
-   [
-    57,
-    10
-   ],
-   [
-    60,
-    11
-   ],
-   [
-    63,
     9
    ],
    [
+    51,
+    9
+   ],
+   [
+    54,
+    5
+   ],
+   [
+    57,
+    18
+   ],
+   [
+    60,
+    8
+   ],
+   [
+    63,
+    13
+   ],
+   [
     66,
-    11
+    19
    ],
    [
     69,
+    10
+   ],
+   [
+    72,
+    18
+   ],
+   [
+    75,
     10
    ]
   ],
   "heap_used_mb": [
    [
     3,
-    33.5
+    28.1
    ],
    [
     6,
-    39.8
+    37.0
    ],
    [
     9,
-    34.3
+    30.4
    ],
    [
     12,
-    36.5
+    33.7
    ],
    [
     15,
-    39.2
-   ],
-   [
-    18,
-    26.0
-   ],
-   [
-    33,
     37.5
    ],
    [
-    36,
-    40.5
+    18,
+    33.2
    ],
    [
     39,
-    37.8
+    30.0
    ],
    [
     42,
-    31.9
+    35.4
    ],
    [
     45,
-    28.3
+    31.4
    ],
    [
     48,
-    40.5
+    35.5
    ],
    [
     51,
-    35.7
+    40.2
    ],
    [
     54,
-    31.9
+    37.7
    ],
    [
     57,
-    28.7
+    39.4
    ],
    [
     60,
-    26.4
+    34.5
    ],
    [
     63,
-    36.2
+    29.6
    ],
    [
     66,
-    30.6
+    33.8
    ],
    [
     69,
-    42.2
+    37.6
+   ],
+   [
+    72,
+    31.9
+   ],
+   [
+    75,
+    37.5
    ]
   ],
   "heap_max_mb": [
@@ -219,14 +219,6 @@
     164.4
    ],
    [
-    33,
-    164.4
-   ],
-   [
-    36,
-    164.4
-   ],
-   [
     39,
     164.4
    ],
@@ -269,24 +261,32 @@
    [
     69,
     164.4
+   ],
+   [
+    72,
+    164.4
+   ],
+   [
+    75,
+    164.4
    ]
   ],
   "db_connections_active": [
    [
     3,
-    2.0
+    8.0
    ],
    [
     6,
-    7.0
+    6.0
    ],
    [
     9,
-    7.0
+    8.0
    ],
    [
     12,
-    9.0
+    5.0
    ],
    [
     15,
@@ -294,23 +294,15 @@
    ],
    [
     18,
-    8.0
-   ],
-   [
-    33,
-    10.0
-   ],
-   [
-    36,
-    10.0
+    7.0
    ],
    [
     39,
-    7.0
+    10.0
    ],
    [
     42,
-    7.0
+    10.0
    ],
    [
     45,
@@ -318,15 +310,15 @@
    ],
    [
     48,
-    6.0
+    8.0
    ],
    [
     51,
-    10.0
+    9.0
    ],
    [
     54,
-    10.0
+    6.0
    ],
    [
     57,
@@ -334,19 +326,27 @@
    ],
    [
     60,
-    10.0
+    7.0
    ],
    [
     63,
-    9.0
+    10.0
    ],
    [
     66,
-    10.0
+    8.0
    ],
    [
     69,
     10.0
+   ],
+   [
+    72,
+    10.0
+   ],
+   [
+    75,
+    9.0
    ]
   ],
   "db_connections_waiting": [
@@ -375,24 +375,16 @@
     0.0
    ],
    [
-    33,
-    6.0
-   ],
-   [
-    36,
-    6.0
-   ],
-   [
     39,
-    0.0
+    4.0
    ],
    [
     42,
-    0.0
+    1.0
    ],
    [
     45,
-    4.0
+    1.0
    ],
    [
     48,
@@ -400,19 +392,19 @@
    ],
    [
     51,
-    8.0
-   ],
-   [
-    54,
-    2.0
-   ],
-   [
-    57,
     0.0
    ],
    [
+    54,
+    0.0
+   ],
+   [
+    57,
+    9.0
+   ],
+   [
     60,
-    3.0
+    0.0
    ],
    [
     63,
@@ -420,11 +412,19 @@
    ],
    [
     66,
-    2.0
+    10.0
    ],
    [
     69,
-    1.0
+    3.0
+   ],
+   [
+    72,
+    6.0
+   ],
+   [
+    75,
+    0.0
    ]
   ],
   "db_connections_max": [
@@ -453,14 +453,6 @@
     10.0
    ],
    [
-    33,
-    10.0
-   ],
-   [
-    36,
-    10.0
-   ],
-   [
     39,
     10.0
    ],
@@ -503,20 +495,28 @@
    [
     69,
     10.0
+   ],
+   [
+    72,
+    10.0
+   ],
+   [
+    75,
+    10.0
    ]
   ],
   "web_threads_busy": [
    [
     3,
-    16.0
+    11.0
    ],
    [
     6,
-    12.0
+    16.0
    ],
    [
     9,
-    15.0
+    12.0
    ],
    [
     12,
@@ -524,51 +524,43 @@
    ],
    [
     15,
-    9.0
-   ],
-   [
-    18,
-    15.0
-   ],
-   [
-    33,
-    18.0
-   ],
-   [
-    36,
-    16.0
-   ],
-   [
-    39,
-    7.0
-   ],
-   [
-    42,
-    8.0
-   ],
-   [
-    45,
-    14.0
-   ],
-   [
-    48,
-    6.0
-   ],
-   [
-    51,
-    18.0
-   ],
-   [
-    54,
-    12.0
-   ],
-   [
-    57,
     11.0
    ],
    [
+    18,
+    14.0
+   ],
+   [
+    39,
+    16.0
+   ],
+   [
+    42,
+    12.0
+   ],
+   [
+    45,
+    11.0
+   ],
+   [
+    48,
+    8.0
+   ],
+   [
+    51,
+    11.0
+   ],
+   [
+    54,
+    6.0
+   ],
+   [
+    57,
+    19.0
+   ],
+   [
     60,
-    13.0
+    6.0
    ],
    [
     63,
@@ -576,11 +568,19 @@
    ],
    [
     66,
-    13.0
+    18.0
    ],
    [
     69,
-    15.0
+    16.0
+   ],
+   [
+    72,
+    16.0
+   ],
+   [
+    75,
+    9.0
    ]
   ],
   "web_threads_max": [
@@ -609,14 +609,6 @@
     60.0
    ],
    [
-    33,
-    60.0
-   ],
-   [
-    36,
-    60.0
-   ],
-   [
     39,
     60.0
    ],
@@ -658,159 +650,167 @@
    ],
    [
     69,
+    60.0
+   ],
+   [
+    72,
+    60.0
+   ],
+   [
+    75,
     60.0
    ]
   ],
   "cpu_percent": [
    [
     3,
-    96.7
+    74.0
    ],
    [
     6,
-    98.2
+    66.3
    ],
    [
     9,
-    75.9
+    67.4
    ],
    [
     12,
-    53.2
+    54.2
    ],
    [
     15,
-    39.7
+    53.0
    ],
    [
     18,
-    33.0
-   ],
-   [
-    33,
-    98.3
-   ],
-   [
-    36,
-    78.2
+    61.4
    ],
    [
     39,
-    35.8
+    95.1
    ],
    [
     42,
-    20.2
+    96.1
    ],
    [
     45,
-    20.8
+    72.1
    ],
    [
     48,
-    19.8
+    25.2
    ],
    [
     51,
-    14.5
-   ],
-   [
-    54,
-    12.8
-   ],
-   [
-    57,
-    18.3
-   ],
-   [
-    60,
-    11.7
-   ],
-   [
-    63,
     19.0
    ],
    [
+    54,
+    19.5
+   ],
+   [
+    57,
+    17.3
+   ],
+   [
+    60,
+    17.0
+   ],
+   [
+    63,
+    14.5
+   ],
+   [
     66,
-    12.0
+    25.2
    ],
    [
     69,
-    10.8
+    49.7
+   ],
+   [
+    72,
+    23.5
+   ],
+   [
+    75,
+    23.5
    ]
   ],
   "requests_per_second": [
    [
     3,
-    73.3
+    67.3
    ],
    [
     6,
-    81.0
+    86.7
    ],
    [
     9,
-    91.0
+    84.7
    ],
    [
     12,
-    98.0
+    78.3
    ],
    [
     15,
-    99.7
+    83.3
    ],
    [
     18,
-    104.7
-   ],
-   [
-    36,
-    102.0
-   ],
-   [
-    39,
-    115.3
+    104.0
    ],
    [
     42,
-    102.7
+    96.7
    ],
    [
     45,
-    116.3
+    119.3
    ],
    [
     48,
-    114.3
+    102.3
    ],
    [
     51,
-    110.0
+    103.3
    ],
    [
     54,
-    120.3
+    127.3
    ],
    [
     57,
-    114.7
+    92.3
    ],
    [
     60,
-    121.7
+    123.0
    ],
    [
     63,
-    105.7
+    116.3
    ],
    [
     66,
-    112.0
+    103.3
    ],
    [
     69,
-    113.0
+    106.3
+   ],
+   [
+    72,
+    113.7
+   ],
+   [
+    75,
+    111.3
    ]
   ],
   "error_rate_percent": [
@@ -839,186 +839,214 @@
     0.0
    ],
    [
-    36,
-    48.7
-   ],
-   [
-    39,
-    51.7
-   ],
-   [
     42,
-    53.2
+    54.5
    ],
    [
     45,
-    49.6
+    50.0
    ],
    [
     48,
-    48.4
+    53.1
    ],
    [
     51,
-    50.6
+    53.2
    ],
    [
     54,
-    47.4
+    49.0
    ],
    [
     57,
-    54.1
+    52.0
    ],
    [
     60,
-    50.7
+    46.3
    ],
    [
     63,
-    49.2
+    49.3
    ],
    [
     66,
-    47.3
+    52.9
    ],
    [
     69,
-    49.3
+    51.1
+   ],
+   [
+    72,
+    49.9
+   ],
+   [
+    75,
+    51.5
    ]
   ],
   "response_time_p95_ms": [
    [
     3,
-    519.9
+    371.0
    ],
    [
     6,
-    447.6
+    491.7
    ],
    [
     9,
-    453.8
+    448.1
    ],
    [
     12,
-    427.6
+    446.8
    ],
    [
     15,
-    435.1
+    465.4
    ],
    [
     18,
-    348.7
-   ],
-   [
-    36,
-    450.3
-   ],
-   [
-    39,
-    404.4
+    317.4
    ],
    [
     42,
-    366.4
+    412.9
    ],
    [
     45,
-    411.2
+    337.3
    ],
    [
     48,
-    340.9
+    406.5
    ],
    [
     51,
-    346.8
+    479.0
    ],
    [
     54,
-    402.3
+    252.5
    ],
    [
     57,
-    316.8
+    529.8
    ],
    [
     60,
-    307.5
+    319.6
    ],
    [
     63,
-    435.6
+    399.6
    ],
    [
     66,
-    326.0
+    340.9
    ],
    [
     69,
-    349.1
+    438.7
+   ],
+   [
+    72,
+    311.0
+   ],
+   [
+    75,
+    352.1
    ]
   ]
  },
  "log": [
-  "16:43:37.056 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5003 placed by tara, total 142, payment pay_915443",
-  "16:43:37.104 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5006 placed by vikram, total 102, payment pay_292569",
-  "16:43:37.153 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5007 placed by asha, total 267, payment pay_886782",
-  "16:43:37.204 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5002 placed by neel, total 505, payment pay_356757",
-  "16:43:37.206 WARN  [http-nio-8080-exec-8] ShopController - GET /categories/77/path not found",
-  "16:43:37.255 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5004 placed by ishaan, total 615, payment pay_944616",
-  "16:43:37.255 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5012 placed by neel, total 93, payment pay_552216",
-  "16:43:37.405 WARN  [http-nio-8080-exec-7] ShopController - GET /categories/77/path not found",
-  "16:43:37.519 WARN  [http-nio-8080-exec-21] ShopController - GET /categories/77/path not found",
-  "16:43:37.974 WARN  [http-nio-8080-exec-23] ShopController - GET /categories/77/path not found",
-  "16:43:38.105 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5042 placed by asha, total 220, payment pay_533752",
-  "16:43:38.523 INFO  [http-nio-8080-exec-16] ReportService - Report for day 10 rendered",
-  "16:43:39.204 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5085 placed by zoya, total 147, payment pay_932209",
-  "16:43:39.450 WARN  [http-nio-8080-exec-11] ShopController - GET /categories/77/path not found",
-  "16:43:39.676 WARN  [http-nio-8080-exec-13] ShopController - GET /categories/77/path not found",
-  "16:43:40.254 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5120 placed by neel, total 433, payment pay_246435",
-  "16:43:41.454 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5161 placed by zoya, total 510, payment pay_856536",
-  "16:43:42.467 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5204 placed by zoya, total 147, payment pay_603089",
-  "16:43:42.715 INFO  [http-nio-8080-exec-8] ReportService - Report for day 13 rendered",
-  "16:43:42.868 INFO  [http-nio-8080-exec-5] ReportService - Report for day 18 rendered",
-  "16:43:43.175 INFO  [http-nio-8080-exec-7] ReportService - Report for day 27 rendered",
-  "16:43:43.303 INFO  [http-nio-8080-exec-11] ReportService - Report for day 10 rendered",
-  "16:43:43.353 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5245 placed by zoya, total 143, payment pay_412112",
-  "16:43:44.102 INFO  [http-nio-8080-exec-5] ReportService - Report for day 6 rendered",
-  "16:43:44.167 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5286 placed by asha, total 135, payment pay_449256",
-  "16:43:44.951 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5325 placed by vikram, total 570, payment pay_949435",
-  "16:43:45.752 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5363 placed by zoya, total 152, payment pay_525972",
-  "16:43:46.400 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-5404 placed by zoya, total 95, payment pay_067234",
-  "16:43:47.299 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5447 placed by ishaan, total 265, payment pay_536283",
-  "16:43:48.021 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-5484 placed by tara, total 524, payment pay_488725",
-  "16:43:48.665 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5526 placed by neel, total 101, payment pay_289239",
-  "16:43:49.624 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5566 placed by asha, total 125, payment pay_762625",
-  "16:43:49.854 WARN  [http-nio-8080-exec-14] ShopController - GET /categories/77/path not found",
-  "16:43:50.465 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5605 placed by ishaan, total 252, payment pay_533530",
-  "16:43:51.190 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-5634 placed by ishaan, total 818, payment pay_058261",
-  "16:43:51.876 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-5670 placed by neel, total 702, payment pay_754647",
-  "16:43:52.746 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-5724 placed by zoya, total 140, payment pay_025772",
-  "16:43:53.497 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-5762 placed by ishaan, total 472, payment pay_083138",
-  "16:43:54.327 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5809 placed by vikram, total 346, payment pay_083218",
-  "16:43:55.238 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5842 placed by tara, total 484, payment pay_605670",
-  "16:43:55.929 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-5866 placed by asha, total 750, payment pay_250744",
-  "16:43:56.853 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-5919 placed by neel, total 778, payment pay_643342",
-  "16:43:57.623 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...",
-  "16:43:57.625 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.",
-  "16:44:00.572 INFO  [main] ShopApplication - Starting ShopApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/shop.jar started by root in /)",
-  "16:44:00.580 INFO  [main] ShopApplication - No active profile set, falling back to 1 default profile: \"default\"",
-  "16:44:07.039 INFO  [main] ShopApplication - Started ShopApplication in 7.2 seconds (process running for 7.75)",
-  "16:44:07.474 INFO  [http-nio-8080-exec-24] HikariDataSource - HikariPool-1 - Starting...",
-  "16:44:07.573 INFO  [http-nio-8080-exec-24] HikariDataSource - HikariPool-1 - Start completed.",
-  "16:44:07.979 WARN  [http-nio-8080-exec-6] CatalogService - Slow query took 516 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:44:07.982 WARN  [http-nio-8080-exec-7] CatalogService - Slow query took 519 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:44:07.984 WARN  [http-nio-8080-exec-16] CatalogService - Slow query took 522 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:44:07.987 WARN  [http-nio-8080-exec-24] CatalogService - Slow query took 517 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:44:07.995 WARN  [http-nio-8080-exec-1] CatalogService - Slow query took 532 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:44:08.036 WARN  [http-nio-8080-exec-30] CatalogService - Slow query took 556 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:44:08.138 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
+  "17:27:26.841 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5020 placed by zoya, total 283, payment pay_927403",
+  "17:27:26.957 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5021 placed by ishaan, total 501, payment pay_611521",
+  "17:27:26.986 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5022 placed by asha, total 157, payment pay_480654",
+  "17:27:27.039 INFO  [http-nio-8080-exec-4] ReportService - Report for day 25 rendered",
+  "17:27:27.083 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5023 placed by zoya, total 126, payment pay_800621",
+  "17:27:27.242 WARN  [http-nio-8080-exec-1] ShopController - GET /categories/77/path not found",
+  "17:27:27.341 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5024 placed by neel, total 552, payment pay_666829",
+  "17:27:27.468 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5025 placed by zoya, total 745, payment pay_257218",
+  "17:27:27.543 WARN  [http-nio-8080-exec-9] ShopController - GET /categories/77/path not found",
+  "17:27:28.310 INFO  [http-nio-8080-exec-6] ReportService - Report for day 24 rendered",
+  "17:27:28.494 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5057 placed by ishaan, total 551, payment pay_275566",
+  "17:27:28.825 INFO  [http-nio-8080-exec-9] ReportService - Report for day 11 rendered",
+  "17:27:29.119 WARN  [http-nio-8080-exec-18] ShopController - GET /categories/77/path not found",
+  "17:27:29.132 WARN  [http-nio-8080-exec-2] ShopController - GET /categories/77/path not found",
+  "17:27:29.301 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5101 placed by asha, total 155, payment pay_752304",
+  "17:27:29.355 WARN  [http-nio-8080-exec-5] ShopController - GET /categories/77/path not found",
+  "17:27:29.391 WARN  [http-nio-8080-exec-13] ShopController - GET /categories/77/path not found",
+  "17:27:30.211 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5144 placed by asha, total 147, payment pay_630008",
+  "17:27:30.357 INFO  [http-nio-8080-exec-6] ReportService - Report for day 9 rendered",
+  "17:27:31.008 INFO  [http-nio-8080-exec-15] ReportService - Report for day 24 rendered",
+  "17:27:31.109 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5180 placed by ishaan, total 102, payment pay_536809",
+  "17:27:31.941 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-5202 placed by zoya, total 716, payment pay_204060",
+  "17:27:32.759 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5256 placed by asha, total 103, payment pay_676590",
+  "17:27:33.694 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5303 placed by vikram, total 143, payment pay_040182",
+  "17:27:34.323 INFO  [http-nio-8080-exec-1] ReportService - Report for day 17 rendered",
+  "17:27:34.438 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5340 placed by ishaan, total 107, payment pay_641848",
+  "17:27:35.457 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5381 placed by zoya, total 518, payment pay_970834",
+  "17:27:36.362 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5423 placed by zoya, total 120, payment pay_768098",
+  "17:27:37.245 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5451 placed by tara, total 491, payment pay_454097",
+  "17:27:38.453 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-5500 placed by asha, total 606, payment pay_386604",
+  "17:27:39.475 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5530 placed by vikram, total 795, payment pay_074142",
+  "17:27:40.471 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5580 placed by vikram, total 701, payment pay_549067",
+  "17:27:40.946 WARN  [http-nio-8080-exec-12] ShopController - GET /categories/77/path not found",
+  "17:27:41.231 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5619 placed by tara, total 272, payment pay_665999",
+  "17:27:42.047 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-5653 placed by neel, total 688, payment pay_238707",
+  "17:27:42.791 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5700 placed by vikram, total 260, payment pay_509744",
+  "17:27:43.739 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5742 placed by vikram, total 259, payment pay_788940",
+  "17:27:44.638 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5783 placed by asha, total 264, payment pay_795367",
+  "17:27:45.355 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5822 placed by neel, total 240, payment pay_445264",
+  "17:27:46.211 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-5858 placed by vikram, total 763, payment pay_233885",
+  "17:27:47.413 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...",
+  "17:27:47.418 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.",
+  "17:27:50.562 INFO  [main] ShopApplication - Starting ShopApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/shop.jar started by root in /)",
+  "17:27:50.579 INFO  [main] ShopApplication - No active profile set, falling back to 1 default profile: \"default\"",
+  "17:28:00.584 INFO  [main] ShopApplication - Started ShopApplication in 11.561 seconds (process running for 12.665)",
+  "17:28:01.425 INFO  [http-nio-8080-exec-3] HikariDataSource - HikariPool-1 - Starting...",
+  "17:28:01.475 INFO  [http-nio-8080-exec-3] HikariDataSource - HikariPool-1 - Start completed.",
+  "17:28:01.995 ERROR [http-nio-8080-exec-1] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:721)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:798)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForList(JdbcTemplate.java:937)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 502ms (total=0, active=0, idle=0, waiting=0)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
+  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:107)",
+  "17:28:02.008 ERROR [http-nio-8080-exec-4] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:721)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:798)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForList(JdbcTemplate.java:937)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 502ms (total=0, active=0, idle=0, waiting=0)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
+  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:107)",
+  "17:28:01.999 ERROR [http-nio-8080-exec-3] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 502ms (total=0, active=0, idle=0, waiting=0)",
+  "17:28:02.008 ERROR [http-nio-8080-exec-2] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 502ms (total=0, active=0, idle=0, waiting=0)",
+  "17:28:03.678 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
   "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
   "\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:127)",
   "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:91)",
@@ -1032,7 +1060,9 @@
   "\tat org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2709)",
   "\tat org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:467)",
   "\tat org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)",
-  "16:44:08.137 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
+  "\tat org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)",
+  "\tat org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)",
+  "17:28:03.678 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
   "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
   "\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:127)",
   "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:91)",
@@ -1046,101 +1076,285 @@
   "\tat org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2709)",
   "\tat org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:467)",
   "\tat org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)",
-  "16:44:08.164 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
-  "16:44:08.164 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
-  "16:44:08.238 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
-  "16:44:08.298 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
-  "16:44:08.739 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
-  "16:44:09.336 ERROR [http-nio-8080-exec-30] ShopController - POST /orders failed with 500",
-  "16:44:09.910 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
-  "16:44:10.464 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
-  "16:44:10.911 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
-  "16:44:11.493 ERROR [http-nio-8080-exec-30] ShopController - POST /orders failed with 500",
-  "16:44:11.903 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
-  "16:44:12.364 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:44:12.976 ERROR [http-nio-8080-exec-30] ShopController - POST /orders failed with 500",
-  "16:44:13.368 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
-  "16:44:13.782 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:44:14.180 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:44:14.586 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
-  "16:44:14.988 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:44:15.424 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
-  "16:44:15.859 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:44:16.328 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
-  "16:44:16.891 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:44:17.375 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
-  "16:44:17.837 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
-  "16:44:18.161 WARN  [http-nio-8080-exec-23] ShopController - GET /categories/77/path not found",
-  "16:44:18.263 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:44:18.681 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
-  "16:44:19.062 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
-  "16:44:19.431 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
-  "16:44:19.955 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:44:20.299 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
-  "16:44:20.754 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
-  "16:44:21.192 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
-  "16:44:21.473 INFO  [http-nio-8080-exec-21] ReportService - Report for day 15 rendered",
-  "16:44:21.654 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
-  "16:44:22.102 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
-  "16:44:22.655 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
-  "16:44:23.190 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
-  "16:44:23.625 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
-  "16:44:23.996 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
-  "16:44:24.407 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
-  "16:44:24.725 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
-  "16:44:25.261 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:44:25.640 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
-  "16:44:26.064 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
-  "16:44:26.426 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:44:26.970 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:44:27.348 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
-  "16:44:27.978 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
-  "16:44:28.445 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
-  "16:44:28.828 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
-  "16:44:29.262 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:44:29.672 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
-  "16:44:30.118 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
-  "16:44:30.567 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:44:31.035 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
-  "16:44:31.389 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:44:31.807 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:44:32.156 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:44:32.585 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
-  "16:44:32.990 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:44:33.472 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
-  "16:44:33.801 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
-  "16:44:34.174 WARN  [http-nio-8080-exec-1] ShopController - GET /categories/77/path not found",
-  "16:44:34.261 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
-  "16:44:34.613 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
-  "16:44:35.037 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
-  "16:44:35.367 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
-  "16:44:35.753 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
-  "16:44:36.227 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:44:36.573 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
-  "16:44:37.160 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
-  "16:44:37.546 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:44:38.071 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
-  "16:44:38.555 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
-  "16:44:39.112 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
-  "16:44:39.562 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:44:39.965 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
-  "16:44:40.330 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
-  "16:44:40.841 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:44:41.312 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
-  "16:44:41.776 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
-  "16:44:42.316 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:44:42.856 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
-  "16:44:43.292 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:44:43.789 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
-  "16:44:44.169 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:44:44.660 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:44:44.917 WARN  [http-nio-8080-exec-9] ShopController - GET /categories/77/path not found",
-  "16:44:44.993 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:44:45.508 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
-  "16:44:46.021 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
-  "16:44:46.581 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:44:46.923 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:44:47.317 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500"
+  "\tat org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)",
+  "\tat org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)",
+  "17:28:03.708 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:03.740 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:03.752 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:03.753 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:04.173 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:04.722 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:05.152 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:05.635 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:06.109 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:06.638 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:07.060 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:07.633 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:08.151 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:08.517 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:08.956 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:09.369 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:09.812 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:10.134 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:10.573 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:10.941 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:11.426 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:11.865 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:12.211 WARN  [http-nio-8080-exec-23] ShopController - GET /categories/77/path not found",
+  "17:28:12.278 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:12.795 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:13.363 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:13.825 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:14.227 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:14.664 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:15.028 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:15.417 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:16.078 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:16.613 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:17.052 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:17.342 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:17.791 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:18.190 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:18.513 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:18.759 INFO  [http-nio-8080-exec-12] ReportService - Report for day 12 rendered",
+  "17:28:18.966 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:19.417 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:19.824 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:20.195 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:20.649 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:21.090 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:21.720 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:22.282 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:22.818 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:23.205 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:23.738 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:24.095 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:24.519 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:24.962 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:25.371 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:25.850 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:26.314 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:26.783 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:27.173 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:27.634 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:27.991 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:28.100 WARN  [http-nio-8080-exec-9] ShopController - GET /categories/77/path not found",
+  "17:28:28.439 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:28.977 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:29.376 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:29.879 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:30.263 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:30.656 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:30.997 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:31.491 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:31.972 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:32.579 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:33.112 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:33.489 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:33.902 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:34.489 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:34.944 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:35.414 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:35.860 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:36.375 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:36.735 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:37.132 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:37.603 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:38.006 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:38.368 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:38.830 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:39.327 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:39.787 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:40.197 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:40.427 WARN  [http-nio-8080-exec-12] ShopController - GET /categories/77/path not found",
+  "17:28:40.604 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:40.977 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:41.518 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:42.003 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:42.551 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+  "17:28:43.019 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist"
  ],
  "answer": {
   "category": "DB_SCHEMA_MISMATCH",

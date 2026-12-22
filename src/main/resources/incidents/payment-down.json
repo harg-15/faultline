@@ -40,7 +40,7 @@
   "open_requests": [
    [
     3,
-    14
+    16
    ],
    [
     6,
@@ -48,31 +48,31 @@
    ],
    [
     9,
-    9
+    16
    ],
    [
     12,
-    10
-   ],
-   [
-    15,
     12
    ],
    [
+    15,
+    13
+   ],
+   [
     18,
-    14
+    12
    ],
    [
     21,
-    10
+    12
    ],
    [
     24,
-    10
+    12
    ],
    [
     27,
-    7
+    12
    ],
    [
     30,
@@ -80,15 +80,15 @@
    ],
    [
     33,
-    12
+    8
    ],
    [
     36,
-    14
+    12
    ],
    [
     39,
-    20
+    14
    ],
    [
     42,
@@ -96,109 +96,109 @@
    ],
    [
     45,
-    14
+    11
    ],
    [
     48,
-    15
+    17
    ],
    [
     51,
-    10
+    5
    ],
    [
     54,
-    14
+    11
    ],
    [
     57,
-    15
+    13
    ],
    [
     60,
-    15
+    10
    ]
   ],
   "heap_used_mb": [
    [
     3,
-    36.2
+    36.8
    ],
    [
     6,
-    34.9
+    32.6
    ],
    [
     9,
-    36.6
+    38.1
    ],
    [
     12,
-    39.0
+    29.5
    ],
    [
     15,
-    42.1
+    36.5
    ],
    [
     18,
-    28.8
+    32.8
    ],
    [
     21,
-    33.9
+    30.4
    ],
    [
     24,
-    42.4
+    30.6
    ],
    [
     27,
-    35.4
+    34.3
    ],
    [
     30,
-    28.2
+    35.1
    ],
    [
     33,
-    37.6
-   ],
-   [
-    36,
-    29.9
-   ],
-   [
-    39,
-    37.3
-   ],
-   [
-    42,
-    31.0
-   ],
-   [
-    45,
-    36.2
-   ],
-   [
-    48,
-    28.7
-   ],
-   [
-    51,
-    37.3
-   ],
-   [
-    54,
-    30.0
-   ],
-   [
-    57,
     38.0
    ],
    [
+    36,
+    39.4
+   ],
+   [
+    39,
+    30.2
+   ],
+   [
+    42,
+    31.8
+   ],
+   [
+    45,
+    35.1
+   ],
+   [
+    48,
+    34.3
+   ],
+   [
+    51,
+    37.4
+   ],
+   [
+    54,
+    40.1
+   ],
+   [
+    57,
+    30.5
+   ],
+   [
     60,
-    31.1
+    31.6
    ]
   ],
   "heap_max_mb": [
@@ -286,15 +286,15 @@
   "db_connections_active": [
    [
     3,
-    10.0
+    9.0
    ],
    [
     6,
-    3.0
+    4.0
    ],
    [
     9,
-    5.0
+    10.0
    ],
    [
     12,
@@ -302,27 +302,27 @@
    ],
    [
     15,
-    7.0
+    5.0
    ],
    [
     18,
-    5.0
+    7.0
    ],
    [
     21,
-    4.0
+    10.0
    ],
    [
     24,
-    5.0
+    7.0
    ],
    [
     27,
-    6.0
+    8.0
    ],
    [
     30,
-    7.0
+    4.0
    ],
    [
     33,
@@ -330,11 +330,11 @@
    ],
    [
     36,
-    10.0
+    7.0
    ],
    [
     39,
-    8.0
+    6.0
    ],
    [
     42,
@@ -342,15 +342,15 @@
    ],
    [
     45,
-    10.0
+    7.0
    ],
    [
     48,
-    10.0
+    9.0
    ],
    [
     51,
-    7.0
+    5.0
    ],
    [
     54,
@@ -358,17 +358,17 @@
    ],
    [
     57,
-    10.0
+    6.0
    ],
    [
     60,
-    8.0
+    7.0
    ]
   ],
   "db_connections_waiting": [
    [
     3,
-    5.0
+    0.0
    ],
    [
     6,
@@ -376,7 +376,7 @@
    ],
    [
     9,
-    0.0
+    7.0
    ],
    [
     12,
@@ -392,7 +392,7 @@
    ],
    [
     21,
-    0.0
+    1.0
    ],
    [
     24,
@@ -424,11 +424,11 @@
    ],
    [
     45,
-    3.0
+    0.0
    ],
    [
     48,
-    0.0
+    5.0
    ],
    [
     51,
@@ -532,83 +532,83 @@
   "web_threads_busy": [
    [
     3,
-    20.0
+    13.0
    ],
    [
     6,
-    10.0
+    11.0
    ],
    [
     9,
-    11.0
+    14.0
    ],
    [
     12,
-    12.0
+    11.0
    ],
    [
     15,
-    12.0
+    9.0
    ],
    [
     18,
-    13.0
-   ],
-   [
-    21,
-    7.0
-   ],
-   [
-    24,
-    11.0
-   ],
-   [
-    27,
-    9.0
-   ],
-   [
-    30,
-    11.0
-   ],
-   [
-    33,
-    12.0
-   ],
-   [
-    36,
-    13.0
-   ],
-   [
-    39,
-    14.0
-   ],
-   [
-    42,
     10.0
    ],
    [
-    45,
-    14.0
+    21,
+    12.0
    ],
    [
-    48,
-    16.0
-   ],
-   [
-    51,
-    9.0
-   ],
-   [
-    54,
+    24,
     13.0
    ],
    [
+    27,
+    13.0
+   ],
+   [
+    30,
+    12.0
+   ],
+   [
+    33,
+    11.0
+   ],
+   [
+    36,
+    9.0
+   ],
+   [
+    39,
+    13.0
+   ],
+   [
+    42,
+    9.0
+   ],
+   [
+    45,
+    10.0
+   ],
+   [
+    48,
+    18.0
+   ],
+   [
+    51,
+    5.0
+   ],
+   [
+    54,
+    11.0
+   ],
+   [
     57,
-    15.0
+    11.0
    ],
    [
     60,
-    15.0
+    8.0
    ]
   ],
   "web_threads_max": [
@@ -696,165 +696,165 @@
   "cpu_percent": [
    [
     3,
-    97.0
+    79.2
    ],
    [
     6,
-    80.6
+    74.8
    ],
    [
     9,
-    47.1
+    65.5
    ],
    [
     12,
-    45.3
+    57.9
    ],
    [
     15,
-    53.0
+    62.2
    ],
    [
     18,
-    43.2
+    56.2
    ],
    [
     21,
-    43.5
+    55.3
    ],
    [
     24,
-    43.5
+    72.7
    ],
    [
     27,
-    36.3
+    64.2
    ],
    [
     30,
-    32.7
+    65.7
    ],
    [
     33,
-    26.5
+    58.2
    ],
    [
     36,
-    24.5
+    45.2
    ],
    [
     39,
-    15.8
+    48.5
    ],
    [
     42,
-    15.8
+    37.1
    ],
    [
     45,
-    11.5
+    39.5
    ],
    [
     48,
-    10.3
+    23.2
    ],
    [
     51,
-    13.2
+    34.3
    ],
    [
     54,
-    26.7
+    46.8
    ],
    [
     57,
-    33.7
+    40.7
    ],
    [
     60,
-    17.0
+    37.8
    ]
   ],
   "requests_per_second": [
    [
     3,
-    79.7
+    61.7
    ],
    [
     6,
-    96.0
+    82.3
    ],
    [
     9,
-    94.7
+    91.7
    ],
    [
     12,
-    99.0
+    74.7
    ],
    [
     15,
-    108.7
+    98.3
    ],
    [
     18,
-    107.3
+    104.0
    ],
    [
     21,
-    106.7
+    97.0
    ],
    [
     24,
-    99.0
-   ],
-   [
-    27,
-    102.7
-   ],
-   [
-    30,
-    103.0
-   ],
-   [
-    33,
-    106.0
-   ],
-   [
-    36,
-    106.7
-   ],
-   [
-    39,
-    94.0
-   ],
-   [
-    42,
-    107.7
-   ],
-   [
-    45,
     89.3
    ],
    [
+    27,
+    105.7
+   ],
+   [
+    30,
+    93.0
+   ],
+   [
+    33,
+    105.3
+   ],
+   [
+    36,
+    95.0
+   ],
+   [
+    39,
+    105.3
+   ],
+   [
+    42,
+    97.7
+   ],
+   [
+    45,
+    102.3
+   ],
+   [
     48,
-    108.7
+    89.0
    ],
    [
     51,
-    99.3
-   ],
-   [
-    54,
-    102.7
-   ],
-   [
-    57,
     103.3
    ],
    [
+    54,
+    99.0
+   ],
+   [
+    57,
+    106.3
+   ],
+   [
     60,
-    107.3
+    93.3
    ]
   ],
   "error_rate_percent": [
@@ -884,190 +884,187 @@
    ],
    [
     21,
-    13.1
+    16.2
    ],
    [
     24,
-    50.5
+    49.3
    ],
    [
     27,
-    52.9
+    45.7
    ],
    [
     30,
-    51.8
+    50.2
    ],
    [
     33,
-    48.4
+    48.1
    ],
    [
     36,
-    47.5
+    49.1
    ],
    [
     39,
-    51.4
+    45.6
    ],
    [
     42,
-    53.3
+    50.9
    ],
    [
     45,
-    47.8
+    51.1
    ],
    [
     48,
-    46.6
+    47.9
    ],
    [
     51,
-    53.0
+    51.0
    ],
    [
     54,
-    51.3
+    49.5
    ],
    [
     57,
-    46.1
+    43.3
    ],
    [
     60,
-    50.3
+    53.9
    ]
   ],
   "response_time_p95_ms": [
    [
     3,
-    590.8
+    400.8
    ],
    [
     6,
-    482.8
+    640.6
    ],
    [
     9,
-    501.7
+    385.7
    ],
    [
     12,
-    474.7
+    818.5
    ],
    [
     15,
-    285.2
+    350.9
    ],
    [
     18,
-    316.9
+    346.7
    ],
    [
     21,
-    388.9
+    408.2
    ],
    [
     24,
-    438.6
+    574.4
    ],
    [
     27,
-    385.2
+    364.6
    ],
    [
     30,
-    330.8
+    482.9
    ],
    [
     33,
-    346.4
+    364.1
    ],
    [
     36,
-    334.2
+    430.9
    ],
    [
     39,
-    483.5
+    338.3
    ],
    [
     42,
-    432.4
+    413.1
    ],
    [
     45,
-    534.4
+    396.0
    ],
    [
     48,
-    417.6
+    617.8
    ],
    [
     51,
-    443.3
+    411.0
    ],
    [
     54,
-    352.4
+    370.0
    ],
    [
     57,
-    391.9
+    405.0
    ],
    [
     60,
-    410.2
+    479.0
    ]
   ]
  },
  "log": [
-  "16:45:02.306 INFO  [http-nio-8080-exec-14] ReportService - Report for day 25 rendered",
-  "16:45:02.313 WARN  [http-nio-8080-exec-7] ShopController - GET /categories/77/path not found",
-  "16:45:02.501 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-5005 placed by ishaan, total 141, payment pay_115341",
-  "16:45:02.502 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-5004 placed by zoya, total 124, payment pay_056392",
-  "16:45:02.503 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5003 placed by vikram, total 257, payment pay_239034",
-  "16:45:02.505 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5002 placed by zoya, total 460, payment pay_303574",
-  "16:45:02.599 INFO  [http-nio-8080-exec-27] OrderService - Order ORD-5008 placed by ishaan, total 150, payment pay_025585",
-  "16:45:02.602 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5006 placed by neel, total 157, payment pay_949261",
-  "16:45:03.482 INFO  [http-nio-8080-exec-17] ReportService - Report for day 19 rendered",
-  "16:45:03.500 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-5035 placed by tara, total 584, payment pay_446382",
-  "16:45:03.807 INFO  [http-nio-8080-exec-17] ReportService - Report for day 20 rendered",
-  "16:45:03.878 INFO  [http-nio-8080-exec-12] ReportService - Report for day 19 rendered",
-  "16:45:03.911 WARN  [http-nio-8080-exec-16] ShopController - GET /categories/77/path not found",
-  "16:45:04.036 WARN  [http-nio-8080-exec-4] ShopController - GET /categories/77/path not found",
-  "16:45:04.091 INFO  [http-nio-8080-exec-10] ReportService - Report for day 27 rendered",
-  "16:45:04.202 INFO  [http-nio-8080-exec-11] ReportService - Report for day 2 rendered",
-  "16:45:04.305 WARN  [http-nio-8080-exec-22] ShopController - GET /categories/77/path not found",
-  "16:45:04.461 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-5087 placed by tara, total 134, payment pay_535534",
-  "16:45:05.202 WARN  [http-nio-8080-exec-1] ShopController - GET /categories/77/path not found",
-  "16:45:05.399 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-5117 placed by zoya, total 229, payment pay_744813",
-  "16:45:06.214 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5155 placed by asha, total 537, payment pay_373875",
-  "16:45:06.220 WARN  [http-nio-8080-exec-26] ShopController - GET /categories/77/path not found",
-  "16:45:06.965 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-5192 placed by tara, total 828, payment pay_705665",
-  "16:45:07.900 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5240 placed by zoya, total 603, payment pay_259317",
-  "16:45:08.725 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-5276 placed by neel, total 243, payment pay_020893",
-  "16:45:09.870 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-5327 placed by neel, total 560, payment pay_108352",
-  "16:45:10.646 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5361 placed by neel, total 770, payment pay_570888",
-  "16:45:11.352 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-5402 placed by asha, total 556, payment pay_590179",
-  "16:45:12.129 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5446 placed by vikram, total 120, payment pay_458339",
-  "16:45:12.970 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-5490 placed by asha, total 140, payment pay_877943",
-  "16:45:13.743 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5513 placed by zoya, total 687, payment pay_847259",
-  "16:45:14.502 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-5566 placed by neel, total 117, payment pay_590059",
-  "16:45:15.265 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-5604 placed by ishaan, total 243, payment pay_717292",
-  "16:45:16.018 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-5638 placed by neel, total 757, payment pay_370975",
-  "16:45:16.811 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-5682 placed by asha, total 153, payment pay_249271",
-  "16:45:17.743 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5720 placed by asha, total 579, payment pay_481531",
-  "16:45:18.314 WARN  [http-nio-8080-exec-4] ShopController - GET /categories/77/path not found",
-  "16:45:18.433 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5763 placed by asha, total 256, payment pay_545423",
-  "16:45:19.161 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-5796 placed by tara, total 818, payment pay_967677",
-  "16:45:19.928 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5843 placed by vikram, total 298, payment pay_950666",
-  "16:45:20.596 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5884 placed by zoya, total 260, payment pay_282264",
-  "16:45:21.339 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5930 placed by asha, total 112, payment pay_501828",
-  "16:45:22.085 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5940 placed by zoya, total 447, payment pay_121763",
-  "16:45:22.323 ERROR [http-nio-8080-exec-1] PaymentClient - Payment provider answered 503 for order ORD-5983: {\"error\": \"service_unavailable\"}",
-  "16:45:22.325 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
+  "17:29:05.272 INFO  [http-nio-8080-exec-4] ReportService - Report for day 15 rendered",
+  "17:29:05.586 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5019 placed by zoya, total 140, payment pay_643391",
+  "17:29:05.727 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5020 placed by zoya, total 291, payment pay_221612",
+  "17:29:05.797 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5021 placed by zoya, total 145, payment pay_877336",
+  "17:29:05.857 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5022 placed by asha, total 143, payment pay_375973",
+  "17:29:05.857 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5023 placed by tara, total 121, payment pay_835672",
+  "17:29:06.020 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5024 placed by asha, total 747, payment pay_077023",
+  "17:29:06.925 INFO  [http-nio-8080-exec-4] ReportService - Report for day 19 rendered",
+  "17:29:07.068 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5057 placed by vikram, total 262, payment pay_674108",
+  "17:29:07.119 INFO  [http-nio-8080-exec-10] ReportService - Report for day 9 rendered",
+  "17:29:07.365 INFO  [http-nio-8080-exec-8] ReportService - Report for day 13 rendered",
+  "17:29:07.503 INFO  [http-nio-8080-exec-18] ReportService - Report for day 27 rendered",
+  "17:29:07.797 WARN  [http-nio-8080-exec-20] ShopController - GET /categories/77/path not found",
+  "17:29:08.106 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-5095 placed by asha, total 517, payment pay_187657",
+  "17:29:08.879 WARN  [http-nio-8080-exec-13] ShopController - GET /categories/77/path not found",
+  "17:29:08.943 WARN  [http-nio-8080-exec-9] ShopController - GET /categories/77/path not found",
+  "17:29:09.051 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5137 placed by zoya, total 666, payment pay_960248",
+  "17:29:09.408 WARN  [http-nio-8080-exec-22] ShopController - GET /categories/77/path not found",
+  "17:29:09.488 WARN  [http-nio-8080-exec-11] ShopController - GET /categories/77/path not found",
+  "17:29:10.227 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5165 placed by zoya, total 553, payment pay_006975",
+  "17:29:10.830 INFO  [http-nio-8080-exec-22] ReportService - Report for day 26 rendered",
+  "17:29:11.129 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-5213 placed by asha, total 625, payment pay_924239",
+  "17:29:11.593 WARN  [http-nio-8080-exec-7] ShopController - GET /categories/77/path not found",
+  "17:29:12.136 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5260 placed by ishaan, total 141, payment pay_733023",
+  "17:29:12.985 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5302 placed by asha, total 280, payment pay_148671",
+  "17:29:13.952 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-5342 placed by asha, total 199, payment pay_526936",
+  "17:29:15.327 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5378 placed by zoya, total 426, payment pay_886580",
+  "17:29:16.265 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5423 placed by tara, total 132, payment pay_611662",
+  "17:29:17.136 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5459 placed by ishaan, total 499, payment pay_732612",
+  "17:29:18.009 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-5499 placed by neel, total 649, payment pay_720906",
+  "17:29:18.803 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5527 placed by tara, total 774, payment pay_755754",
+  "17:29:19.597 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5579 placed by tara, total 136, payment pay_665467",
+  "17:29:20.423 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-5618 placed by tara, total 476, payment pay_894883",
+  "17:29:21.272 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5655 placed by neel, total 761, payment pay_304183",
+  "17:29:22.068 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5694 placed by ishaan, total 234, payment pay_334773",
+  "17:29:22.908 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-5740 placed by ishaan, total 505, payment pay_924508",
+  "17:29:23.627 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5770 placed by vikram, total 694, payment pay_972456",
+  "17:29:24.054 WARN  [http-nio-8080-exec-14] ShopController - GET /categories/77/path not found",
+  "17:29:24.355 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5818 placed by zoya, total 533, payment pay_501281",
+  "17:29:25.357 ERROR [http-nio-8080-exec-10] PaymentClient - Payment provider answered 503 for order ORD-5848: {\"error\": \"service_unavailable\"}",
+  "17:29:25.360 ERROR [http-nio-8080-exec-15] PaymentClient - Payment provider answered 503 for order ORD-5864: {\"error\": \"service_unavailable\"}",
+  "17:29:25.359 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
   "java.lang.IllegalStateException: Payment provider returned HTTP 503",
   "\tat com.shop.PaymentClient.charge(PaymentClient.java:43)",
   "\tat com.shop.OrderService.place(OrderService.java:55)",
@@ -1075,9 +1072,7 @@
   "\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)",
   "\tat java.base/java.lang.reflect.Method.invoke(Unknown Source)",
   "\tat org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:241)",
-  "16:45:22.368 ERROR [http-nio-8080-exec-14] PaymentClient - Payment provider answered 503 for order ORD-5977: {\"error\": \"service_unavailable\"}",
-  "16:45:22.368 ERROR [http-nio-8080-exec-15] PaymentClient - Payment provider answered 503 for order ORD-5984: {\"error\": \"service_unavailable\"}",
-  "16:45:22.368 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
+  "17:29:25.360 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
   "java.lang.IllegalStateException: Payment provider returned HTTP 503",
   "\tat com.shop.PaymentClient.charge(PaymentClient.java:43)",
   "\tat com.shop.OrderService.place(OrderService.java:55)",
@@ -1085,179 +1080,252 @@
   "\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)",
   "\tat java.base/java.lang.reflect.Method.invoke(Unknown Source)",
   "\tat org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:241)",
-  "16:45:22.369 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
-  "16:45:22.379 ERROR [http-nio-8080-exec-17] PaymentClient - Payment provider answered 503 for order ORD-5970: {\"error\": \"service_unavailable\"}",
-  "16:45:22.380 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
-  "16:45:22.432 ERROR [http-nio-8080-exec-22] PaymentClient - Payment provider answered 503 for order ORD-5979: {\"error\": \"service_unavailable\"}",
-  "16:45:22.433 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
-  "16:45:22.446 ERROR [http-nio-8080-exec-7] PaymentClient - Payment provider answered 503 for order ORD-5980: {\"error\": \"service_unavailable\"}",
-  "16:45:22.447 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:45:22.846 ERROR [http-nio-8080-exec-14] PaymentClient - Payment provider answered 503 for order ORD-5998: {\"error\": \"service_unavailable\"}",
-  "16:45:22.847 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
-  "16:45:23.299 ERROR [http-nio-8080-exec-1] PaymentClient - Payment provider answered 503 for order ORD-6029: {\"error\": \"service_unavailable\"}",
-  "16:45:23.300 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
-  "16:45:23.837 ERROR [http-nio-8080-exec-4] PaymentClient - Payment provider answered 503 for order ORD-6056: {\"error\": \"service_unavailable\"}",
-  "16:45:23.838 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:45:24.389 ERROR [http-nio-8080-exec-23] PaymentClient - Payment provider answered 503 for order ORD-6083: {\"error\": \"service_unavailable\"}",
-  "16:45:24.390 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
-  "16:45:24.881 ERROR [http-nio-8080-exec-17] PaymentClient - Payment provider answered 503 for order ORD-6102: {\"error\": \"service_unavailable\"}",
-  "16:45:24.881 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
-  "16:45:25.388 ERROR [http-nio-8080-exec-23] PaymentClient - Payment provider answered 503 for order ORD-6127: {\"error\": \"service_unavailable\"}",
-  "16:45:25.389 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
-  "16:45:25.831 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider answered 503 for order ORD-6154: {\"error\": \"service_unavailable\"}",
-  "16:45:25.831 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:45:26.293 ERROR [http-nio-8080-exec-7] PaymentClient - Payment provider answered 503 for order ORD-6181: {\"error\": \"service_unavailable\"}",
-  "16:45:26.294 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:45:26.816 ERROR [http-nio-8080-exec-10] PaymentClient - Payment provider answered 503 for order ORD-6198: {\"error\": \"service_unavailable\"}",
-  "16:45:26.817 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
-  "16:45:27.244 ERROR [http-nio-8080-exec-16] PaymentClient - Payment provider answered 503 for order ORD-6230: {\"error\": \"service_unavailable\"}",
-  "16:45:27.245 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:45:27.716 ERROR [http-nio-8080-exec-13] PaymentClient - Payment provider answered 503 for order ORD-6250: {\"error\": \"service_unavailable\"}",
-  "16:45:27.717 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
-  "16:45:28.147 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider answered 503 for order ORD-6272: {\"error\": \"service_unavailable\"}",
-  "16:45:28.148 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:45:28.645 ERROR [http-nio-8080-exec-8] PaymentClient - Payment provider answered 503 for order ORD-6307: {\"error\": \"service_unavailable\"}",
-  "16:45:28.646 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:45:29.070 ERROR [http-nio-8080-exec-8] PaymentClient - Payment provider answered 503 for order ORD-6329: {\"error\": \"service_unavailable\"}",
-  "16:45:29.071 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:45:29.662 ERROR [http-nio-8080-exec-28] PaymentClient - Payment provider answered 503 for order ORD-6352: {\"error\": \"service_unavailable\"}",
-  "16:45:29.662 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:45:30.052 ERROR [http-nio-8080-exec-13] PaymentClient - Payment provider answered 503 for order ORD-6378: {\"error\": \"service_unavailable\"}",
-  "16:45:30.052 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
-  "16:45:30.496 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider answered 503 for order ORD-6407: {\"error\": \"service_unavailable\"}",
-  "16:45:30.496 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:45:30.911 ERROR [http-nio-8080-exec-2] PaymentClient - Payment provider answered 503 for order ORD-6428: {\"error\": \"service_unavailable\"}",
-  "16:45:30.912 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
-  "16:45:31.315 ERROR [http-nio-8080-exec-27] PaymentClient - Payment provider answered 503 for order ORD-6449: {\"error\": \"service_unavailable\"}",
-  "16:45:31.315 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
-  "16:45:31.813 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider answered 503 for order ORD-6478: {\"error\": \"service_unavailable\"}",
-  "16:45:31.814 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
-  "16:45:32.007 WARN  [http-nio-8080-exec-27] ShopController - GET /categories/77/path not found",
-  "16:45:32.312 ERROR [http-nio-8080-exec-8] PaymentClient - Payment provider answered 503 for order ORD-6507: {\"error\": \"service_unavailable\"}",
-  "16:45:32.312 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:45:32.820 ERROR [http-nio-8080-exec-23] PaymentClient - Payment provider answered 503 for order ORD-6528: {\"error\": \"service_unavailable\"}",
-  "16:45:32.820 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
-  "16:45:33.285 ERROR [http-nio-8080-exec-16] PaymentClient - Payment provider answered 503 for order ORD-6556: {\"error\": \"service_unavailable\"}",
-  "16:45:33.286 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:45:33.713 ERROR [http-nio-8080-exec-22] PaymentClient - Payment provider answered 503 for order ORD-6575: {\"error\": \"service_unavailable\"}",
-  "16:45:33.713 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
-  "16:45:34.300 ERROR [http-nio-8080-exec-23] PaymentClient - Payment provider answered 503 for order ORD-6603: {\"error\": \"service_unavailable\"}",
-  "16:45:34.300 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
-  "16:45:34.755 ERROR [http-nio-8080-exec-24] PaymentClient - Payment provider answered 503 for order ORD-6634: {\"error\": \"service_unavailable\"}",
-  "16:45:34.755 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
-  "16:45:35.256 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider answered 503 for order ORD-6656: {\"error\": \"service_unavailable\"}",
-  "16:45:35.256 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
-  "16:45:35.766 ERROR [http-nio-8080-exec-28] PaymentClient - Payment provider answered 503 for order ORD-6680: {\"error\": \"service_unavailable\"}",
-  "16:45:35.766 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:45:36.260 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider answered 503 for order ORD-6706: {\"error\": \"service_unavailable\"}",
-  "16:45:36.260 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
-  "16:45:36.739 ERROR [http-nio-8080-exec-28] PaymentClient - Payment provider answered 503 for order ORD-6728: {\"error\": \"service_unavailable\"}",
-  "16:45:36.739 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:45:36.965 INFO  [http-nio-8080-exec-17] ReportService - Report for day 10 rendered",
-  "16:45:37.251 ERROR [http-nio-8080-exec-7] PaymentClient - Payment provider answered 503 for order ORD-6756: {\"error\": \"service_unavailable\"}",
-  "16:45:37.251 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:45:37.701 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider answered 503 for order ORD-6780: {\"error\": \"service_unavailable\"}",
-  "16:45:37.701 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
-  "16:45:38.211 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider answered 503 for order ORD-6805: {\"error\": \"service_unavailable\"}",
-  "16:45:38.211 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
-  "16:45:38.842 ERROR [http-nio-8080-exec-23] PaymentClient - Payment provider answered 503 for order ORD-6831: {\"error\": \"service_unavailable\"}",
-  "16:45:38.843 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
-  "16:45:39.377 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider answered 503 for order ORD-6849: {\"error\": \"service_unavailable\"}",
-  "16:45:39.377 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
-  "16:45:39.886 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider answered 503 for order ORD-6878: {\"error\": \"service_unavailable\"}",
-  "16:45:39.886 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
-  "16:45:40.402 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider answered 503 for order ORD-6904: {\"error\": \"service_unavailable\"}",
-  "16:45:40.402 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
-  "16:45:40.852 ERROR [http-nio-8080-exec-28] PaymentClient - Payment provider answered 503 for order ORD-6932: {\"error\": \"service_unavailable\"}",
-  "16:45:40.853 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:45:41.257 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider answered 503 for order ORD-6958: {\"error\": \"service_unavailable\"}",
-  "16:45:41.257 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
-  "16:45:41.680 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider answered 503 for order ORD-6970: {\"error\": \"service_unavailable\"}",
-  "16:45:41.680 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
-  "16:45:42.182 ERROR [http-nio-8080-exec-14] PaymentClient - Payment provider answered 503 for order ORD-7011: {\"error\": \"service_unavailable\"}",
-  "16:45:42.182 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
-  "16:45:42.641 ERROR [http-nio-8080-exec-13] PaymentClient - Payment provider answered 503 for order ORD-7009: {\"error\": \"service_unavailable\"}",
-  "16:45:42.642 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
-  "16:45:43.050 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider answered 503 for order ORD-7050: {\"error\": \"service_unavailable\"}",
-  "16:45:43.050 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
-  "16:45:43.564 ERROR [http-nio-8080-exec-16] PaymentClient - Payment provider answered 503 for order ORD-7075: {\"error\": \"service_unavailable\"}",
-  "16:45:43.564 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:45:43.616 WARN  [http-nio-8080-exec-11] ShopController - GET /categories/77/path not found",
-  "16:45:43.947 ERROR [http-nio-8080-exec-28] PaymentClient - Payment provider answered 503 for order ORD-7101: {\"error\": \"service_unavailable\"}",
-  "16:45:43.947 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:45:44.376 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider answered 503 for order ORD-7124: {\"error\": \"service_unavailable\"}",
-  "16:45:44.376 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:45:44.889 ERROR [http-nio-8080-exec-7] PaymentClient - Payment provider answered 503 for order ORD-7149: {\"error\": \"service_unavailable\"}",
-  "16:45:44.890 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:45:45.453 ERROR [http-nio-8080-exec-6] PaymentClient - Payment provider answered 503 for order ORD-7156: {\"error\": \"service_unavailable\"}",
-  "16:45:45.453 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
-  "16:45:46.246 ERROR [http-nio-8080-exec-17] PaymentClient - Payment provider answered 503 for order ORD-7208: {\"error\": \"service_unavailable\"}",
-  "16:45:46.246 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
-  "16:45:46.782 ERROR [http-nio-8080-exec-13] PaymentClient - Payment provider answered 503 for order ORD-7230: {\"error\": \"service_unavailable\"}",
-  "16:45:46.782 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
-  "16:45:47.326 ERROR [http-nio-8080-exec-7] PaymentClient - Payment provider answered 503 for order ORD-7258: {\"error\": \"service_unavailable\"}",
-  "16:45:47.326 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:45:47.928 ERROR [http-nio-8080-exec-16] PaymentClient - Payment provider answered 503 for order ORD-7284: {\"error\": \"service_unavailable\"}",
-  "16:45:47.929 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:45:48.334 ERROR [http-nio-8080-exec-28] PaymentClient - Payment provider answered 503 for order ORD-7306: {\"error\": \"service_unavailable\"}",
-  "16:45:48.334 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:45:48.800 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider answered 503 for order ORD-7330: {\"error\": \"service_unavailable\"}",
-  "16:45:48.800 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
-  "16:45:49.278 ERROR [http-nio-8080-exec-22] PaymentClient - Payment provider answered 503 for order ORD-7353: {\"error\": \"service_unavailable\"}",
-  "16:45:49.278 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
-  "16:45:49.837 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider answered 503 for order ORD-7378: {\"error\": \"service_unavailable\"}",
-  "16:45:49.838 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
-  "16:45:50.239 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider answered 503 for order ORD-7406: {\"error\": \"service_unavailable\"}",
-  "16:45:50.240 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
-  "16:45:50.738 ERROR [http-nio-8080-exec-8] PaymentClient - Payment provider answered 503 for order ORD-7430: {\"error\": \"service_unavailable\"}",
-  "16:45:50.738 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:45:51.174 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider answered 503 for order ORD-7454: {\"error\": \"service_unavailable\"}",
-  "16:45:51.174 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:45:51.596 ERROR [http-nio-8080-exec-17] PaymentClient - Payment provider answered 503 for order ORD-7458: {\"error\": \"service_unavailable\"}",
-  "16:45:51.596 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
-  "16:45:52.079 ERROR [http-nio-8080-exec-6] PaymentClient - Payment provider answered 503 for order ORD-7500: {\"error\": \"service_unavailable\"}",
-  "16:45:52.079 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
-  "16:45:52.678 ERROR [http-nio-8080-exec-8] PaymentClient - Payment provider answered 503 for order ORD-7529: {\"error\": \"service_unavailable\"}",
-  "16:45:52.678 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
-  "16:45:53.126 ERROR [http-nio-8080-exec-1] PaymentClient - Payment provider answered 503 for order ORD-7552: {\"error\": \"service_unavailable\"}",
-  "16:45:53.126 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
-  "16:45:53.585 ERROR [http-nio-8080-exec-1] PaymentClient - Payment provider answered 503 for order ORD-7579: {\"error\": \"service_unavailable\"}",
-  "16:45:53.585 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
-  "16:45:54.045 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider answered 503 for order ORD-7594: {\"error\": \"service_unavailable\"}",
-  "16:45:54.045 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:45:54.046 WARN  [http-nio-8080-exec-24] ShopController - GET /categories/77/path not found",
-  "16:45:54.577 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider answered 503 for order ORD-7622: {\"error\": \"service_unavailable\"}",
-  "16:45:54.578 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:45:55.087 ERROR [http-nio-8080-exec-24] PaymentClient - Payment provider answered 503 for order ORD-7653: {\"error\": \"service_unavailable\"}",
-  "16:45:55.087 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
-  "16:45:55.520 ERROR [http-nio-8080-exec-18] PaymentClient - Payment provider answered 503 for order ORD-7672: {\"error\": \"service_unavailable\"}",
-  "16:45:55.520 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
-  "16:45:55.941 ERROR [http-nio-8080-exec-19] PaymentClient - Payment provider answered 503 for order ORD-7706: {\"error\": \"service_unavailable\"}",
-  "16:45:55.942 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
-  "16:45:56.471 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider answered 503 for order ORD-7716: {\"error\": \"service_unavailable\"}",
-  "16:45:56.471 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
-  "16:45:56.916 ERROR [http-nio-8080-exec-7] PaymentClient - Payment provider answered 503 for order ORD-7756: {\"error\": \"service_unavailable\"}",
-  "16:45:56.916 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:45:57.508 ERROR [http-nio-8080-exec-1] PaymentClient - Payment provider answered 503 for order ORD-7774: {\"error\": \"service_unavailable\"}",
-  "16:45:57.508 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
-  "16:45:58.007 ERROR [http-nio-8080-exec-4] PaymentClient - Payment provider answered 503 for order ORD-7799: {\"error\": \"service_unavailable\"}",
-  "16:45:58.007 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:45:58.415 ERROR [http-nio-8080-exec-19] PaymentClient - Payment provider answered 503 for order ORD-7824: {\"error\": \"service_unavailable\"}",
-  "16:45:58.416 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:45:59.111 ERROR [http-nio-8080-exec-19] PaymentClient - Payment provider answered 503 for order ORD-7858: {\"error\": \"service_unavailable\"}",
-  "16:45:59.112 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
-  "16:45:59.526 ERROR [http-nio-8080-exec-16] PaymentClient - Payment provider answered 503 for order ORD-7877: {\"error\": \"service_unavailable\"}",
-  "16:45:59.526 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:46:00.118 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider answered 503 for order ORD-7906: {\"error\": \"service_unavailable\"}",
-  "16:46:00.118 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
-  "16:46:00.542 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider answered 503 for order ORD-7922: {\"error\": \"service_unavailable\"}",
-  "16:46:00.542 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
-  "16:46:01.021 ERROR [http-nio-8080-exec-22] PaymentClient - Payment provider answered 503 for order ORD-7952: {\"error\": \"service_unavailable\"}",
-  "16:46:01.021 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
-  "16:46:01.454 ERROR [http-nio-8080-exec-10] PaymentClient - Payment provider answered 503 for order ORD-7977: {\"error\": \"service_unavailable\"}",
-  "16:46:01.455 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
-  "16:46:01.901 ERROR [http-nio-8080-exec-1] PaymentClient - Payment provider answered 503 for order ORD-7997: {\"error\": \"service_unavailable\"}",
-  "16:46:01.901 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500"
+  "17:29:25.383 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider answered 503 for order ORD-5855: {\"error\": \"service_unavailable\"}",
+  "17:29:25.384 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:25.409 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider answered 503 for order ORD-5842: {\"error\": \"service_unavailable\"}",
+  "17:29:25.410 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:25.436 ERROR [http-nio-8080-exec-2] PaymentClient - Payment provider answered 503 for order ORD-5860: {\"error\": \"service_unavailable\"}",
+  "17:29:25.436 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:25.463 ERROR [http-nio-8080-exec-3] PaymentClient - Payment provider answered 503 for order ORD-5853: {\"error\": \"service_unavailable\"}",
+  "17:29:25.464 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:25.716 ERROR [http-nio-8080-exec-18] PaymentClient - Payment provider answered 503 for order ORD-5882: {\"error\": \"service_unavailable\"}",
+  "17:29:25.717 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:26.398 ERROR [http-nio-8080-exec-1] PaymentClient - Payment provider answered 503 for order ORD-5906: {\"error\": \"service_unavailable\"}",
+  "17:29:26.398 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:26.926 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider answered 503 for order ORD-5929: {\"error\": \"service_unavailable\"}",
+  "17:29:26.927 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:27.372 ERROR [http-nio-8080-exec-18] PaymentClient - Payment provider answered 503 for order ORD-5957: {\"error\": \"service_unavailable\"}",
+  "17:29:27.372 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:27.903 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider answered 503 for order ORD-5986: {\"error\": \"service_unavailable\"}",
+  "17:29:27.904 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:28.490 ERROR [http-nio-8080-exec-5] PaymentClient - Payment provider answered 503 for order ORD-6008: {\"error\": \"service_unavailable\"}",
+  "17:29:28.491 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:29.104 ERROR [http-nio-8080-exec-6] PaymentClient - Payment provider answered 503 for order ORD-6027: {\"error\": \"service_unavailable\"}",
+  "17:29:29.105 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:29.602 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider answered 503 for order ORD-6053: {\"error\": \"service_unavailable\"}",
+  "17:29:29.603 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:30.062 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider answered 503 for order ORD-6083: {\"error\": \"service_unavailable\"}",
+  "17:29:30.063 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:30.601 ERROR [http-nio-8080-exec-10] PaymentClient - Payment provider answered 503 for order ORD-6101: {\"error\": \"service_unavailable\"}",
+  "17:29:30.604 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:31.014 ERROR [http-nio-8080-exec-8] PaymentClient - Payment provider answered 503 for order ORD-6126: {\"error\": \"service_unavailable\"}",
+  "17:29:31.014 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:31.717 ERROR [http-nio-8080-exec-11] PaymentClient - Payment provider answered 503 for order ORD-6148: {\"error\": \"service_unavailable\"}",
+  "17:29:31.718 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:32.267 ERROR [http-nio-8080-exec-23] PaymentClient - Payment provider answered 503 for order ORD-6155: {\"error\": \"service_unavailable\"}",
+  "17:29:32.268 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:32.768 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider answered 503 for order ORD-6200: {\"error\": \"service_unavailable\"}",
+  "17:29:32.768 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:33.225 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider answered 503 for order ORD-6220: {\"error\": \"service_unavailable\"}",
+  "17:29:33.225 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:33.800 ERROR [http-nio-8080-exec-7] PaymentClient - Payment provider answered 503 for order ORD-6260: {\"error\": \"service_unavailable\"}",
+  "17:29:33.800 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:34.115 INFO  [http-nio-8080-exec-17] ReportService - Report for day 8 rendered",
+  "17:29:34.353 ERROR [http-nio-8080-exec-6] PaymentClient - Payment provider answered 503 for order ORD-6277: {\"error\": \"service_unavailable\"}",
+  "17:29:34.354 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:34.963 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider answered 503 for order ORD-6308: {\"error\": \"service_unavailable\"}",
+  "17:29:34.963 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:35.386 ERROR [http-nio-8080-exec-14] PaymentClient - Payment provider answered 503 for order ORD-6328: {\"error\": \"service_unavailable\"}",
+  "17:29:35.387 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:35.960 ERROR [http-nio-8080-exec-23] PaymentClient - Payment provider answered 503 for order ORD-6356: {\"error\": \"service_unavailable\"}",
+  "17:29:35.961 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:36.408 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider answered 503 for order ORD-6378: {\"error\": \"service_unavailable\"}",
+  "17:29:36.408 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:36.850 ERROR [http-nio-8080-exec-4] PaymentClient - Payment provider answered 503 for order ORD-6404: {\"error\": \"service_unavailable\"}",
+  "17:29:36.850 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:37.327 ERROR [http-nio-8080-exec-8] PaymentClient - Payment provider answered 503 for order ORD-6433: {\"error\": \"service_unavailable\"}",
+  "17:29:37.327 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:37.975 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider answered 503 for order ORD-6449: {\"error\": \"service_unavailable\"}",
+  "17:29:37.975 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:38.497 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider answered 503 for order ORD-6483: {\"error\": \"service_unavailable\"}",
+  "17:29:38.497 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:38.986 ERROR [http-nio-8080-exec-13] PaymentClient - Payment provider answered 503 for order ORD-6505: {\"error\": \"service_unavailable\"}",
+  "17:29:38.986 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:39.449 ERROR [http-nio-8080-exec-5] PaymentClient - Payment provider answered 503 for order ORD-6535: {\"error\": \"service_unavailable\"}",
+  "17:29:39.449 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:39.515 WARN  [http-nio-8080-exec-6] ShopController - GET /categories/77/path not found",
+  "17:29:40.031 ERROR [http-nio-8080-exec-3] PaymentClient - Payment provider answered 503 for order ORD-6558: {\"error\": \"service_unavailable\"}",
+  "17:29:40.031 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:40.600 ERROR [http-nio-8080-exec-11] PaymentClient - Payment provider answered 503 for order ORD-6575: {\"error\": \"service_unavailable\"}",
+  "17:29:40.601 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:41.145 ERROR [http-nio-8080-exec-13] PaymentClient - Payment provider answered 503 for order ORD-6603: {\"error\": \"service_unavailable\"}",
+  "17:29:41.145 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:41.626 ERROR [http-nio-8080-exec-17] PaymentClient - Payment provider answered 503 for order ORD-6633: {\"error\": \"service_unavailable\"}",
+  "17:29:41.626 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:42.182 ERROR [http-nio-8080-exec-13] PaymentClient - Payment provider answered 503 for order ORD-6659: {\"error\": \"service_unavailable\"}",
+  "17:29:42.183 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:42.686 ERROR [http-nio-8080-exec-22] PaymentClient - Payment provider answered 503 for order ORD-6677: {\"error\": \"service_unavailable\"}",
+  "17:29:42.687 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:43.176 ERROR [http-nio-8080-exec-23] PaymentClient - Payment provider answered 503 for order ORD-6702: {\"error\": \"service_unavailable\"}",
+  "17:29:43.177 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:43.698 ERROR [http-nio-8080-exec-16] PaymentClient - Payment provider answered 503 for order ORD-6720: {\"error\": \"service_unavailable\"}",
+  "17:29:43.699 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:44.242 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider answered 503 for order ORD-6749: {\"error\": \"service_unavailable\"}",
+  "17:29:44.242 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:44.711 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider answered 503 for order ORD-6778: {\"error\": \"service_unavailable\"}",
+  "17:29:44.712 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:45.218 ERROR [http-nio-8080-exec-19] PaymentClient - Payment provider answered 503 for order ORD-6803: {\"error\": \"service_unavailable\"}",
+  "17:29:45.218 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:45.744 ERROR [http-nio-8080-exec-16] PaymentClient - Payment provider answered 503 for order ORD-6831: {\"error\": \"service_unavailable\"}",
+  "17:29:45.744 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:46.224 ERROR [http-nio-8080-exec-5] PaymentClient - Payment provider answered 503 for order ORD-6859: {\"error\": \"service_unavailable\"}",
+  "17:29:46.224 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:46.795 ERROR [http-nio-8080-exec-16] PaymentClient - Payment provider answered 503 for order ORD-6881: {\"error\": \"service_unavailable\"}",
+  "17:29:46.796 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:47.273 ERROR [http-nio-8080-exec-24] PaymentClient - Payment provider answered 503 for order ORD-6904: {\"error\": \"service_unavailable\"}",
+  "17:29:47.273 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:47.756 ERROR [http-nio-8080-exec-22] PaymentClient - Payment provider answered 503 for order ORD-6931: {\"error\": \"service_unavailable\"}",
+  "17:29:47.757 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:48.214 ERROR [http-nio-8080-exec-23] PaymentClient - Payment provider answered 503 for order ORD-6952: {\"error\": \"service_unavailable\"}",
+  "17:29:48.215 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:48.710 ERROR [http-nio-8080-exec-2] PaymentClient - Payment provider answered 503 for order ORD-6985: {\"error\": \"service_unavailable\"}",
+  "17:29:48.710 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:49.099 ERROR [http-nio-8080-exec-2] PaymentClient - Payment provider answered 503 for order ORD-7009: {\"error\": \"service_unavailable\"}",
+  "17:29:49.100 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:49.621 ERROR [http-nio-8080-exec-23] PaymentClient - Payment provider answered 503 for order ORD-7022: {\"error\": \"service_unavailable\"}",
+  "17:29:49.622 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:50.201 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider answered 503 for order ORD-7038: {\"error\": \"service_unavailable\"}",
+  "17:29:50.201 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:50.721 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider answered 503 for order ORD-7086: {\"error\": \"service_unavailable\"}",
+  "17:29:50.721 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:51.480 ERROR [http-nio-8080-exec-24] PaymentClient - Payment provider answered 503 for order ORD-7113: {\"error\": \"service_unavailable\"}",
+  "17:29:51.480 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:52.051 ERROR [http-nio-8080-exec-5] PaymentClient - Payment provider answered 503 for order ORD-7133: {\"error\": \"service_unavailable\"}",
+  "17:29:52.051 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:52.551 ERROR [http-nio-8080-exec-22] PaymentClient - Payment provider answered 503 for order ORD-7157: {\"error\": \"service_unavailable\"}",
+  "17:29:52.552 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:52.939 WARN  [http-nio-8080-exec-12] ShopController - GET /categories/77/path not found",
+  "17:29:53.046 ERROR [http-nio-8080-exec-13] PaymentClient - Payment provider answered 503 for order ORD-7179: {\"error\": \"service_unavailable\"}",
+  "17:29:53.047 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:53.624 ERROR [http-nio-8080-exec-4] PaymentClient - Payment provider answered 503 for order ORD-7210: {\"error\": \"service_unavailable\"}",
+  "17:29:53.624 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:54.117 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider answered 503 for order ORD-7233: {\"error\": \"service_unavailable\"}",
+  "17:29:54.118 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:54.552 ERROR [http-nio-8080-exec-18] PaymentClient - Payment provider answered 503 for order ORD-7255: {\"error\": \"service_unavailable\"}",
+  "17:29:54.553 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:54.991 ERROR [http-nio-8080-exec-5] PaymentClient - Payment provider answered 503 for order ORD-7273: {\"error\": \"service_unavailable\"}",
+  "17:29:54.992 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:55.514 ERROR [http-nio-8080-exec-22] PaymentClient - Payment provider answered 503 for order ORD-7308: {\"error\": \"service_unavailable\"}",
+  "17:29:55.515 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:55.889 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider answered 503 for order ORD-7329: {\"error\": \"service_unavailable\"}",
+  "17:29:55.890 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:56.565 ERROR [http-nio-8080-exec-3] PaymentClient - Payment provider answered 503 for order ORD-7360: {\"error\": \"service_unavailable\"}",
+  "17:29:56.565 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:56.910 ERROR [http-nio-8080-exec-1] PaymentClient - Payment provider answered 503 for order ORD-7380: {\"error\": \"service_unavailable\"}",
+  "17:29:56.910 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:57.449 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider answered 503 for order ORD-7404: {\"error\": \"service_unavailable\"}",
+  "17:29:57.449 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:57.962 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider answered 503 for order ORD-7438: {\"error\": \"service_unavailable\"}",
+  "17:29:57.963 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:58.475 ERROR [http-nio-8080-exec-15] PaymentClient - Payment provider answered 503 for order ORD-7452: {\"error\": \"service_unavailable\"}",
+  "17:29:58.476 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:58.935 ERROR [http-nio-8080-exec-4] PaymentClient - Payment provider answered 503 for order ORD-7482: {\"error\": \"service_unavailable\"}",
+  "17:29:58.935 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:29:59.488 ERROR [http-nio-8080-exec-22] PaymentClient - Payment provider answered 503 for order ORD-7500: {\"error\": \"service_unavailable\"}",
+  "17:29:59.489 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:30:00.178 ERROR [http-nio-8080-exec-18] PaymentClient - Payment provider answered 503 for order ORD-7526: {\"error\": \"service_unavailable\"}",
+  "17:30:00.178 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:30:00.654 ERROR [http-nio-8080-exec-5] PaymentClient - Payment provider answered 503 for order ORD-7556: {\"error\": \"service_unavailable\"}",
+  "17:30:00.655 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:30:01.135 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider answered 503 for order ORD-7581: {\"error\": \"service_unavailable\"}",
+  "17:30:01.136 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:30:01.731 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider answered 503 for order ORD-7608: {\"error\": \"service_unavailable\"}",
+  "17:30:01.731 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:30:02.177 ERROR [http-nio-8080-exec-24] PaymentClient - Payment provider answered 503 for order ORD-7631: {\"error\": \"service_unavailable\"}",
+  "17:30:02.178 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:30:02.634 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider answered 503 for order ORD-7659: {\"error\": \"service_unavailable\"}",
+  "17:30:02.634 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:30:03.181 ERROR [http-nio-8080-exec-1] PaymentClient - Payment provider answered 503 for order ORD-7678: {\"error\": \"service_unavailable\"}",
+  "17:30:03.182 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:30:03.745 ERROR [http-nio-8080-exec-19] PaymentClient - Payment provider answered 503 for order ORD-7713: {\"error\": \"service_unavailable\"}",
+  "17:30:03.745 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:30:04.272 ERROR [http-nio-8080-exec-17] PaymentClient - Payment provider answered 503 for order ORD-7724: {\"error\": \"service_unavailable\"}",
+  "17:30:04.273 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:30:04.737 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider answered 503 for order ORD-7762: {\"error\": \"service_unavailable\"}",
+  "17:30:04.737 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+  "17:30:05.223 ERROR [http-nio-8080-exec-11] PaymentClient - Payment provider answered 503 for order ORD-7777: {\"error\": \"service_unavailable\"}",
+  "17:30:05.224 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 503"
  ],
  "answer": {
   "category": "DOWNSTREAM_ERROR",

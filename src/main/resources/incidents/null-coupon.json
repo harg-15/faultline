@@ -2,7 +2,7 @@
  "id": "null-coupon",
  "title": "Some customers cannot order",
  "symptom": "Orders fail for some customers and work for others.",
- "failureStartsAtSecond": 29,
+ "failureStartsAtSecond": 37,
  "releasedDuringIncident": true,
  "changes": [
   {
@@ -40,11 +40,11 @@
   "open_requests": [
    [
     3,
-    14
+    8
    ],
    [
     6,
-    17
+    16
    ],
    [
     9,
@@ -52,153 +52,145 @@
    ],
    [
     12,
-    14
+    15
    ],
    [
     15,
-    13
+    22
    ],
    [
     18,
-    7
-   ],
-   [
-    30,
-    30
-   ],
-   [
-    33,
-    14
-   ],
-   [
-    36,
-    10
+    12
    ],
    [
     39,
-    11
+    17
    ],
    [
     42,
-    10
-   ],
-   [
-    45,
-    14
-   ],
-   [
-    48,
-    16
-   ],
-   [
-    51,
-    12
-   ],
-   [
-    54,
-    11
-   ],
-   [
-    57,
-    9
-   ],
-   [
-    60,
-    9
-   ],
-   [
-    63,
     8
    ],
    [
+    45,
+    16
+   ],
+   [
+    48,
+    13
+   ],
+   [
+    51,
+    14
+   ],
+   [
+    54,
+    13
+   ],
+   [
+    57,
+    6
+   ],
+   [
+    60,
+    10
+   ],
+   [
+    63,
+    6
+   ],
+   [
     66,
-    12
+    10
    ],
    [
     69,
-    11
+    8
+   ],
+   [
+    72,
+    14
+   ],
+   [
+    75,
+    7
    ]
   ],
   "heap_used_mb": [
    [
     3,
-    30.0
+    38.0
    ],
    [
     6,
-    38.9
+    36.8
    ],
    [
     9,
-    42.4
+    32.1
    ],
    [
     12,
-    28.2
-   ],
-   [
-    15,
-    29.2
-   ],
-   [
-    18,
-    31.6
-   ],
-   [
-    30,
-    28.2
-   ],
-   [
-    33,
-    27.5
-   ],
-   [
-    36,
-    29.6
-   ],
-   [
-    39,
-    33.9
-   ],
-   [
-    42,
-    40.2
-   ],
-   [
-    45,
-    28.7
-   ],
-   [
-    48,
-    33.5
-   ],
-   [
-    51,
-    36.9
-   ],
-   [
-    54,
-    40.6
-   ],
-   [
-    57,
-    28.1
-   ],
-   [
-    60,
-    33.2
-   ],
-   [
-    63,
     37.2
    ],
    [
+    15,
+    32.1
+   ],
+   [
+    18,
+    38.3
+   ],
+   [
+    39,
+    34.9
+   ],
+   [
+    42,
+    32.8
+   ],
+   [
+    45,
+    40.3
+   ],
+   [
+    48,
+    34.1
+   ],
+   [
+    51,
+    32.0
+   ],
+   [
+    54,
+    31.2
+   ],
+   [
+    57,
+    41.1
+   ],
+   [
+    60,
+    38.9
+   ],
+   [
+    63,
+    36.1
+   ],
+   [
     66,
-    40.5
+    34.2
    ],
    [
     69,
-    28.7
+    32.8
+   ],
+   [
+    72,
+    39.7
+   ],
+   [
+    75,
+    37.1
    ]
   ],
   "heap_max_mb": [
@@ -227,18 +219,6 @@
     164.4
    ],
    [
-    30,
-    164.4
-   ],
-   [
-    33,
-    164.4
-   ],
-   [
-    36,
-    164.4
-   ],
-   [
     39,
     164.4
    ],
@@ -280,88 +260,92 @@
    ],
    [
     69,
+    164.4
+   ],
+   [
+    72,
+    164.4
+   ],
+   [
+    75,
     164.4
    ]
   ],
   "db_connections_active": [
    [
     3,
-    4.0
+    8.0
    ],
    [
     6,
-    10.0
+    9.0
    ],
    [
     9,
-    8.0
+    6.0
    ],
    [
     12,
-    9.0
+    10.0
    ],
    [
     15,
-    8.0
-   ],
-   [
-    18,
-    5.0
-   ],
-   [
-    30,
-    2.0
-   ],
-   [
-    33,
-    8.0
-   ],
-   [
-    36,
-    7.0
-   ],
-   [
-    39,
-    6.0
-   ],
-   [
-    42,
-    8.0
-   ],
-   [
-    45,
-    10.0
-   ],
-   [
-    48,
-    10.0
-   ],
-   [
-    51,
-    7.0
-   ],
-   [
-    54,
-    6.0
-   ],
-   [
-    57,
-    7.0
-   ],
-   [
-    60,
     9.0
    ],
    [
-    63,
-    6.0
+    18,
+    8.0
    ],
    [
-    66,
+    39,
     10.0
    ],
    [
+    42,
+    7.0
+   ],
+   [
+    45,
+    6.0
+   ],
+   [
+    48,
+    8.0
+   ],
+   [
+    51,
+    8.0
+   ],
+   [
+    54,
+    10.0
+   ],
+   [
+    57,
+    8.0
+   ],
+   [
+    60,
+    7.0
+   ],
+   [
+    63,
+    5.0
+   ],
+   [
+    66,
+    9.0
+   ],
+   [
     69,
+    4.0
+   ],
+   [
+    72,
+    8.0
+   ],
+   [
+    75,
     8.0
    ]
   ],
@@ -372,7 +356,7 @@
    ],
    [
     6,
-    4.0
+    0.0
    ],
    [
     9,
@@ -380,7 +364,7 @@
    ],
    [
     12,
-    0.0
+    4.0
    ],
    [
     15,
@@ -391,20 +375,8 @@
     0.0
    ],
    [
-    30,
-    19.0
-   ],
-   [
-    33,
-    0.0
-   ],
-   [
-    36,
-    0.0
-   ],
-   [
     39,
-    0.0
+    4.0
    ],
    [
     42,
@@ -412,11 +384,11 @@
    ],
    [
     45,
-    4.0
+    0.0
    ],
    [
     48,
-    5.0
+    0.0
    ],
    [
     51,
@@ -440,10 +412,18 @@
    ],
    [
     66,
-    3.0
+    0.0
    ],
    [
     69,
+    0.0
+   ],
+   [
+    72,
+    0.0
+   ],
+   [
+    75,
     0.0
    ]
   ],
@@ -473,18 +453,6 @@
     10.0
    ],
    [
-    30,
-    10.0
-   ],
-   [
-    33,
-    10.0
-   ],
-   [
-    36,
-    10.0
-   ],
-   [
     39,
     10.0
    ],
@@ -526,89 +494,93 @@
    ],
    [
     69,
+    10.0
+   ],
+   [
+    72,
+    10.0
+   ],
+   [
+    75,
     10.0
    ]
   ],
   "web_threads_busy": [
    [
     3,
-    10.0
+    13.0
    ],
    [
     6,
-    18.0
+    13.0
    ],
    [
     9,
-    14.0
+    13.0
    ],
    [
     12,
-    14.0
-   ],
-   [
-    15,
-    13.0
-   ],
-   [
-    18,
-    10.0
-   ],
-   [
-    30,
-    22.0
-   ],
-   [
-    33,
-    10.0
-   ],
-   [
-    36,
-    9.0
-   ],
-   [
-    39,
-    14.0
-   ],
-   [
-    42,
-    10.0
-   ],
-   [
-    45,
-    15.0
-   ],
-   [
-    48,
     17.0
    ],
    [
-    51,
-    8.0
+    15,
+    12.0
    ],
    [
-    54,
-    10.0
-   ],
-   [
-    57,
-    10.0
-   ],
-   [
-    60,
-    11.0
-   ],
-   [
-    63,
-    9.0
-   ],
-   [
-    66,
+    18,
     13.0
    ],
    [
-    69,
+    39,
+    19.0
+   ],
+   [
+    42,
+    9.0
+   ],
+   [
+    45,
     12.0
+   ],
+   [
+    48,
+    12.0
+   ],
+   [
+    51,
+    13.0
+   ],
+   [
+    54,
+    12.0
+   ],
+   [
+    57,
+    8.0
+   ],
+   [
+    60,
+    8.0
+   ],
+   [
+    63,
+    5.0
+   ],
+   [
+    66,
+    10.0
+   ],
+   [
+    69,
+    8.0
+   ],
+   [
+    72,
+    14.0
+   ],
+   [
+    75,
+    7.0
    ]
   ],
   "web_threads_max": [
@@ -637,18 +609,6 @@
     60.0
    ],
    [
-    30,
-    60.0
-   ],
-   [
-    33,
-    60.0
-   ],
-   [
-    36,
-    60.0
-   ],
-   [
     39,
     60.0
    ],
@@ -690,173 +650,173 @@
    ],
    [
     69,
+    60.0
+   ],
+   [
+    72,
+    60.0
+   ],
+   [
+    75,
     60.0
    ]
   ],
   "cpu_percent": [
    [
     3,
-    96.8
+    72.7
    ],
    [
     6,
-    84.1
+    80.6
    ],
    [
     9,
-    44.5
+    74.0
    ],
    [
     12,
-    40.5
+    58.5
    ],
    [
     15,
-    34.0
+    63.5
    ],
    [
     18,
-    41.2
-   ],
-   [
-    30,
-    95.7
-   ],
-   [
-    33,
-    93.6
-   ],
-   [
-    36,
-    57.3
+    69.1
    ],
    [
     39,
-    49.2
+    93.8
    ],
    [
     42,
-    47.2
+    95.6
    ],
    [
     45,
-    36.0
+    78.6
    ],
    [
     48,
-    38.8
+    60.8
    ],
    [
     51,
-    36.3
+    41.8
    ],
    [
     54,
-    32.3
+    41.7
    ],
    [
     57,
-    34.7
+    43.0
    ],
    [
     60,
-    43.5
+    61.2
    ],
    [
     63,
-    53.5
+    47.3
    ],
    [
     66,
-    38.2
+    42.5
    ],
    [
     69,
-    37.0
+    40.0
+   ],
+   [
+    72,
+    40.6
+   ],
+   [
+    75,
+    38.3
    ]
   ],
   "requests_per_second": [
    [
     3,
-    77.3
+    73.0
    ],
    [
     6,
-    90.3
+    95.7
    ],
    [
     9,
-    105.3
+    103.7
    ],
    [
     12,
-    98.7
+    87.7
    ],
    [
     15,
-    95.0
+    94.7
    ],
    [
     18,
-    103.3
-   ],
-   [
-    33,
-    75.3
-   ],
-   [
-    36,
-    90.7
-   ],
-   [
-    39,
-    104.0
+    99.3
    ],
    [
     42,
-    115.7
+    89.0
    ],
    [
     45,
-    108.7
+    91.7
    ],
    [
     48,
-    107.3
+    83.3
    ],
    [
     51,
-    98.3
+    102.3
    ],
    [
     54,
-    102.7
+    113.0
    ],
    [
     57,
-    110.0
-   ],
-   [
-    60,
-    113.3
-   ],
-   [
-    63,
     106.0
    ],
    [
+    60,
+    103.0
+   ],
+   [
+    63,
+    103.0
+   ],
+   [
     66,
-    103.3
+    111.0
    ],
    [
     69,
-    108.0
+    110.3
+   ],
+   [
+    72,
+    88.7
+   ],
+   [
+    75,
+    105.7
    ]
   ],
   "error_rate_percent": [
    [
     3,
-    0.9
+    0.0
    ],
    [
     6,
@@ -879,227 +839,180 @@
     0.0
    ],
    [
-    33,
-    25.2
-   ],
-   [
-    36,
-    23.2
-   ],
-   [
-    39,
-    24.4
-   ],
-   [
     42,
-    20.7
+    25.1
    ],
    [
     45,
-    27.0
+    22.2
    ],
    [
     48,
-    21.7
+    28.0
    ],
    [
     51,
-    24.4
+    27.0
    ],
    [
     54,
-    24.0
+    20.9
    ],
    [
     57,
-    19.4
+    24.5
    ],
    [
     60,
-    22.1
+    25.2
    ],
    [
     63,
-    26.7
+    24.3
    ],
    [
     66,
-    20.0
+    21.0
    ],
    [
     69,
-    27.2
+    25.7
+   ],
+   [
+    72,
+    28.6
+   ],
+   [
+    75,
+    24.6
    ]
   ],
   "response_time_p95_ms": [
    [
     3,
-    1002.2
+    344.6
    ],
    [
     6,
-    452.4
+    387.8
    ],
    [
     9,
-    443.1
+    398.9
    ],
    [
     12,
-    416.7
+    470.1
    ],
    [
     15,
-    463.0
+    436.8
    ],
    [
     18,
-    394.1
-   ],
-   [
-    33,
-    1098.3
-   ],
-   [
-    36,
-    544.8
-   ],
-   [
-    39,
-    397.8
+    435.6
    ],
    [
     42,
-    311.6
+    517.1
    ],
    [
     45,
-    343.3
+    418.9
    ],
    [
     48,
-    411.6
+    500.0
    ],
    [
     51,
-    487.5
+    337.2
    ],
    [
     54,
-    397.1
+    367.1
    ],
    [
     57,
-    325.3
+    467.7
    ],
    [
     60,
-    358.3
+    383.1
    ],
    [
     63,
-    397.4
+    389.1
    ],
    [
     66,
-    437.3
+    281.2
    ],
    [
     69,
-    407.6
+    363.1
+   ],
+   [
+    72,
+    584.5
+   ],
+   [
+    75,
+    432.6
    ]
   ]
  },
  "log": [
-  "16:46:22.778 INFO  [http-nio-8080-exec-5] ReportService - Report for day 25 rendered",
-  "16:46:22.907 WARN  [http-nio-8080-exec-18] ShopController - GET /categories/77/path not found",
-  "16:46:23.110 WARN  [http-nio-8080-exec-24] ShopController - GET /categories/77/path not found",
-  "16:46:23.571 INFO  [http-nio-8080-exec-6] ReportService - Report for day 3 rendered",
-  "16:46:23.678 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5003 placed by tara, total 277, payment pay_192931",
-  "16:46:23.678 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5012 placed by vikram, total 515, payment pay_806124",
-  "16:46:23.678 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5007 placed by vikram, total 822, payment pay_714338",
-  "16:46:23.678 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-5015 placed by tara, total 438, payment pay_372316",
-  "16:46:23.678 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-5008 placed by ishaan, total 224, payment pay_884536",
-  "16:46:23.678 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5009 placed by vikram, total 799, payment pay_813532",
-  "16:46:23.790 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "org.springframework.transaction.CannotCreateTransactionException: Could not open JDBC Connection for transaction",
-  "\tat org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:308)",
-  "\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.startTransaction(AbstractPlatformTransactionManager.java:521)",
-  "\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.getTransaction(AbstractPlatformTransactionManager.java:394)",
-  "\tat org.springframework.transaction.support.TransactionTemplate.execute(TransactionTemplate.java:123)",
-  "\tat com.shop.OrderService.place(OrderService.java:40)",
-  "\tat com.shop.ShopController.order(ShopController.java:33)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=7, active=7, idle=0, waiting=10)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
-  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
-  "\tat org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:259)",
-  "16:46:23.790 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
-  "org.springframework.transaction.CannotCreateTransactionException: Could not open JDBC Connection for transaction",
-  "\tat org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:308)",
-  "\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.startTransaction(AbstractPlatformTransactionManager.java:521)",
-  "\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.getTransaction(AbstractPlatformTransactionManager.java:394)",
-  "\tat org.springframework.transaction.support.TransactionTemplate.execute(TransactionTemplate.java:123)",
-  "\tat com.shop.OrderService.place(OrderService.java:40)",
-  "\tat com.shop.ShopController.order(ShopController.java:33)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=7, active=7, idle=0, waiting=9)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
-  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
-  "\tat org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:259)",
-  "16:46:24.032 WARN  [http-nio-8080-exec-8] ShopController - GET /categories/77/path not found",
-  "16:46:24.124 INFO  [http-nio-8080-exec-18] ReportService - Report for day 20 rendered",
-  "16:46:24.410 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5034 placed by vikram, total 753, payment pay_151157",
-  "16:46:24.473 INFO  [http-nio-8080-exec-15] ReportService - Report for day 18 rendered",
-  "16:46:24.493 WARN  [http-nio-8080-exec-14] ShopController - GET /categories/77/path not found",
-  "16:46:24.773 WARN  [http-nio-8080-exec-7] ShopController - GET /categories/77/path not found",
-  "16:46:24.773 INFO  [http-nio-8080-exec-21] ReportService - Report for day 27 rendered",
-  "16:46:24.972 INFO  [http-nio-8080-exec-17] ReportService - Report for day 11 rendered",
-  "16:46:25.203 WARN  [http-nio-8080-exec-12] ShopController - GET /categories/77/path not found",
-  "16:46:25.288 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5085 placed by neel, total 221, payment pay_748482",
-  "16:46:26.189 INFO  [http-nio-8080-exec-30] OrderService - Order ORD-5128 placed by tara, total 239, payment pay_965336",
-  "16:46:27.078 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-5164 placed by ishaan, total 835, payment pay_446444",
-  "16:46:27.806 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-5189 placed by neel, total 239, payment pay_419646",
-  "16:46:28.815 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5241 placed by neel, total 560, payment pay_771742",
-  "16:46:29.633 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5280 placed by ishaan, total 280, payment pay_082119",
-  "16:46:30.411 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-5322 placed by tara, total 764, payment pay_008953",
-  "16:46:31.221 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5357 placed by zoya, total 567, payment pay_228873",
-  "16:46:31.941 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-5397 placed by ishaan, total 782, payment pay_048419",
-  "16:46:32.768 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-5451 placed by zoya, total 132, payment pay_968245",
-  "16:46:33.513 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-5486 placed by zoya, total 238, payment pay_490378",
-  "16:46:33.756 WARN  [http-nio-8080-exec-5] ShopController - GET /categories/77/path not found",
-  "16:46:34.353 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5524 placed by neel, total 799, payment pay_251543",
-  "16:46:35.313 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-5563 placed by asha, total 743, payment pay_985531",
-  "16:46:35.967 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5606 placed by ishaan, total 303, payment pay_457145",
-  "16:46:36.803 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-5626 placed by neel, total 677, payment pay_072442",
-  "16:46:37.543 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-5687 placed by ishaan, total 129, payment pay_839149",
-  "16:46:38.393 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5723 placed by neel, total 507, payment pay_130127",
-  "16:46:39.003 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-5761 placed by vikram, total 426, payment pay_672437",
-  "16:46:39.749 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5807 placed by ishaan, total 267, payment pay_863349",
-  "16:46:40.442 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-5845 placed by asha, total 102, payment pay_802705",
-  "16:46:41.063 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-5870 placed by ishaan, total 722, payment pay_925115",
-  "16:46:41.981 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-5917 placed by neel, total 837, payment pay_774780",
-  "16:46:42.784 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5969 placed by vikram, total 142, payment pay_005467",
-  "16:46:43.494 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...",
-  "16:46:43.499 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.",
-  "16:46:45.713 INFO  [main] ShopApplication - Starting ShopApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/shop.jar started by root in /)",
-  "16:46:45.718 INFO  [main] ShopApplication - No active profile set, falling back to 1 default profile: \"default\"",
-  "16:46:51.540 INFO  [main] ShopApplication - Started ShopApplication in 6.618 seconds (process running for 7.492)",
-  "16:46:52.295 INFO  [http-nio-8080-exec-7] HikariDataSource - HikariPool-1 - Starting...",
-  "16:46:52.375 INFO  [http-nio-8080-exec-7] HikariDataSource - HikariPool-1 - Start completed.",
-  "16:46:52.736 WARN  [http-nio-8080-exec-3] CatalogService - Slow query took 505 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:46:52.778 WARN  [http-nio-8080-exec-1] CatalogService - Slow query took 546 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:46:52.781 WARN  [http-nio-8080-exec-5] CatalogService - Slow query took 549 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:46:52.786 WARN  [http-nio-8080-exec-2] CatalogService - Slow query took 554 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:46:52.800 WARN  [http-nio-8080-exec-7] CatalogService - Slow query took 568 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:46:52.803 WARN  [http-nio-8080-exec-13] CatalogService - Slow query took 510 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:46:52.982 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:46:52.983 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
-  "16:46:53.131 ERROR [http-nio-8080-exec-30] ShopController - POST /orders failed with 500",
-  "16:46:53.176 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
-  "16:46:53.292 ERROR [http-nio-8080-exec-3] ShopController - GET /products/search failed with 500",
+  "17:30:39.160 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5023 placed by vikram, total 799, payment pay_365307",
+  "17:30:39.217 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5024 placed by tara, total 234, payment pay_412390",
+  "17:30:39.313 INFO  [http-nio-8080-exec-1] ReportService - Report for day 3 rendered",
+  "17:30:39.329 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5025 placed by ishaan, total 586, payment pay_356425",
+  "17:30:39.393 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5027 placed by neel, total 277, payment pay_754707",
+  "17:30:39.493 WARN  [http-nio-8080-exec-5] ShopController - GET /categories/77/path not found",
+  "17:30:39.505 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5026 placed by zoya, total 798, payment pay_869357",
+  "17:30:39.589 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5028 placed by ishaan, total 517, payment pay_429998",
+  "17:30:39.923 INFO  [http-nio-8080-exec-3] ReportService - Report for day 5 rendered",
+  "17:30:40.258 WARN  [http-nio-8080-exec-11] ShopController - GET /categories/77/path not found",
+  "17:30:40.772 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-5056 placed by ishaan, total 699, payment pay_193297",
+  "17:30:40.886 INFO  [http-nio-8080-exec-15] ReportService - Report for day 26 rendered",
+  "17:30:41.115 WARN  [http-nio-8080-exec-1] ShopController - GET /categories/77/path not found",
+  "17:30:41.267 WARN  [http-nio-8080-exec-1] ShopController - GET /categories/77/path not found",
+  "17:30:41.403 WARN  [http-nio-8080-exec-10] ShopController - GET /categories/77/path not found",
+  "17:30:41.640 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-5109 placed by vikram, total 104, payment pay_635073",
+  "17:30:41.834 INFO  [http-nio-8080-exec-18] ReportService - Report for day 24 rendered",
+  "17:30:41.839 WARN  [http-nio-8080-exec-4] ShopController - GET /categories/77/path not found",
+  "17:30:42.376 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5140 placed by neel, total 654, payment pay_194868",
+  "17:30:43.216 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5177 placed by zoya, total 798, payment pay_628450",
+  "17:30:44.097 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5218 placed by vikram, total 487, payment pay_009731",
+  "17:30:44.907 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-5267 placed by vikram, total 545, payment pay_721589",
+  "17:30:45.436 INFO  [http-nio-8080-exec-5] ReportService - Report for day 2 rendered",
+  "17:30:45.692 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5309 placed by asha, total 116, payment pay_800272",
+  "17:30:46.552 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5346 placed by ishaan, total 110, payment pay_331825",
+  "17:30:47.089 INFO  [http-nio-8080-exec-13] ReportService - Report for day 19 rendered",
+  "17:30:47.475 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5386 placed by neel, total 287, payment pay_138742",
+  "17:30:48.245 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5412 placed by tara, total 831, payment pay_728335",
+  "17:30:49.119 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5465 placed by tara, total 249, payment pay_330152",
+  "17:30:50.150 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-5505 placed by neel, total 735, payment pay_153943",
+  "17:30:51.152 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5543 placed by zoya, total 490, payment pay_497938",
+  "17:30:51.922 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-5568 placed by tara, total 509, payment pay_241966",
+  "17:30:52.784 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5629 placed by neel, total 268, payment pay_763186",
+  "17:30:52.969 WARN  [http-nio-8080-exec-22] ShopController - GET /categories/77/path not found",
+  "17:30:53.624 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5669 placed by vikram, total 498, payment pay_152921",
+  "17:30:54.612 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5695 placed by zoya, total 835, payment pay_298996",
+  "17:30:55.354 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5745 placed by asha, total 106, payment pay_651695",
+  "17:30:56.195 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-5782 placed by zoya, total 815, payment pay_609932",
+  "17:30:56.975 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-5810 placed by vikram, total 644, payment pay_455123",
+  "17:30:57.666 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-5861 placed by ishaan, total 794, payment pay_621204",
+  "17:30:58.537 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-5911 placed by tara, total 138, payment pay_886331",
+  "17:30:59.674 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...",
+  "17:30:59.679 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.",
+  "17:31:02.589 INFO  [main] ShopApplication - Starting ShopApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/shop.jar started by root in /)",
+  "17:31:02.604 INFO  [main] ShopApplication - No active profile set, falling back to 1 default profile: \"default\"",
+  "17:31:13.471 INFO  [main] ShopApplication - Started ShopApplication in 12.2 seconds (process running for 13.22)",
+  "17:31:14.276 INFO  [http-nio-8080-exec-3] HikariDataSource - HikariPool-1 - Starting...",
+  "17:31:14.312 INFO  [http-nio-8080-exec-3] HikariDataSource - HikariPool-1 - Start completed.",
+  "17:31:14.877 WARN  [http-nio-8080-exec-2] CatalogService - Slow query took 637 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
+  "17:31:14.870 ERROR [http-nio-8080-exec-3] ShopController - GET /products/search failed with 500",
   "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
   "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
@@ -1107,108 +1020,160 @@
   "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:798)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.queryForList(JdbcTemplate.java:937)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=4, active=4, idle=0, waiting=19)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 502ms (total=1, active=1, idle=0, waiting=0)",
   "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
   "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
   "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
-  "16:46:53.393 ERROR [http-nio-8080-exec-28] ShopController - GET /categories/3/path failed with 500",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:107)",
+  "17:31:14.871 ERROR [http-nio-8080-exec-5] ShopController - GET /products/search failed with 500",
   "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
   "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:721)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:882)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForMap(JdbcTemplate.java:911)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=5, active=5, idle=0, waiting=16)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:798)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForList(JdbcTemplate.java:937)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 502ms (total=1, active=1, idle=0, waiting=0)",
   "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
   "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
   "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
-  "16:46:53.395 ERROR [http-nio-8080-exec-21] ShopController - GET /categories/3/path failed with 500",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:107)",
+  "17:31:14.861 ERROR [http-nio-8080-exec-4] ShopController - GET /products/search failed with 500",
   "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:721)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:882)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForMap(JdbcTemplate.java:911)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=5, active=5, idle=0, waiting=15)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
-  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
-  "16:46:54.380 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-6009 placed by ishaan, total 473, payment pay_683456",
-  "16:46:54.407 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
-  "16:46:55.236 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
-  "16:46:55.945 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-6098 placed by ishaan, total 522, payment pay_537175",
-  "16:46:56.431 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
-  "16:46:57.363 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-6171 placed by zoya, total 513, payment pay_626973",
-  "16:46:57.781 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
-  "16:46:58.939 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
-  "16:46:59.046 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-6245 placed by neel, total 503, payment pay_066617",
-  "16:46:59.780 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:47:00.319 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-6319 placed by asha, total 434, payment pay_871991",
-  "16:47:00.919 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:47:01.701 WARN  [http-nio-8080-exec-29] ShopController - GET /categories/77/path not found",
-  "16:47:01.810 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-6399 placed by ishaan, total 108, payment pay_516339",
-  "16:47:02.008 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:47:02.935 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:47:02.984 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-6463 placed by zoya, total 560, payment pay_068188",
-  "16:47:04.085 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
-  "16:47:04.135 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-6530 placed by zoya, total 97, payment pay_230601",
-  "16:47:05.002 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
-  "16:47:05.389 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-6605 placed by ishaan, total 228, payment pay_022284",
-  "16:47:05.820 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:47:06.783 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
-  "16:47:07.078 INFO  [http-nio-8080-exec-18] ReportService - Report for day 29 rendered",
-  "16:47:07.252 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-6696 placed by zoya, total 231, payment pay_517620",
-  "16:47:07.502 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:47:08.397 ERROR [http-nio-8080-exec-30] ShopController - POST /orders failed with 500",
-  "16:47:08.933 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-6780 placed by tara, total 794, payment pay_572123",
-  "16:47:09.599 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
-  "16:47:10.336 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-6859 placed by tara, total 108, payment pay_870387",
-  "16:47:10.632 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
-  "16:47:11.638 INFO  [http-nio-8080-exec-27] OrderService - Order ORD-6922 placed by ishaan, total 474, payment pay_843810",
-  "16:47:11.763 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
-  "16:47:12.930 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
-  "16:47:13.083 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-6996 placed by vikram, total 418, payment pay_296914",
-  "16:47:13.779 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
-  "16:47:14.138 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-7067 placed by vikram, total 495, payment pay_529690",
-  "16:47:14.733 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
-  "16:47:14.865 WARN  [http-nio-8080-exec-16] ShopController - GET /categories/77/path not found",
-  "16:47:15.739 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:47:15.800 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-7146 placed by neel, total 769, payment pay_649187",
-  "16:47:16.860 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
-  "16:47:17.251 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-7222 placed by neel, total 476, payment pay_198181",
-  "16:47:17.986 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:47:18.629 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-7291 placed by vikram, total 231, payment pay_473691",
-  "16:47:19.137 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
-  "16:47:20.055 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-7367 placed by neel, total 102, payment pay_980582",
-  "16:47:20.119 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
-  "16:47:21.204 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:47:21.551 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-7441 placed by ishaan, total 264, payment pay_852661",
-  "16:47:22.189 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:47:23.075 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-7511 placed by ishaan, total 265, payment pay_914865",
-  "16:47:23.277 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
-  "16:47:24.132 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:47:25.049 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-7609 placed by zoya, total 820, payment pay_140869",
-  "16:47:25.052 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
-  "16:47:26.074 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
-  "16:47:26.776 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-7699 placed by ishaan, total 270, payment pay_760679",
-  "16:47:27.475 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
-  "16:47:28.106 INFO  [http-nio-8080-exec-30] OrderService - Order ORD-7751 placed by zoya, total 221, payment pay_898809",
-  "16:47:28.417 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
-  "16:47:29.192 WARN  [http-nio-8080-exec-10] ShopController - GET /categories/77/path not found",
-  "16:47:29.280 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
-  "16:47:29.758 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-7847 placed by asha, total 205, payment pay_424656",
-  "16:47:30.202 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
-  "16:47:31.123 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:47:31.178 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-7927 placed by neel, total 127, payment pay_176823",
-  "16:47:31.949 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500"
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 502ms (total=1, active=1, idle=0, waiting=0)",
+  "17:31:16.873 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "\tat com.shop.OrderService.discount(OrderService.java:62)",
+  "\tat com.shop.OrderService.lambda$place$0(OrderService.java:47)",
+  "\tat org.springframework.transaction.support.TransactionTemplate.execute(TransactionTemplate.java:126)",
+  "\tat com.shop.OrderService.place(OrderService.java:40)",
+  "\tat com.shop.ShopController.order(ShopController.java:33)",
+  "\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)",
+  "17:31:16.872 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "\tat com.shop.OrderService.discount(OrderService.java:62)",
+  "\tat com.shop.OrderService.lambda$place$0(OrderService.java:47)",
+  "\tat org.springframework.transaction.support.TransactionTemplate.execute(TransactionTemplate.java:126)",
+  "\tat com.shop.OrderService.place(OrderService.java:40)",
+  "\tat com.shop.ShopController.order(ShopController.java:33)",
+  "\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)",
+  "17:31:16.898 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:16.904 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:16.960 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:17.061 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:17.405 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5940 placed by asha, total 116, payment pay_352868",
+  "17:31:18.358 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:19.249 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:19.474 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-6031 placed by neel, total 796, payment pay_596490",
+  "17:31:20.473 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:21.010 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-6111 placed by neel, total 135, payment pay_979828",
+  "17:31:21.594 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:22.655 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-6184 placed by ishaan, total 265, payment pay_106483",
+  "17:31:22.988 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:23.943 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:24.279 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-6263 placed by ishaan, total 104, payment pay_393255",
+  "17:31:24.529 WARN  [http-nio-8080-exec-19] ShopController - GET /categories/77/path not found",
+  "17:31:24.997 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:26.140 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:26.293 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-6343 placed by vikram, total 461, payment pay_293808",
+  "17:31:27.101 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:27.753 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-6431 placed by zoya, total 256, payment pay_802850",
+  "17:31:27.968 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:29.053 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:29.112 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-6503 placed by zoya, total 113, payment pay_618298",
+  "17:31:29.994 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:30.462 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-6573 placed by asha, total 546, payment pay_368010",
+  "17:31:30.982 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:31.724 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-6648 placed by ishaan, total 143, payment pay_696790",
+  "17:31:31.980 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:33.059 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-6709 placed by neel, total 802, payment pay_124042",
+  "17:31:33.121 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:33.795 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:34.546 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-6793 placed by zoya, total 685, payment pay_649260",
+  "17:31:35.166 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:35.560 WARN  [http-nio-8080-exec-14] ShopController - GET /categories/77/path not found",
+  "17:31:35.987 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:35.991 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-6871 placed by neel, total 605, payment pay_676394",
+  "17:31:36.826 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:37.321 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-6952 placed by neel, total 134, payment pay_700146",
+  "17:31:37.805 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:38.705 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-7008 placed by neel, total 551, payment pay_088668",
+  "17:31:38.849 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:39.975 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:40.234 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-7092 placed by tara, total 438, payment pay_904788",
+  "17:31:40.855 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:41.874 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:42.037 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-7182 placed by ishaan, total 634, payment pay_798099",
+  "17:31:42.746 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:43.697 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-7263 placed by neel, total 470, payment pay_005203",
+  "17:31:43.760 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:44.728 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-7322 placed by zoya, total 421, payment pay_658619",
+  "17:31:45.150 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:45.792 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:46.141 INFO  [http-nio-8080-exec-23] ReportService - Report for day 11 rendered",
+  "17:31:46.582 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:46.685 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-7430 placed by neel, total 240, payment pay_097223",
+  "17:31:46.834 WARN  [http-nio-8080-exec-13] ShopController - GET /categories/77/path not found",
+  "17:31:47.802 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:47.973 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-7499 placed by ishaan, total 265, payment pay_721067",
+  "17:31:48.569 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:49.512 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:49.804 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-7593 placed by zoya, total 672, payment pay_174199",
+  "17:31:50.631 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:51.640 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:51.958 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-7680 placed by asha, total 215, payment pay_096975",
+  "17:31:52.676 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:53.451 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-7757 placed by vikram, total 539, payment pay_337187",
+  "17:31:53.497 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:54.492 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+  "17:31:55.024 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-7841 placed by vikram, total 204, payment pay_683313",
+  "17:31:55.327 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
+  "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null"
  ],
  "answer": {
   "category": "CODE_BUG",

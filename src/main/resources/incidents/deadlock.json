@@ -2,7 +2,7 @@
  "id": "deadlock",
  "title": "Some orders fail at random",
  "symptom": "A share of orders fails while others with the same products succeed.",
- "failureStartsAtSecond": 28,
+ "failureStartsAtSecond": 37,
  "releasedDuringIncident": true,
  "changes": [
   {
@@ -40,157 +40,157 @@
   "open_requests": [
    [
     3,
-    23
-   ],
-   [
-    6,
     16
    ],
    [
-    9,
-    11
-   ],
-   [
-    12,
-    13
-   ],
-   [
-    15,
-    11
-   ],
-   [
-    18,
-    11
-   ],
-   [
-    30,
-    22
-   ],
-   [
-    33,
-    26
-   ],
-   [
-    36,
-    29
-   ],
-   [
-    39,
-    12
-   ],
-   [
-    42,
-    22
-   ],
-   [
-    45,
+    6,
     19
    ],
    [
+    9,
+    13
+   ],
+   [
+    12,
+    18
+   ],
+   [
+    15,
+    13
+   ],
+   [
+    18,
+    15
+   ],
+   [
+    39,
+    19
+   ],
+   [
+    42,
+    21
+   ],
+   [
+    45,
+    24
+   ],
+   [
     48,
-    23
+    21
    ],
    [
     51,
-    29
-   ],
-   [
-    54,
     20
    ],
    [
+    54,
+    17
+   ],
+   [
     57,
-    14
+    22
    ],
    [
     60,
-    8
+    25
    ],
    [
     63,
-    14
+    26
    ],
    [
     66,
-    27
+    18
+   ],
+   [
+    69,
+    24
+   ],
+   [
+    72,
+    28
+   ],
+   [
+    75,
+    20
    ]
   ],
   "heap_used_mb": [
    [
     3,
-    35.6
+    37.1
    ],
    [
     6,
-    40.1
+    33.7
    ],
    [
     9,
-    40.5
-   ],
-   [
-    12,
-    44.2
-   ],
-   [
-    15,
-    27.9
-   ],
-   [
-    18,
-    29.2
-   ],
-   [
-    30,
-    32.7
-   ],
-   [
-    33,
-    35.6
-   ],
-   [
-    36,
-    29.9
-   ],
-   [
-    39,
-    27.8
-   ],
-   [
-    42,
-    36.2
-   ],
-   [
-    45,
-    29.7
-   ],
-   [
-    48,
-    30.7
-   ],
-   [
-    51,
-    40.5
-   ],
-   [
-    54,
-    34.8
-   ],
-   [
-    57,
-    30.3
-   ],
-   [
-    60,
-    42.4
-   ],
-   [
-    63,
     38.0
    ],
    [
+    12,
+    30.0
+   ],
+   [
+    15,
+    34.5
+   ],
+   [
+    18,
+    40.6
+   ],
+   [
+    39,
+    37.0
+   ],
+   [
+    42,
+    37.6
+   ],
+   [
+    45,
+    31.7
+   ],
+   [
+    48,
+    40.7
+   ],
+   [
+    51,
+    32.9
+   ],
+   [
+    54,
+    42.1
+   ],
+   [
+    57,
+    35.4
+   ],
+   [
+    60,
+    28.6
+   ],
+   [
+    63,
+    42.6
+   ],
+   [
     66,
-    31.2
+    34.7
+   ],
+   [
+    69,
+    27.4
+   ],
+   [
+    72,
+    37.5
+   ],
+   [
+    75,
+    30.2
    ]
   ],
   "heap_max_mb": [
@@ -219,18 +219,6 @@
     164.4
    ],
    [
-    30,
-    164.4
-   ],
-   [
-    33,
-    164.4
-   ],
-   [
-    36,
-    164.4
-   ],
-   [
     39,
     164.4
    ],
@@ -269,12 +257,24 @@
    [
     66,
     164.4
+   ],
+   [
+    69,
+    164.4
+   ],
+   [
+    72,
+    164.4
+   ],
+   [
+    75,
+    164.4
    ]
   ],
   "db_connections_active": [
    [
     3,
-    4.0
+    8.0
    ],
    [
     6,
@@ -282,35 +282,23 @@
    ],
    [
     9,
-    6.0
+    3.0
    ],
    [
     12,
-    5.0
+    7.0
    ],
    [
     15,
-    5.0
+    7.0
    ],
    [
     18,
-    4.0
-   ],
-   [
-    30,
-    10.0
-   ],
-   [
-    33,
-    10.0
-   ],
-   [
-    36,
     10.0
    ],
    [
     39,
-    8.0
+    10.0
    ],
    [
     42,
@@ -334,11 +322,11 @@
    ],
    [
     57,
-    7.0
+    10.0
    ],
    [
     60,
-    3.0
+    10.0
    ],
    [
     63,
@@ -346,6 +334,18 @@
    ],
    [
     66,
+    10.0
+   ],
+   [
+    69,
+    10.0
+   ],
+   [
+    72,
+    10.0
+   ],
+   [
+    75,
     10.0
    ]
   ],
@@ -375,56 +375,56 @@
     0.0
    ],
    [
-    30,
-    8.0
-   ],
-   [
-    33,
-    15.0
-   ],
-   [
-    36,
-    16.0
-   ],
-   [
     39,
-    0.0
-   ],
-   [
-    42,
     12.0
    ],
    [
-    45,
-    7.0
-   ],
-   [
-    48,
-    14.0
-   ],
-   [
-    51,
-    19.0
-   ],
-   [
-    54,
+    42,
     8.0
    ],
    [
-    57,
-    0.0
+    45,
+    10.0
    ],
    [
-    60,
-    0.0
+    48,
+    12.0
    ],
    [
-    63,
+    51,
+    9.0
+   ],
+   [
+    54,
     2.0
    ],
    [
+    57,
+    10.0
+   ],
+   [
+    60,
+    14.0
+   ],
+   [
+    63,
+    16.0
+   ],
+   [
     66,
-    17.0
+    7.0
+   ],
+   [
+    69,
+    14.0
+   ],
+   [
+    72,
+    16.0
+   ],
+   [
+    75,
+    10.0
    ]
   ],
   "db_connections_max": [
@@ -453,18 +453,6 @@
     10.0
    ],
    [
-    30,
-    10.0
-   ],
-   [
-    33,
-    10.0
-   ],
-   [
-    36,
-    10.0
-   ],
-   [
     39,
     10.0
    ],
@@ -503,12 +491,24 @@
    [
     66,
     10.0
+   ],
+   [
+    69,
+    10.0
+   ],
+   [
+    72,
+    10.0
+   ],
+   [
+    75,
+    10.0
    ]
   ],
   "web_threads_busy": [
    [
     3,
-    9.0
+    13.0
    ],
    [
     6,
@@ -516,71 +516,71 @@
    ],
    [
     9,
-    9.0
+    14.0
    ],
    [
     12,
-    13.0
+    6.0
    ],
    [
     15,
-    11.0
+    12.0
    ],
    [
     18,
-    11.0
-   ],
-   [
-    30,
-    20.0
-   ],
-   [
-    33,
-    23.0
-   ],
-   [
-    36,
-    29.0
+    17.0
    ],
    [
     39,
-    13.0
+    25.0
    ],
    [
     42,
-    22.0
+    20.0
    ],
    [
     45,
-    19.0
+    23.0
    ],
    [
     48,
-    24.0
+    23.0
    ],
    [
     51,
-    29.0
+    20.0
    ],
    [
     54,
-    21.0
-   ],
-   [
-    57,
-    13.0
-   ],
-   [
-    60,
-    7.0
-   ],
-   [
-    63,
     18.0
    ],
    [
+    57,
+    20.0
+   ],
+   [
+    60,
+    24.0
+   ],
+   [
+    63,
+    26.0
+   ],
+   [
     66,
-    27.0
+    21.0
+   ],
+   [
+    69,
+    24.0
+   ],
+   [
+    72,
+    26.0
+   ],
+   [
+    75,
+    20.0
    ]
   ],
   "web_threads_max": [
@@ -609,18 +609,6 @@
     60.0
    ],
    [
-    30,
-    60.0
-   ],
-   [
-    33,
-    60.0
-   ],
-   [
-    36,
-    60.0
-   ],
-   [
     39,
     60.0
    ],
@@ -658,123 +646,123 @@
    ],
    [
     66,
+    60.0
+   ],
+   [
+    69,
+    60.0
+   ],
+   [
+    72,
+    60.0
+   ],
+   [
+    75,
     60.0
    ]
   ],
   "cpu_percent": [
    [
     3,
-    96.4
+    72.0
    ],
    [
     6,
-    91.3
+    80.0
    ],
    [
     9,
-    81.7
+    71.7
    ],
    [
     12,
-    54.7
+    51.4
    ],
    [
     15,
-    41.8
+    48.0
    ],
    [
     18,
-    31.2
-   ],
-   [
-    30,
-    92.7
-   ],
-   [
-    33,
-    56.2
-   ],
-   [
-    36,
-    23.7
+    61.8
    ],
    [
     39,
-    30.7
+    92.8
    ],
    [
     42,
-    9.8
+    59.8
    ],
    [
     45,
-    12.7
+    40.0
    ],
    [
     48,
-    22.2
+    13.3
    ],
    [
     51,
-    8.2
+    12.7
    ],
    [
     54,
-    13.8
+    9.3
    ],
    [
     57,
-    13.0
+    10.2
    ],
    [
     60,
-    9.0
+    9.7
    ],
    [
     63,
-    12.2
+    15.8
    ],
    [
     66,
-    8.3
+    14.3
+   ],
+   [
+    69,
+    21.7
+   ],
+   [
+    72,
+    16.0
+   ],
+   [
+    75,
+    12.0
    ]
   ],
   "requests_per_second": [
    [
     3,
-    56.7
+    69.7
    ],
    [
     6,
-    75.0
+    80.0
    ],
    [
     9,
-    83.3
+    87.3
    ],
    [
     12,
-    108.3
+    81.3
    ],
    [
     15,
-    95.3
+    91.3
    ],
    [
     18,
-    96.7
-   ],
-   [
-    33,
-    55.0
-   ],
-   [
-    36,
-    31.7
-   ],
-   [
-    39,
-    75.7
+    97.0
    ],
    [
     42,
@@ -782,41 +770,53 @@
    ],
    [
     45,
-    50.0
+    40.7
    ],
    [
     48,
-    97.3
+    39.7
    ],
    [
     51,
-    35.0
+    39.3
    ],
    [
     54,
-    49.0
+    34.7
    ],
    [
     57,
-    56.3
+    44.0
    ],
    [
     60,
-    56.3
+    44.3
    ],
    [
     63,
-    58.3
+    72.7
    ],
    [
     66,
-    42.0
+    37.3
+   ],
+   [
+    69,
+    42.7
+   ],
+   [
+    72,
+    45.7
+   ],
+   [
+    75,
+    40.7
    ]
   ],
   "error_rate_percent": [
    [
     3,
-    1.8
+    0.0
    ],
    [
     6,
@@ -839,132 +839,212 @@
     0.0
    ],
    [
-    33,
-    15.2
-   ],
-   [
-    36,
-    61.1
-   ],
-   [
-    39,
-    7.0
-   ],
-   [
     42,
-    23.1
+    38.0
    ],
    [
     45,
-    19.3
+    32.0
    ],
    [
     48,
-    0.0
+    30.3
    ],
    [
     51,
-    53.3
+    19.5
    ],
    [
     54,
-    26.5
+    54.8
    ],
    [
     57,
-    25.4
+    34.8
    ],
    [
     60,
-    24.3
+    33.1
    ],
    [
     63,
-    25.1
+    6.9
    ],
    [
     66,
-    31.7
+    50.9
+   ],
+   [
+    69,
+    35.9
+   ],
+   [
+    72,
+    15.3
+   ],
+   [
+    75,
+    50.8
    ]
   ],
   "response_time_p95_ms": [
    [
     3,
-    1189.7
+    322.9
    ],
    [
     6,
-    615.0
+    451.6
    ],
    [
     9,
-    614.7
+    456.9
    ],
    [
     12,
-    335.3
+    454.9
    ],
    [
     15,
-    458.4
+    419.6
    ],
    [
     18,
-    399.5
-   ],
-   [
-    33,
-    1580.9
-   ],
-   [
-    36,
-    2229.7
-   ],
-   [
-    39,
-    1149.5
+    386.1
    ],
    [
     42,
-    1812.1
+    2217.8
    ],
    [
     45,
-    1548.2
+    1653.3
    ],
    [
     48,
-    587.3
+    2871.2
    ],
    [
     51,
-    1262.6
+    2137.8
    ],
    [
     54,
-    1858.5
+    2526.3
    ],
    [
     57,
-    1459.8
+    1331.8
    ],
    [
     60,
-    1335.7
+    1733.8
    ],
    [
     63,
-    1225.5
+    1293.2
    ],
    [
     66,
-    1247.5
+    1691.7
+   ],
+   [
+    69,
+    1714.9
+   ],
+   [
+    72,
+    2347.1
+   ],
+   [
+    75,
+    1558.3
    ]
   ]
  },
  "log": [
-  "16:43:36.775 WARN  [http-nio-8080-exec-10] ShopController - GET /categories/77/path not found",
-  "16:43:37.472 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
+  "17:27:27.462 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5022 placed by asha, total 232, payment pay_666148",
+  "17:27:27.474 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5021 placed by tara, total 699, payment pay_503848",
+  "17:27:27.611 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5023 placed by zoya, total 114, payment pay_195052",
+  "17:27:27.630 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5024 placed by zoya, total 115, payment pay_738923",
+  "17:27:27.747 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5025 placed by ishaan, total 660, payment pay_130530",
+  "17:27:27.774 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5026 placed by vikram, total 127, payment pay_313222",
+  "17:27:27.998 INFO  [http-nio-8080-exec-5] ReportService - Report for day 15 rendered",
+  "17:27:28.631 INFO  [http-nio-8080-exec-2] ReportService - Report for day 18 rendered",
+  "17:27:28.835 WARN  [http-nio-8080-exec-9] ShopController - GET /categories/77/path not found",
+  "17:27:29.001 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5057 placed by vikram, total 661, payment pay_738165",
+  "17:27:29.028 WARN  [http-nio-8080-exec-13] ShopController - GET /categories/77/path not found",
+  "17:27:29.533 INFO  [http-nio-8080-exec-10] ReportService - Report for day 13 rendered",
+  "17:27:29.958 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5108 placed by tara, total 233, payment pay_527264",
+  "17:27:30.804 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5140 placed by asha, total 518, payment pay_219795",
+  "17:27:30.835 INFO  [http-nio-8080-exec-7] ReportService - Report for day 15 rendered",
+  "17:27:30.849 INFO  [http-nio-8080-exec-12] ReportService - Report for day 23 rendered",
+  "17:27:31.278 WARN  [http-nio-8080-exec-2] ShopController - GET /categories/77/path not found",
+  "17:27:31.484 WARN  [http-nio-8080-exec-8] ShopController - GET /categories/77/path not found",
+  "17:27:31.622 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5182 placed by tara, total 254, payment pay_137393",
+  "17:27:31.749 WARN  [http-nio-8080-exec-12] ShopController - GET /categories/77/path not found",
+  "17:27:32.329 WARN  [http-nio-8080-exec-7] ShopController - GET /categories/77/path not found",
+  "17:27:32.618 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5225 placed by asha, total 131, payment pay_638347",
+  "17:27:33.306 INFO  [http-nio-8080-exec-15] ReportService - Report for day 3 rendered",
+  "17:27:33.615 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5260 placed by vikram, total 430, payment pay_423103",
+  "17:27:34.384 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5303 placed by neel, total 137, payment pay_992557",
+  "17:27:35.280 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-5346 placed by tara, total 253, payment pay_910031",
+  "17:27:36.175 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5373 placed by tara, total 495, payment pay_804826",
+  "17:27:37.102 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5423 placed by tara, total 109, payment pay_042087",
+  "17:27:38.102 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5460 placed by ishaan, total 235, payment pay_171456",
+  "17:27:39.375 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-5501 placed by neel, total 268, payment pay_412942",
+  "17:27:40.385 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5535 placed by neel, total 727, payment pay_448701",
+  "17:27:41.477 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5572 placed by vikram, total 524, payment pay_249797",
+  "17:27:41.889 WARN  [http-nio-8080-exec-5] ShopController - GET /categories/77/path not found",
+  "17:27:42.285 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5622 placed by ishaan, total 578, payment pay_742175",
+  "17:27:43.136 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5662 placed by zoya, total 379, payment pay_700669",
+  "17:27:43.988 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5698 placed by asha, total 850, payment pay_408338",
+  "17:27:44.851 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5748 placed by ishaan, total 242, payment pay_568133",
+  "17:27:45.731 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-5777 placed by vikram, total 667, payment pay_292431",
+  "17:27:46.564 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5829 placed by vikram, total 119, payment pay_310845",
+  "17:27:47.419 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-5861 placed by asha, total 378, payment pay_378470",
+  "17:27:47.922 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...",
+  "17:27:47.928 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.",
+  "17:27:51.719 INFO  [main] ShopApplication - Starting ShopApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/shop.jar started by root in /)",
+  "17:27:51.737 INFO  [main] ShopApplication - No active profile set, falling back to 1 default profile: \"default\"",
+  "17:28:01.590 INFO  [main] ShopApplication - Started ShopApplication in 11.634 seconds (process running for 12.998)",
+  "17:28:02.488 INFO  [http-nio-8080-exec-5] HikariDataSource - HikariPool-1 - Starting...",
+  "17:28:02.536 INFO  [http-nio-8080-exec-5] HikariDataSource - HikariPool-1 - Start completed.",
+  "17:28:03.091 ERROR [http-nio-8080-exec-2] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:721)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:798)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForList(JdbcTemplate.java:937)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 502ms (total=1, active=1, idle=0, waiting=0)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
+  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:107)",
+  "17:28:03.090 ERROR [http-nio-8080-exec-1] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:721)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:798)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForList(JdbcTemplate.java:937)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 502ms (total=1, active=1, idle=0, waiting=0)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
+  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:107)",
+  "17:28:03.089 ERROR [http-nio-8080-exec-5] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 502ms (total=1, active=1, idle=0, waiting=0)",
+  "17:28:03.133 WARN  [http-nio-8080-exec-3] CatalogService - Slow query took 678 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
+  "17:28:05.092 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
   "org.springframework.transaction.CannotCreateTransactionException: Could not open JDBC Connection for transaction",
   "\tat org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:308)",
   "\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.startTransaction(AbstractPlatformTransactionManager.java:521)",
@@ -972,13 +1052,38 @@
   "\tat org.springframework.transaction.support.TransactionTemplate.execute(TransactionTemplate.java:123)",
   "\tat com.shop.OrderService.place(OrderService.java:40)",
   "\tat com.shop.ShopController.order(ShopController.java:33)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=8, active=8, idle=0, waiting=7)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=9)",
   "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
   "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
   "\tat org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:259)",
-  "16:43:37.466 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
+  "\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.startTransaction(AbstractPlatformTransactionManager.java:521)",
+  "17:28:05.092 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
+  "org.springframework.transaction.CannotCreateTransactionException: Could not open JDBC Connection for transaction",
+  "\tat org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:308)",
+  "\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.startTransaction(AbstractPlatformTransactionManager.java:521)",
+  "\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.getTransaction(AbstractPlatformTransactionManager.java:394)",
+  "\tat org.springframework.transaction.support.TransactionTemplate.execute(TransactionTemplate.java:123)",
+  "\tat com.shop.OrderService.place(OrderService.java:40)",
+  "\tat com.shop.ShopController.order(ShopController.java:33)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=10)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
+  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
+  "\tat org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:259)",
+  "\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.startTransaction(AbstractPlatformTransactionManager.java:521)",
+  "17:28:05.093 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "org.springframework.transaction.CannotCreateTransactionException: Could not open JDBC Connection for transaction",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=8)",
+  "17:28:05.092 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
+  "org.springframework.transaction.CannotCreateTransactionException: Could not open JDBC Connection for transaction",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=11)",
+  "17:28:05.119 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "org.springframework.transaction.CannotCreateTransactionException: Could not open JDBC Connection for transaction",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=7)",
+  "17:28:05.121 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
   "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
   "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:396)",
@@ -986,203 +1091,737 @@
   "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:490)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:522)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:528)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 504ms (total=8, active=7, idle=1, waiting=10)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=4)",
   "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
   "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
   "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
-  "16:43:37.501 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
-  "16:43:37.767 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-5006 placed by vikram, total 690, payment pay_678535",
-  "16:43:37.768 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5011 placed by ishaan, total 697, payment pay_167331",
-  "16:43:37.768 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5008 placed by ishaan, total 770, payment pay_503249",
-  "16:43:37.768 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-5001 placed by tara, total 207, payment pay_606202",
-  "16:43:37.768 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5009 placed by zoya, total 707, payment pay_497522",
-  "16:43:37.767 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-5019 placed by asha, total 230, payment pay_696696",
-  "16:43:38.271 WARN  [http-nio-8080-exec-30] ShopController - GET /categories/77/path not found",
-  "16:43:38.331 INFO  [http-nio-8080-exec-17] ReportService - Report for day 18 rendered",
-  "16:43:38.388 INFO  [http-nio-8080-exec-25] ReportService - Report for day 29 rendered",
-  "16:43:38.425 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-5036 placed by ishaan, total 273, payment pay_047603",
-  "16:43:38.633 WARN  [http-nio-8080-exec-4] ShopController - GET /categories/77/path not found",
-  "16:43:38.769 INFO  [http-nio-8080-exec-2] ReportService - Report for day 25 rendered",
-  "16:43:39.204 INFO  [http-nio-8080-exec-9] ReportService - Report for day 29 rendered",
-  "16:43:39.616 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-5091 placed by ishaan, total 130, payment pay_326752",
-  "16:43:39.905 INFO  [http-nio-8080-exec-3] ReportService - Report for day 9 rendered",
-  "16:43:40.437 INFO  [http-nio-8080-exec-11] ReportService - Report for day 20 rendered",
-  "16:43:40.610 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-5121 placed by vikram, total 534, payment pay_434019",
-  "16:43:41.240 WARN  [http-nio-8080-exec-27] ShopController - GET /categories/77/path not found",
-  "16:43:41.660 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5158 placed by ishaan, total 753, payment pay_946683",
-  "16:43:41.949 WARN  [http-nio-8080-exec-2] ShopController - GET /categories/77/path not found",
-  "16:43:42.153 WARN  [http-nio-8080-exec-24] ShopController - GET /categories/77/path not found",
-  "16:43:42.793 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-5203 placed by vikram, total 525, payment pay_026222",
-  "16:43:43.978 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-5232 placed by tara, total 816, payment pay_056509",
-  "16:43:44.663 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5280 placed by ishaan, total 675, payment pay_817194",
-  "16:43:45.470 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-5323 placed by asha, total 262, payment pay_362199",
-  "16:43:46.239 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5364 placed by asha, total 252, payment pay_283871",
-  "16:43:46.974 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5405 placed by vikram, total 123, payment pay_120590",
-  "16:43:47.799 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5447 placed by asha, total 117, payment pay_584239",
-  "16:43:48.493 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-5481 placed by zoya, total 279, payment pay_028279",
-  "16:43:49.266 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5527 placed by neel, total 217, payment pay_854969",
-  "16:43:50.109 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5565 placed by tara, total 278, payment pay_767515",
-  "16:43:50.865 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-5602 placed by asha, total 251, payment pay_831292",
-  "16:43:51.665 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5643 placed by tara, total 237, payment pay_673133",
-  "16:43:52.446 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5663 placed by vikram, total 670, payment pay_682020",
-  "16:43:52.827 WARN  [http-nio-8080-exec-3] ShopController - GET /categories/77/path not found",
-  "16:43:53.319 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5715 placed by ishaan, total 439, payment pay_330641",
-  "16:43:54.135 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-5766 placed by asha, total 141, payment pay_237452",
-  "16:43:54.817 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-5802 placed by zoya, total 248, payment pay_656124",
-  "16:43:55.559 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-5847 placed by asha, total 297, payment pay_656103",
-  "16:43:56.207 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5886 placed by neel, total 137, payment pay_275143",
-  "16:43:57.284 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...",
-  "16:43:57.286 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.",
-  "16:43:58.867 INFO  [main] ShopApplication - Starting ShopApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/shop.jar started by root in /)",
-  "16:43:58.869 INFO  [main] ShopApplication - No active profile set, falling back to 1 default profile: \"default\"",
-  "16:44:03.533 INFO  [main] ShopApplication - Started ShopApplication in 5.02 seconds (process running for 5.398)",
-  "16:44:04.208 INFO  [http-nio-8080-exec-10] HikariDataSource - HikariPool-1 - Starting...",
-  "16:44:04.359 INFO  [http-nio-8080-exec-10] HikariDataSource - HikariPool-1 - Start completed.",
-  "16:44:04.811 WARN  [http-nio-8080-exec-17] CatalogService - Slow query took 510 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:44:04.811 WARN  [http-nio-8080-exec-27] CatalogService - Slow query took 501 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:44:04.819 WARN  [http-nio-8080-exec-28] CatalogService - Slow query took 507 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:44:04.820 WARN  [http-nio-8080-exec-16] CatalogService - Slow query took 535 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:44:04.853 WARN  [http-nio-8080-exec-20] CatalogService - Slow query took 552 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:44:04.853 WARN  [http-nio-8080-exec-7] CatalogService - Slow query took 647 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:44:05.003 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:44:05.452 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5916 placed by neel, total 109, payment pay_674846",
-  "16:44:06.146 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
-  "16:44:06.169 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
-  "16:44:06.215 ERROR [http-nio-8080-exec-22] ShopController - GET /products/search failed with 500",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:107)",
+  "17:28:05.119 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
+  "org.springframework.transaction.CannotCreateTransactionException: Could not open JDBC Connection for transaction",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=6)",
+  "17:28:05.121 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
   "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
   "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:721)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:798)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForList(JdbcTemplate.java:937)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=15)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:396)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:480)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:490)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:522)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:528)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=5)",
   "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
   "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
   "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
-  "16:44:06.232 ERROR [http-nio-8080-exec-17] ShopController - GET /products/search failed with 500",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:107)",
+  "17:28:05.149 ERROR [http-nio-8080-exec-27] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=3)",
+  "17:28:05.189 ERROR [http-nio-8080-exec-28] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 501ms (total=10, active=10, idle=0, waiting=2)",
+  "17:28:05.236 ERROR [http-nio-8080-exec-29] ShopController - GET /categories/77/path failed with 500",
   "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
   "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:721)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:798)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForList(JdbcTemplate.java:937)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:882)",
+  "\tat com.shop.CatalogService.load(CatalogService.java:50)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 507ms (total=10, active=10, idle=0, waiting=2)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
+  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:107)",
+  "17:28:05.344 ERROR [http-nio-8080-exec-30] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=5)",
+  "17:28:05.698 ERROR [http-nio-8080-exec-24] ShopController - GET /reports/daily failed with 500",
+  "java.lang.IllegalStateException: Report for day 4 failed",
+  "\tat com.shop.ReportService.daily(ReportService.java:46)",
+  "\tat com.shop.ShopController.report(ShopController.java:36)",
+  "\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)",
+  "\tat java.base/java.lang.reflect.Method.invoke(Unknown Source)",
+  "\tat org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:241)",
+  "\tat org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:173)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=18)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
+  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
+  "\tat com.shop.ReportService.daily(ReportService.java:29)",
+  "\tat com.shop.ShopController.report(ShopController.java:36)",
+  "17:28:05.750 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "  Detail: Process 171 waits for ShareLock on transaction 5500; blocked by process 173.",
+  "Process 173 waits for ShareLock on transaction 5513; blocked by process 175.",
+  "Process 175 waits for ExclusiveLock on tuple (12521,12) of relation 16386 of database 16425; blocked by process 171.",
+  "  Hint: See server log for query details.",
+  "  Where: while updating tuple (12521,12) in relation \"products\"",
+  "\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:139)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:91)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:100)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1539)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:678)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.update(JdbcTemplate.java:955)",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "  Detail: Process 171 waits for ShareLock on transaction 5500; blocked by process 173.",
+  "Process 173 waits for ShareLock on transaction 5513; blocked by process 175.",
+  "Process 175 waits for ExclusiveLock on tuple (12521,12) of relation 16386 of database 16425; blocked by process 171.",
+  "  Hint: See server log for query details.",
+  "  Where: while updating tuple (12521,12) in relation \"products\"",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:3050)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2709)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:467)",
+  "\tat org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)",
+  "\tat org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)",
+  "\tat org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)",
+  "17:28:05.787 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "  Detail: Process 173 waits for ShareLock on transaction 5513; blocked by process 175.",
+  "Process 175 waits for ShareLock on transaction 5500; blocked by process 173.",
+  "  Hint: See server log for query details.",
+  "  Where: while updating tuple (12511,12) in relation \"products\"",
+  "\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:139)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:91)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:100)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1539)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:678)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.update(JdbcTemplate.java:955)",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "  Detail: Process 173 waits for ShareLock on transaction 5513; blocked by process 175.",
+  "Process 175 waits for ShareLock on transaction 5500; blocked by process 173.",
+  "  Hint: See server log for query details.",
+  "  Where: while updating tuple (12511,12) in relation \"products\"",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:3050)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2709)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:467)",
+  "\tat org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)",
+  "\tat org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)",
+  "\tat org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)",
+  "17:28:06.678 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=16)",
+  "17:28:06.696 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
   "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=14)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
-  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
-  "16:44:06.269 ERROR [http-nio-8080-exec-11] ShopController - GET /products/search failed with 500",
-  "16:44:06.289 ERROR [http-nio-8080-exec-21] ShopController - GET /categories/5/path failed with 500",
+  "17:28:06.744 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
   "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:721)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:882)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForMap(JdbcTemplate.java:911)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=12)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
-  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
-  "16:44:06.429 ERROR [http-nio-8080-exec-12] ShopController - GET /products/search failed with 500",
-  "16:44:06.444 ERROR [http-nio-8080-exec-19] ShopController - GET /categories/3/path failed with 500",
-  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:721)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:882)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForMap(JdbcTemplate.java:911)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=13)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
-  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
-  "16:44:06.444 ERROR [http-nio-8080-exec-29] ShopController - GET /products/search failed with 500",
-  "16:44:06.467 ERROR [http-nio-8080-exec-1] ShopController - GET /products/search failed with 500",
-  "16:44:07.244 ERROR [http-nio-8080-exec-22] ShopController - GET /categories/3/path failed with 500",
-  "16:44:07.333 ERROR [http-nio-8080-exec-8] ShopController - GET /categories/4/path failed with 500",
-  "16:44:07.421 ERROR [http-nio-8080-exec-26] ShopController - GET /categories/3/path failed with 500",
-  "16:44:07.458 ERROR [http-nio-8080-exec-13] ShopController - GET /categories/1/path failed with 500",
-  "16:44:07.522 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
-  "16:44:08.216 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5972 placed by vikram, total 140, payment pay_210139",
-  "16:44:09.062 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-6005 placed by asha, total 725, payment pay_783644",
-  "16:44:10.946 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
-  "16:44:11.657 ERROR [http-nio-8080-exec-26] ShopController - GET /reports/daily failed with 500",
-  "java.lang.IllegalStateException: Report for day 14 failed",
-  "\tat com.shop.ReportService.daily(ReportService.java:46)",
-  "\tat com.shop.ShopController.report(ShopController.java:36)",
-  "\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)",
-  "\tat java.base/java.lang.reflect.Method.invoke(Unknown Source)",
-  "\tat org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:241)",
-  "\tat org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:173)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=13)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
-  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
-  "\tat com.shop.ReportService.daily(ReportService.java:29)",
-  "16:44:11.700 ERROR [http-nio-8080-exec-5] ShopController - GET /products/search failed with 500",
-  "16:44:11.780 ERROR [http-nio-8080-exec-15] ShopController - GET /reports/daily failed with 500",
-  "java.lang.IllegalStateException: Report for day 29 failed",
-  "\tat com.shop.ReportService.daily(ReportService.java:46)",
-  "\tat com.shop.ShopController.report(ShopController.java:36)",
-  "\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)",
-  "\tat java.base/java.lang.reflect.Method.invoke(Unknown Source)",
-  "\tat org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:241)",
-  "\tat org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:173)",
   "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=10)",
+  "17:28:06.748 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 511ms (total=10, active=10, idle=0, waiting=9)",
+  "17:28:06.813 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "  Detail: Process 164 waits for ShareLock on transaction 5502; blocked by process 168.",
+  "Process 168 waits for ShareLock on transaction 5498; blocked by process 174.",
+  "Process 174 waits for ShareLock on transaction 5496; blocked by process 164.",
+  "  Hint: See server log for query details.",
+  "  Where: while locking tuple (12505,31) in relation \"products\"",
+  "\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:139)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:91)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:100)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1539)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:678)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.update(JdbcTemplate.java:955)",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "  Detail: Process 164 waits for ShareLock on transaction 5502; blocked by process 168.",
+  "Process 168 waits for ShareLock on transaction 5498; blocked by process 174.",
+  "Process 174 waits for ShareLock on transaction 5496; blocked by process 164.",
+  "  Hint: See server log for query details.",
+  "  Where: while locking tuple (12505,31) in relation \"products\"",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:3050)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2709)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:467)",
+  "\tat org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)",
+  "\tat org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)",
+  "\tat org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)",
+  "17:28:07.527 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5915 placed by zoya, total 820, payment pay_841160",
+  "17:28:08.062 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "  Detail: Process 164 waits for ShareLock on transaction 5661; blocked by process 171.",
+  "Process 171 waits for ShareLock on transaction 5815; blocked by process 164.",
+  "  Hint: See server log for query details.",
+  "  Where: while updating tuple (12505,36) in relation \"products\"",
+  "\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:139)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:91)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:100)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1539)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:678)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.update(JdbcTemplate.java:955)",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "  Detail: Process 164 waits for ShareLock on transaction 5661; blocked by process 171.",
+  "Process 171 waits for ShareLock on transaction 5815; blocked by process 164.",
+  "  Hint: See server log for query details.",
+  "  Where: while updating tuple (12505,36) in relation \"products\"",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:3050)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2709)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:467)",
+  "\tat org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)",
+  "\tat org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)",
+  "\tat org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)",
+  "17:28:09.134 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "  Detail: Process 164 waits for ShareLock on transaction 5818; blocked by process 168.",
+  "Process 168 waits for ShareLock on transaction 5843; blocked by process 174.",
+  "Process 174 waits for ExclusiveLock on tuple (12511,20) of relation 16386 of database 16425; blocked by process 164.",
+  "  Hint: See server log for query details.",
+  "  Where: while updating tuple (12511,20) in relation \"products\"",
+  "\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:139)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:91)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:100)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1539)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:678)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.update(JdbcTemplate.java:955)",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "  Detail: Process 164 waits for ShareLock on transaction 5818; blocked by process 168.",
+  "Process 168 waits for ShareLock on transaction 5843; blocked by process 174.",
+  "Process 174 waits for ExclusiveLock on tuple (12511,20) of relation 16386 of database 16425; blocked by process 164.",
+  "  Hint: See server log for query details.",
+  "  Where: while updating tuple (12511,20) in relation \"products\"",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:3050)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2709)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:467)",
+  "\tat org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)",
+  "\tat org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)",
+  "\tat org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)",
+  "17:28:09.138 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "Process 174 waits for ShareLock on transaction 5818; blocked by process 168.",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "Process 174 waits for ShareLock on transaction 5818; blocked by process 168.",
+  "17:28:10.307 ERROR [http-nio-8080-exec-24] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=17)",
+  "17:28:10.423 ERROR [http-nio-8080-exec-6] ShopController - GET /reports/daily failed with 500",
+  "java.lang.IllegalStateException: Report for day 25 failed",
+  "\tat com.shop.ReportService.daily(ReportService.java:46)",
+  "\tat com.shop.ShopController.report(ShopController.java:36)",
+  "\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)",
+  "\tat java.base/java.lang.reflect.Method.invoke(Unknown Source)",
+  "\tat org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:241)",
+  "\tat org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:173)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=11)",
   "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
   "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
   "\tat com.shop.ReportService.daily(ReportService.java:29)",
-  "16:44:11.985 ERROR [http-nio-8080-exec-27] ShopController - GET /reports/daily failed with 500",
-  "16:44:13.065 INFO  [http-nio-8080-exec-30] OrderService - Order ORD-6064 placed by tara, total 256, payment pay_328559",
-  "16:44:13.786 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:44:13.826 ERROR [http-nio-8080-exec-17] ShopController - GET /reports/daily failed with 500",
-  "16:44:14.521 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-6093 placed by asha, total 157, payment pay_895968",
-  "16:44:15.414 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-6143 placed by tara, total 546, payment pay_535628",
-  "16:44:17.851 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-6194 placed by zoya, total 548, payment pay_306610",
-  "16:44:19.744 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
-  "16:44:20.364 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-6232 placed by ishaan, total 104, payment pay_286476",
-  "16:44:21.292 ERROR [http-nio-8080-exec-22] ShopController - GET /products/search failed with 500",
-  "16:44:21.973 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-6266 placed by ishaan, total 800, payment pay_037557",
-  "16:44:22.626 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-6305 placed by asha, total 775, payment pay_642566",
-  "16:44:23.483 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-6348 placed by tara, total 432, payment pay_165268",
-  "16:44:23.932 INFO  [http-nio-8080-exec-26] ReportService - Report for day 20 rendered",
-  "16:44:24.179 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-6391 placed by neel, total 109, payment pay_020625",
-  "16:44:26.506 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:44:27.771 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-6452 placed by ishaan, total 126, payment pay_216529",
-  "16:44:28.781 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
-  "16:44:29.453 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-6479 placed by asha, total 718, payment pay_171895",
-  "16:44:29.845 ERROR [http-nio-8080-exec-6] ShopController - GET /categories/3/path failed with 500",
-  "16:44:31.221 ERROR [http-nio-8080-exec-28] ShopController - GET /products/search failed with 500",
-  "16:44:31.249 ERROR [http-nio-8080-exec-14] ShopController - GET /reports/daily failed with 500",
-  "16:44:31.634 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
-  "16:44:32.067 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-6513 placed by tara, total 522, payment pay_344737",
-  "16:44:33.567 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-6557 placed by ishaan, total 762, payment pay_290615",
-  "16:44:34.720 WARN  [http-nio-8080-exec-14] ShopController - GET /categories/77/path not found",
-  "16:44:35.606 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
-  "16:44:35.791 ERROR [http-nio-8080-exec-19] ShopController - GET /products/search failed with 500",
-  "16:44:36.275 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-6628 placed by zoya, total 112, payment pay_449954",
-  "16:44:37.108 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-6669 placed by vikram, total 457, payment pay_302930",
-  "16:44:38.532 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
-  "16:44:39.453 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-6699 placed by asha, total 611, payment pay_331539",
-  "16:44:41.241 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:44:41.299 ERROR [http-nio-8080-exec-3] ShopController - GET /products/search failed with 500",
-  "16:44:41.887 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-6750 placed by tara, total 678, payment pay_032237",
-  "16:44:44.030 ERROR [http-nio-8080-exec-9] ShopController - GET /categories/5/path failed with 500"
+  "\tat com.shop.ShopController.report(ShopController.java:36)",
+  "17:28:10.647 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 655ms (total=10, active=10, idle=0, waiting=7)",
+  "17:28:10.647 ERROR [http-nio-8080-exec-16] ShopController - GET /categories/77/path failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:721)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:882)",
+  "\tat com.shop.CatalogService.load(CatalogService.java:50)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 639ms (total=10, active=10, idle=0, waiting=5)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
+  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:107)",
+  "17:28:10.651 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "  Detail: Process 164 waits for ShareLock on transaction 5865; blocked by process 157.",
+  "Process 157 waits for ShareLock on transaction 6124; blocked by process 173.",
+  "Process 173 waits for ExclusiveLock on tuple (12509,14) of relation 16386 of database 16425; blocked by process 175.",
+  "Process 175 waits for ShareLock on transaction 6100; blocked by process 164.",
+  "  Hint: See server log for query details.",
+  "  Where: while locking tuple (12515,27) in relation \"products\"",
+  "\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:139)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:91)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:100)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1539)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:678)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.update(JdbcTemplate.java:955)",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "  Detail: Process 164 waits for ShareLock on transaction 5865; blocked by process 157.",
+  "Process 157 waits for ShareLock on transaction 6124; blocked by process 173.",
+  "Process 173 waits for ExclusiveLock on tuple (12509,14) of relation 16386 of database 16425; blocked by process 175.",
+  "Process 175 waits for ShareLock on transaction 6100; blocked by process 164.",
+  "  Hint: See server log for query details.",
+  "  Where: while locking tuple (12515,27) in relation \"products\"",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:3050)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2709)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:467)",
+  "\tat org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)",
+  "\tat org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)",
+  "\tat org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)",
+  "17:28:10.835 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "  Detail: Process 172 waits for ExclusiveLock on tuple (12510,27) of relation 16386 of database 16425; blocked by process 171.",
+  "Process 171 waits for ShareLock on transaction 6124; blocked by process 173.",
+  "Process 173 waits for ShareLock on transaction 6142; blocked by process 175.",
+  "Process 175 waits for ShareLock on transaction 6176; blocked by process 172.",
+  "  Hint: See server log for query details.",
+  "\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:139)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:91)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:100)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1539)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:678)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.update(JdbcTemplate.java:955)",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "  Detail: Process 172 waits for ExclusiveLock on tuple (12510,27) of relation 16386 of database 16425; blocked by process 171.",
+  "Process 171 waits for ShareLock on transaction 6124; blocked by process 173.",
+  "Process 173 waits for ShareLock on transaction 6142; blocked by process 175.",
+  "Process 175 waits for ShareLock on transaction 6176; blocked by process 172.",
+  "  Hint: See server log for query details.",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:3050)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2709)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:467)",
+  "\tat org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)",
+  "\tat org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)",
+  "\tat org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)",
+  "17:28:11.075 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5966 placed by zoya, total 761, payment pay_778401",
+  "17:28:11.689 ERROR [http-nio-8080-exec-8] ShopController - GET /reports/daily failed with 500",
+  "java.lang.IllegalStateException: Report for day 4 failed",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=17)",
+  "17:28:12.048 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "Process 164 waits for ShareLock on transaction 6369; blocked by process 171.",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "Process 164 waits for ShareLock on transaction 6369; blocked by process 171.",
+  "17:28:13.104 ERROR [http-nio-8080-exec-16] ShopController - GET /reports/daily failed with 500",
+  "java.lang.IllegalStateException: Report for day 26 failed",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=12)",
+  "17:28:13.182 ERROR [http-nio-8080-exec-27] ShopController - GET /categories/77/path failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=11)",
+  "17:28:13.256 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "  Detail: Process 157 waits for ShareLock on transaction 6111; blocked by process 174.",
+  "Process 174 waits for ShareLock on transaction 6505; blocked by process 167.",
+  "Process 167 waits for ShareLock on transaction 6500; blocked by process 157.",
+  "  Hint: See server log for query details.",
+  "  Where: while locking tuple (12503,19) in relation \"products\"",
+  "\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:139)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:91)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:100)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1539)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:678)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.update(JdbcTemplate.java:955)",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "  Detail: Process 157 waits for ShareLock on transaction 6111; blocked by process 174.",
+  "Process 174 waits for ShareLock on transaction 6505; blocked by process 167.",
+  "Process 167 waits for ShareLock on transaction 6500; blocked by process 157.",
+  "  Hint: See server log for query details.",
+  "  Where: while locking tuple (12503,19) in relation \"products\"",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:3050)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2709)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:467)",
+  "\tat org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)",
+  "\tat org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)",
+  "\tat org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)",
+  "17:28:13.652 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "  Detail: Process 175 waits for ExclusiveLock on tuple (12513,11) of relation 16386 of database 16425; blocked by process 168.",
+  "Process 168 waits for ShareLock on transaction 6111; blocked by process 174.",
+  "Process 174 waits for ShareLock on transaction 6505; blocked by process 167.",
+  "Process 167 waits for ShareLock on transaction 6544; blocked by process 175.",
+  "  Hint: See server log for query details.",
+  "\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:139)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:91)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:100)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1539)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:678)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.update(JdbcTemplate.java:955)",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "  Detail: Process 175 waits for ExclusiveLock on tuple (12513,11) of relation 16386 of database 16425; blocked by process 168.",
+  "Process 168 waits for ShareLock on transaction 6111; blocked by process 174.",
+  "Process 174 waits for ShareLock on transaction 6505; blocked by process 167.",
+  "Process 167 waits for ShareLock on transaction 6544; blocked by process 175.",
+  "  Hint: See server log for query details.",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:3050)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2709)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:467)",
+  "\tat org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)",
+  "\tat org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)",
+  "\tat org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)",
+  "17:28:14.304 ERROR [http-nio-8080-exec-23] ShopController - GET /categories/77/path failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=16)",
+  "17:28:14.449 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=11)",
+  "17:28:14.704 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "Process 164 waits for ShareLock on transaction 6516; blocked by process 173.",
+  "Process 173 waits for ShareLock on transaction 6495; blocked by process 172.",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "Process 164 waits for ShareLock on transaction 6516; blocked by process 173.",
+  "Process 173 waits for ShareLock on transaction 6495; blocked by process 172.",
+  "17:28:14.982 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5961 placed by neel, total 120, payment pay_367834",
+  "17:28:15.808 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "Process 175 waits for ShareLock on transaction 6733; blocked by process 172.",
+  "Process 172 waits for ShareLock on transaction 6661; blocked by process 157.",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "Process 175 waits for ShareLock on transaction 6733; blocked by process 172.",
+  "Process 172 waits for ShareLock on transaction 6661; blocked by process 157.",
+  "17:28:16.140 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "Process 174 waits for ShareLock on transaction 6642; blocked by process 175.",
+  "Process 175 waits for ExclusiveLock on tuple (12521,2) of relation 16386 of database 16425; blocked by process 164.",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "Process 174 waits for ShareLock on transaction 6642; blocked by process 175.",
+  "Process 175 waits for ExclusiveLock on tuple (12521,2) of relation 16386 of database 16425; blocked by process 164.",
+  "17:28:16.834 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "Process 175 waits for ShareLock on transaction 6751; blocked by process 174.",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "Process 175 waits for ShareLock on transaction 6751; blocked by process 174.",
+  "17:28:17.558 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "  Detail: Process 168 waits for ShareLock on transaction 6875; blocked by process 172.",
+  "Process 172 waits for ShareLock on transaction 6933; blocked by process 171.",
+  "Process 171 waits for ExclusiveLock on tuple (12509,19) of relation 16386 of database 16425; blocked by process 164.",
+  "Process 164 waits for ShareLock on transaction 6763; blocked by process 162.",
+  "Process 162 waits for ShareLock on transaction 6909; blocked by process 168.",
+  "  Hint: See server log for query details.",
+  "  Where: while updating tuple (12523,11) in relation \"products\"",
+  "\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:139)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:91)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:100)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1539)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:678)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.update(JdbcTemplate.java:955)",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "  Detail: Process 168 waits for ShareLock on transaction 6875; blocked by process 172.",
+  "Process 172 waits for ShareLock on transaction 6933; blocked by process 171.",
+  "Process 171 waits for ExclusiveLock on tuple (12509,19) of relation 16386 of database 16425; blocked by process 164.",
+  "Process 164 waits for ShareLock on transaction 6763; blocked by process 162.",
+  "Process 162 waits for ShareLock on transaction 6909; blocked by process 168.",
+  "  Hint: See server log for query details.",
+  "  Where: while updating tuple (12523,11) in relation \"products\"",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:3050)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2709)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:467)",
+  "\tat org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)",
+  "\tat org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)",
+  "\tat org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)",
+  "17:28:17.743 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-6066 placed by asha, total 127, payment pay_254058",
+  "17:28:18.495 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "org.springframework.transaction.CannotCreateTransactionException: Could not open JDBC Connection for transaction",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=15)",
+  "17:28:18.519 ERROR [http-nio-8080-exec-20] ShopController - GET /categories/77/path failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=15)",
+  "17:28:18.684 ERROR [http-nio-8080-exec-13] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=14)",
+  "17:28:18.869 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "Process 157 waits for ShareLock on transaction 7036; blocked by process 168.",
+  "Process 168 waits for ShareLock on transaction 7050; blocked by process 171.",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "Process 157 waits for ShareLock on transaction 7036; blocked by process 168.",
+  "Process 168 waits for ShareLock on transaction 7050; blocked by process 171.",
+  "17:28:19.477 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=13)",
+  "17:28:19.894 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "Process 175 waits for ShareLock on transaction 7027; blocked by process 157.",
+  "Process 157 waits for ShareLock on transaction 7036; blocked by process 168.",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "Process 175 waits for ShareLock on transaction 7027; blocked by process 157.",
+  "Process 157 waits for ShareLock on transaction 7036; blocked by process 168.",
+  "17:28:21.316 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-6113 placed by ishaan, total 210, payment pay_409684",
+  "17:28:21.806 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=14)",
+  "17:28:23.149 ERROR [http-nio-8080-exec-22] ShopController - GET /reports/daily failed with 500",
+  "java.lang.IllegalStateException: Report for day 14 failed",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=10)",
+  "17:28:23.255 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "Process 162 waits for ShareLock on transaction 7425; blocked by process 167.",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "Process 162 waits for ShareLock on transaction 7425; blocked by process 167.",
+  "17:28:23.385 WARN  [http-nio-8080-exec-24] ShopController - GET /categories/77/path not found",
+  "17:28:23.568 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-6160 placed by neel, total 255, payment pay_929549",
+  "17:28:24.190 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=11)",
+  "17:28:24.363 ERROR [http-nio-8080-exec-6] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=13)",
+  "17:28:26.321 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-6203 placed by ishaan, total 252, payment pay_413490",
+  "17:28:26.793 ERROR [http-nio-8080-exec-9] ShopController - GET /categories/77/path failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=17)",
+  "17:28:27.033 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=13)",
+  "17:28:27.261 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "Process 157 waits for ShareLock on transaction 7849; blocked by process 171.",
+  "Process 171 waits for ShareLock on transaction 7854; blocked by process 167.",
+  "Process 167 waits for ShareLock on transaction 7803; blocked by process 162.",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "Process 157 waits for ShareLock on transaction 7849; blocked by process 171.",
+  "Process 171 waits for ShareLock on transaction 7854; blocked by process 167.",
+  "Process 167 waits for ShareLock on transaction 7803; blocked by process 162.",
+  "17:28:28.075 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-6231 placed by ishaan, total 828, payment pay_036275",
+  "17:28:29.038 ERROR [http-nio-8080-exec-14] ShopController - GET /reports/daily failed with 500",
+  "java.lang.IllegalStateException: Report for day 12 failed",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=12)",
+  "17:28:29.654 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-6280 placed by zoya, total 761, payment pay_988279",
+  "17:28:30.564 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "  Detail: Process 171 waits for ShareLock on transaction 8177; blocked by process 168.",
+  "Process 168 waits for ShareLock on transaction 8222; blocked by process 162.",
+  "Process 162 waits for ShareLock on transaction 8223; blocked by process 175.",
+  "Process 175 waits for ShareLock on transaction 8226; blocked by process 172.",
+  "Process 172 waits for ShareLock on transaction 8221; blocked by process 167.",
+  "Process 167 waits for ExclusiveLock on tuple (12524,17) of relation 16386 of database 16425; blocked by process 171.",
+  "  Hint: See server log for query details.",
+  "  Where: while updating tuple (12524,17) in relation \"products\"",
+  "\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:139)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:91)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:100)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1539)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:678)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.update(JdbcTemplate.java:955)",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "  Detail: Process 171 waits for ShareLock on transaction 8177; blocked by process 168.",
+  "Process 168 waits for ShareLock on transaction 8222; blocked by process 162.",
+  "Process 162 waits for ShareLock on transaction 8223; blocked by process 175.",
+  "Process 175 waits for ShareLock on transaction 8226; blocked by process 172.",
+  "Process 172 waits for ShareLock on transaction 8221; blocked by process 167.",
+  "Process 167 waits for ExclusiveLock on tuple (12524,17) of relation 16386 of database 16425; blocked by process 171.",
+  "  Hint: See server log for query details.",
+  "  Where: while updating tuple (12524,17) in relation \"products\"",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:3050)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2709)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:467)",
+  "\tat org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)",
+  "\tat org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)",
+  "\tat org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)",
+  "17:28:30.805 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "  Detail: Process 162 waits for ShareLock on transaction 8223; blocked by process 175.",
+  "Process 175 waits for ShareLock on transaction 8226; blocked by process 172.",
+  "Process 172 waits for ShareLock on transaction 8221; blocked by process 167.",
+  "Process 167 waits for ShareLock on transaction 8177; blocked by process 168.",
+  "Process 168 waits for ShareLock on transaction 8222; blocked by process 162.",
+  "  Hint: See server log for query details.",
+  "  Where: while locking tuple (12525,12) in relation \"products\"",
+  "\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:139)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:91)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:100)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1539)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:678)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.update(JdbcTemplate.java:955)",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "  Detail: Process 162 waits for ShareLock on transaction 8223; blocked by process 175.",
+  "Process 175 waits for ShareLock on transaction 8226; blocked by process 172.",
+  "Process 172 waits for ShareLock on transaction 8221; blocked by process 167.",
+  "Process 167 waits for ShareLock on transaction 8177; blocked by process 168.",
+  "Process 168 waits for ShareLock on transaction 8222; blocked by process 162.",
+  "  Hint: See server log for query details.",
+  "  Where: while locking tuple (12525,12) in relation \"products\"",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:3050)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2709)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:467)",
+  "\tat org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)",
+  "\tat org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)",
+  "\tat org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)",
+  "17:28:31.754 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=11)",
+  "17:28:31.764 ERROR [http-nio-8080-exec-29] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=10)",
+  "17:28:31.860 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "Process 175 waits for ShareLock on transaction 8236; blocked by process 174.",
+  "Process 174 waits for ExclusiveLock on tuple (12525,12) of relation 16386 of database 16425; blocked by process 167.",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "Process 175 waits for ShareLock on transaction 8236; blocked by process 174.",
+  "Process 174 waits for ExclusiveLock on tuple (12525,12) of relation 16386 of database 16425; blocked by process 167.",
+  "17:28:33.150 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "Process 168 waits for ShareLock on transaction 8442; blocked by process 171.",
+  "Process 171 waits for ExclusiveLock on tuple (12525,9) of relation 16386 of database 16425; blocked by process 174.",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "Process 168 waits for ShareLock on transaction 8442; blocked by process 171.",
+  "Process 171 waits for ExclusiveLock on tuple (12525,9) of relation 16386 of database 16425; blocked by process 174.",
+  "17:28:33.175 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "  Detail: Process 168 waits for ShareLock on transaction 8442; blocked by process 171.",
+  "Process 171 waits for ExclusiveLock on tuple (12525,9) of relation 16386 of database 16425; blocked by process 172.",
+  "Process 172 waits for ShareLock on transaction 8437; blocked by process 168.",
+  "  Hint: See server log for query details.",
+  "  Where: while updating tuple (12510,21) in relation \"products\"",
+  "\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:139)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:91)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:100)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1539)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:678)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.update(JdbcTemplate.java:955)",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "  Detail: Process 168 waits for ShareLock on transaction 8442; blocked by process 171.",
+  "Process 171 waits for ExclusiveLock on tuple (12525,9) of relation 16386 of database 16425; blocked by process 172.",
+  "Process 172 waits for ShareLock on transaction 8437; blocked by process 168.",
+  "  Hint: See server log for query details.",
+  "  Where: while updating tuple (12510,21) in relation \"products\"",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:3050)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2709)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:467)",
+  "\tat org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)",
+  "\tat org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)",
+  "\tat org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)",
+  "17:28:33.403 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-6337 placed by neel, total 263, payment pay_738451",
+  "17:28:34.291 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "  Detail: Process 167 waits for ShareLock on transaction 8455; blocked by process 164.",
+  "Process 164 waits for ShareLock on transaction 8529; blocked by process 174.",
+  "Process 174 waits for ShareLock on transaction 8452; blocked by process 173.",
+  "Process 173 waits for ShareLock on transaction 8542; blocked by process 162.",
+  "Process 162 waits for ExclusiveLock on tuple (12514,19) of relation 16386 of database 16425; blocked by process 167.",
+  "  Hint: See server log for query details.",
+  "  Where: while updating tuple (12514,19) in relation \"products\"",
+  "\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:139)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:91)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:100)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1539)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:678)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.update(JdbcTemplate.java:955)",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "  Detail: Process 167 waits for ShareLock on transaction 8455; blocked by process 164.",
+  "Process 164 waits for ShareLock on transaction 8529; blocked by process 174.",
+  "Process 174 waits for ShareLock on transaction 8452; blocked by process 173.",
+  "Process 173 waits for ShareLock on transaction 8542; blocked by process 162.",
+  "Process 162 waits for ExclusiveLock on tuple (12514,19) of relation 16386 of database 16425; blocked by process 167.",
+  "  Hint: See server log for query details.",
+  "  Where: while updating tuple (12514,19) in relation \"products\"",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:3050)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2709)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:467)",
+  "\tat org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)",
+  "\tat org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)",
+  "\tat org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)",
+  "17:28:34.316 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "Process 173 waits for ShareLock on transaction 8542; blocked by process 162.",
+  "Process 162 waits for ShareLock on transaction 8455; blocked by process 164.",
+  "Process 164 waits for ShareLock on transaction 8529; blocked by process 174.",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "Process 173 waits for ShareLock on transaction 8542; blocked by process 162.",
+  "Process 162 waits for ShareLock on transaction 8455; blocked by process 164.",
+  "Process 164 waits for ShareLock on transaction 8529; blocked by process 174.",
+  "17:28:35.158 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=8)",
+  "17:28:36.500 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "  Detail: Process 173 waits for ShareLock on transaction 8628; blocked by process 174.",
+  "Process 174 waits for ExclusiveLock on tuple (1,39) of relation 16386 of database 16425; blocked by process 172.",
+  "Process 172 waits for ShareLock on transaction 8642; blocked by process 173.",
+  "  Hint: See server log for query details.",
+  "  Where: while locking tuple (12522,2) in relation \"products\"",
+  "\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:139)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:91)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:100)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1539)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:678)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.update(JdbcTemplate.java:955)",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "  Detail: Process 173 waits for ShareLock on transaction 8628; blocked by process 174.",
+  "Process 174 waits for ExclusiveLock on tuple (1,39) of relation 16386 of database 16425; blocked by process 172.",
+  "Process 172 waits for ShareLock on transaction 8642; blocked by process 173.",
+  "  Hint: See server log for query details.",
+  "  Where: while locking tuple (12522,2) in relation \"products\"",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:3050)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2709)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:467)",
+  "\tat org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)",
+  "\tat org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)",
+  "\tat org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)",
+  "17:28:36.552 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "  Detail: Process 168 waits for ExclusiveLock on tuple (12522,2) of relation 16386 of database 16425; blocked by process 167.",
+  "Process 167 waits for ShareLock on transaction 8628; blocked by process 174.",
+  "Process 174 waits for ShareLock on transaction 8652; blocked by process 172.",
+  "Process 172 waits for ShareLock on transaction 8729; blocked by process 171.",
+  "Process 171 waits for ShareLock on transaction 8653; blocked by process 175.",
+  "Process 175 waits for ExclusiveLock on tuple (12523,11) of relation 16386 of database 16425; blocked by process 162.",
+  "Process 162 waits for ShareLock on transaction 8728; blocked by process 164.",
+  "Process 164 waits for ShareLock on transaction 8646; blocked by process 157.",
+  "Process 157 waits for ShareLock on transaction 8639; blocked by process 168.",
+  "  Hint: See server log for query details.",
+  "\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:139)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:91)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:100)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1539)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:678)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.update(JdbcTemplate.java:955)",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "  Detail: Process 168 waits for ExclusiveLock on tuple (12522,2) of relation 16386 of database 16425; blocked by process 167.",
+  "Process 167 waits for ShareLock on transaction 8628; blocked by process 174.",
+  "Process 174 waits for ShareLock on transaction 8652; blocked by process 172.",
+  "Process 172 waits for ShareLock on transaction 8729; blocked by process 171.",
+  "Process 171 waits for ShareLock on transaction 8653; blocked by process 175.",
+  "Process 175 waits for ExclusiveLock on tuple (12523,11) of relation 16386 of database 16425; blocked by process 162.",
+  "Process 162 waits for ShareLock on transaction 8728; blocked by process 164.",
+  "Process 164 waits for ShareLock on transaction 8646; blocked by process 157.",
+  "Process 157 waits for ShareLock on transaction 8639; blocked by process 168.",
+  "  Hint: See server log for query details.",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:3050)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2709)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:467)",
+  "\tat org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)",
+  "\tat org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)",
+  "\tat org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)",
+  "17:28:36.997 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-6377 placed by vikram, total 113, payment pay_160756",
+  "17:28:37.778 ERROR [http-nio-8080-exec-25] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=15)",
+  "17:28:37.894 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "Process 168 waits for ShareLock on transaction 8734; blocked by process 167.",
+  "Process 167 waits for ExclusiveLock on tuple (12525,6) of relation 16386 of database 16425; blocked by process 164.",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "Process 168 waits for ShareLock on transaction 8734; blocked by process 167.",
+  "Process 167 waits for ExclusiveLock on tuple (12525,6) of relation 16386 of database 16425; blocked by process 164.",
+  "17:28:38.717 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-6427 placed by vikram, total 287, payment pay_381617",
+  "17:28:39.237 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=15)",
+  "17:28:41.558 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
+  "org.springframework.transaction.CannotCreateTransactionException: Could not open JDBC Connection for transaction",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=15)",
+  "17:28:42.535 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=18)",
+  "17:28:42.766 ERROR [http-nio-8080-exec-23] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=13)",
+  "17:28:42.993 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "Process 174 waits for ExclusiveLock on tuple (12521,9) of relation 16386 of database 16425; blocked by process 168.",
+  "Process 168 waits for ShareLock on transaction 9154; blocked by process 175.",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "Process 174 waits for ExclusiveLock on tuple (12521,9) of relation 16386 of database 16425; blocked by process 168.",
+  "Process 168 waits for ShareLock on transaction 9154; blocked by process 175.",
+  "17:28:44.073 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+  "Process 164 waits for ExclusiveLock on tuple (12521,9) of relation 16386 of database 16425; blocked by process 171.",
+  "Process 171 waits for ShareLock on transaction 9240; blocked by process 168.",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: deadlock detected",
+  "Process 164 waits for ExclusiveLock on tuple (12521,9) of relation 16386 of database 16425; blocked by process 171.",
+  "Process 171 waits for ShareLock on transaction 9240; blocked by process 168."
  ],
  "answer": {
   "category": "DB_DEADLOCK",

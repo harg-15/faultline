@@ -2,7 +2,7 @@
  "id": "payment-url",
  "title": "Checkout is broken since the release",
  "symptom": "Nobody can pay.",
- "failureStartsAtSecond": 29,
+ "failureStartsAtSecond": 32,
  "releasedDuringIncident": true,
  "changes": [
   {
@@ -40,51 +40,47 @@
   "open_requests": [
    [
     3,
-    15
+    16
    ],
    [
     6,
-    8
-   ],
-   [
-    9,
-    11
-   ],
-   [
-    12,
-    9
-   ],
-   [
-    15,
-    11
-   ],
-   [
-    18,
     14
    ],
    [
-    30,
+    9,
+    10
+   ],
+   [
+    12,
+    10
+   ],
+   [
+    15,
     12
    ],
    [
+    18,
+    20
+   ],
+   [
     33,
-    6
+    8
    ],
    [
     36,
-    7
+    16
    ],
    [
     39,
-    9
+    10
    ],
    [
     42,
-    6
+    10
    ],
    [
     45,
-    11
+    8
    ],
    [
     48,
@@ -92,65 +88,65 @@
    ],
    [
     51,
-    16
+    20
    ],
    [
     54,
-    5
+    13
    ],
    [
     57,
-    12
+    3
    ],
    [
     60,
-    12
+    14
    ],
    [
     63,
-    9
-   ],
-   [
-    66,
     11
    ],
    [
+    66,
+    9
+   ],
+   [
     69,
-    20
+    10
+   ],
+   [
+    72,
+    7
    ]
   ],
   "heap_used_mb": [
    [
     3,
-    39.3
+    29.2
    ],
    [
     6,
-    32.0
+    37.6
    ],
    [
     9,
-    34.4
+    33.8
    ],
    [
     12,
-    37.1
+    29.3
    ],
    [
     15,
-    39.7
+    36.3
    ],
    [
     18,
-    41.2
-   ],
-   [
-    30,
-    37.2
+    31.7
    ],
    [
     33,
-    33.0
+    36.6
    ],
    [
     36,
@@ -158,47 +154,51 @@
    ],
    [
     39,
-    40.4
-   ],
-   [
-    42,
-    35.5
-   ],
-   [
-    45,
     30.4
    ],
    [
+    42,
+    33.6
+   ],
+   [
+    45,
+    35.2
+   ],
+   [
     48,
-    33.7
+    36.6
    ],
    [
     51,
-    34.5
+    34.0
    ],
    [
     54,
-    39.5
+    38.2
    ],
    [
     57,
-    28.8
+    42.5
    ],
    [
     60,
-    29.7
+    29.3
    ],
    [
     63,
-    34.6
+    31.3
    ],
    [
     66,
-    37.3
+    35.4
    ],
    [
     69,
-    38.7
+    37.8
+   ],
+   [
+    72,
+    42.5
    ]
   ],
   "heap_max_mb": [
@@ -227,10 +227,6 @@
     164.4
    ],
    [
-    30,
-    164.4
-   ],
-   [
     33,
     164.4
    ],
@@ -280,21 +276,25 @@
    ],
    [
     69,
+    164.4
+   ],
+   [
+    72,
     164.4
    ]
   ],
   "db_connections_active": [
    [
     3,
-    8.0
+    10.0
    ],
    [
     6,
-    5.0
+    7.0
    ],
    [
     9,
-    8.0
+    7.0
    ],
    [
     12,
@@ -306,31 +306,27 @@
    ],
    [
     18,
-    5.0
-   ],
-   [
-    30,
-    7.0
+    10.0
    ],
    [
     33,
-    7.0
+    9.0
    ],
    [
     36,
-    7.0
+    10.0
    ],
    [
     39,
-    8.0
+    7.0
    ],
    [
     42,
-    6.0
+    8.0
    ],
    [
     45,
-    10.0
+    9.0
    ],
    [
     48,
@@ -342,33 +338,37 @@
    ],
    [
     54,
-    6.0
+    10.0
    ],
    [
     57,
-    10.0
+    4.0
    ],
    [
     60,
-    9.0
+    10.0
    ],
    [
     63,
-    9.0
+    7.0
    ],
    [
     66,
-    10.0
+    7.0
    ],
    [
     69,
-    10.0
+    8.0
+   ],
+   [
+    72,
+    7.0
    ]
   ],
   "db_connections_waiting": [
    [
     3,
-    0.0
+    1.0
    ],
    [
     6,
@@ -388,11 +388,7 @@
    ],
    [
     18,
-    0.0
-   ],
-   [
-    30,
-    0.0
+    6.0
    ],
    [
     33,
@@ -400,7 +396,7 @@
    ],
    [
     36,
-    0.0
+    2.0
    ],
    [
     39,
@@ -412,27 +408,27 @@
    ],
    [
     45,
-    1.0
+    0.0
    ],
    [
     48,
-    2.0
+    0.0
    ],
    [
     51,
-    3.0
+    10.0
    ],
    [
     54,
-    0.0
+    3.0
    ],
    [
     57,
-    2.0
+    0.0
    ],
    [
     60,
-    0.0
+    1.0
    ],
    [
     63,
@@ -440,11 +436,15 @@
    ],
    [
     66,
-    1.0
+    0.0
    ],
    [
     69,
-    8.0
+    0.0
+   ],
+   [
+    72,
+    0.0
    ]
   ],
   "db_connections_max": [
@@ -473,10 +473,6 @@
     10.0
    ],
    [
-    30,
-    10.0
-   ],
-   [
     33,
     10.0
    ],
@@ -527,44 +523,44 @@
    [
     69,
     10.0
+   ],
+   [
+    72,
+    10.0
    ]
   ],
   "web_threads_busy": [
    [
     3,
-    13.0
+    18.0
    ],
    [
     6,
-    11.0
+    9.0
    ],
    [
     9,
-    13.0
+    15.0
    ],
    [
     12,
-    9.0
+    11.0
    ],
    [
     15,
-    11.0
+    12.0
    ],
    [
     18,
-    11.0
-   ],
-   [
-    30,
-    11.0
+    18.0
    ],
    [
     33,
-    9.0
+    11.0
    ],
    [
     36,
-    7.0
+    11.0
    ],
    [
     39,
@@ -572,35 +568,35 @@
    ],
    [
     42,
-    5.0
+    9.0
    ],
    [
     45,
-    11.0
+    10.0
    ],
    [
     48,
-    13.0
+    8.0
    ],
    [
     51,
-    13.0
+    20.0
    ],
    [
     54,
-    6.0
+    13.0
    ],
    [
     57,
-    12.0
+    6.0
    ],
    [
     60,
-    12.0
+    11.0
    ],
    [
     63,
-    11.0
+    10.0
    ],
    [
     66,
@@ -608,7 +604,11 @@
    ],
    [
     69,
-    17.0
+    9.0
+   ],
+   [
+    72,
+    7.0
    ]
   ],
   "web_threads_max": [
@@ -637,10 +637,6 @@
     60.0
    ],
    [
-    30,
-    60.0
-   ],
-   [
     33,
     60.0
    ],
@@ -690,167 +686,171 @@
    ],
    [
     69,
+    60.0
+   ],
+   [
+    72,
     60.0
    ]
   ],
   "cpu_percent": [
    [
     3,
-    97.2
+    82.9
    ],
    [
     6,
-    89.6
+    75.7
    ],
    [
     9,
-    49.8
+    65.5
    ],
    [
     12,
-    40.8
+    54.2
    ],
    [
     15,
-    38.2
+    56.7
    ],
    [
     18,
-    43.3
-   ],
-   [
-    30,
-    97.5
+    54.0
    ],
    [
     33,
-    69.8
+    98.0
    ],
    [
     36,
-    38.3
+    100.0
    ],
    [
     39,
-    24.8
+    92.9
    ],
    [
     42,
-    30.8
+    69.3
    ],
    [
     45,
-    29.3
+    57.3
    ],
    [
     48,
-    25.2
+    55.6
    ],
    [
     51,
-    16.3
+    63.4
    ],
    [
     54,
-    21.7
+    61.0
    ],
    [
     57,
-    38.5
+    49.0
    ],
    [
     60,
-    19.5
+    33.2
    ],
    [
     63,
-    30.5
+    46.8
    ],
    [
     66,
-    31.2
+    65.8
    ],
    [
     69,
-    24.4
+    52.0
+   ],
+   [
+    72,
+    32.5
    ]
   ],
   "requests_per_second": [
    [
     3,
-    75.0
+    72.0
    ],
    [
     6,
-    92.0
+    88.7
    ],
    [
     9,
-    102.7
+    108.7
    ],
    [
     12,
-    104.0
+    93.0
    ],
    [
     15,
-    102.7
+    99.0
    ],
    [
     18,
-    96.0
-   ],
-   [
-    33,
-    110.7
+    95.7
    ],
    [
     36,
-    102.0
+    96.7
    ],
    [
     39,
-    116.7
+    114.0
    ],
    [
     42,
-    118.7
+    117.0
    ],
    [
     45,
-    95.0
+    107.0
    ],
    [
     48,
-    112.3
+    99.3
    ],
    [
     51,
-    104.3
+    88.3
    ],
    [
     54,
-    120.7
+    111.3
    ],
    [
     57,
-    121.7
+    114.7
    ],
    [
     60,
-    102.0
+    123.3
    ],
    [
     63,
-    118.3
+    108.0
    ],
    [
     66,
-    110.0
+    112.3
    ],
    [
     69,
-    100.0
+    117.0
+   ],
+   [
+    72,
+    114.7
    ]
   ],
   "error_rate_percent": [
@@ -879,195 +879,195 @@
     0.0
    ],
    [
-    33,
-    51.5
-   ],
-   [
     36,
-    56.2
-   ],
-   [
-    39,
     46.9
    ],
    [
+    39,
+    52.6
+   ],
+   [
     42,
-    50.3
+    45.9
    ],
    [
     45,
-    52.3
+    49.2
    ],
    [
     48,
-    48.1
+    53.4
    ],
    [
     51,
-    47.6
+    49.1
    ],
    [
     54,
-    48.3
+    53.9
    ],
    [
     57,
-    48.5
+    51.5
    ],
    [
     60,
-    52.9
+    43.2
    ],
    [
     63,
-    49.3
-   ],
-   [
-    66,
     50.6
    ],
    [
+    66,
+    53.4
+   ],
+   [
     69,
-    54.0
+    45.0
+   ],
+   [
+    72,
+    52.9
    ]
   ],
   "response_time_p95_ms": [
    [
     3,
-    849.4
+    300.6
    ],
    [
     6,
-    509.0
+    472.5
    ],
    [
     9,
-    365.0
+    375.6
    ],
    [
     12,
-    427.2
+    490.1
    ],
    [
     15,
-    331.7
+    409.5
    ],
    [
     18,
-    520.8
-   ],
-   [
-    33,
-    449.3
+    431.8
    ],
    [
     36,
-    488.4
+    363.1
    ],
    [
     39,
-    256.6
+    387.2
    ],
    [
     42,
-    316.5
+    308.2
    ],
    [
     45,
-    464.6
+    339.5
    ],
    [
     48,
-    371.7
+    413.0
    ],
    [
     51,
-    331.7
+    547.8
    ],
    [
     54,
-    389.2
+    383.4
    ],
    [
     57,
-    271.9
+    346.2
    ],
    [
     60,
-    428.3
+    288.3
    ],
    [
     63,
-    281.1
+    454.4
    ],
    [
     66,
-    363.6
+    334.2
    ],
    [
     69,
-    435.4
+    311.1
+   ],
+   [
+    72,
+    305.6
    ]
   ]
  },
  "log": [
-  "16:45:02.554 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5013 placed by vikram, total 731, payment pay_433459",
-  "16:45:02.554 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5007 placed by vikram, total 250, payment pay_614527",
-  "16:45:02.555 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-5004 placed by tara, total 143, payment pay_837060",
-  "16:45:02.555 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5001 placed by tara, total 224, payment pay_716780",
-  "16:45:02.554 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5002 placed by asha, total 129, payment pay_457200",
-  "16:45:02.554 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5014 placed by asha, total 442, payment pay_082640",
-  "16:45:03.255 WARN  [http-nio-8080-exec-17] ShopController - GET /categories/77/path not found",
-  "16:45:03.269 INFO  [http-nio-8080-exec-16] ReportService - Report for day 4 rendered",
-  "16:45:03.271 INFO  [http-nio-8080-exec-3] ReportService - Report for day 23 rendered",
-  "16:45:03.368 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5047 placed by zoya, total 145, payment pay_143227",
-  "16:45:03.989 WARN  [http-nio-8080-exec-23] ShopController - GET /categories/77/path not found",
-  "16:45:04.265 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5083 placed by ishaan, total 95, payment pay_427221",
-  "16:45:04.369 INFO  [http-nio-8080-exec-22] ReportService - Report for day 1 rendered",
-  "16:45:05.147 INFO  [http-nio-8080-exec-22] ReportService - Report for day 8 rendered",
-  "16:45:05.166 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5124 placed by asha, total 497, payment pay_641547",
-  "16:45:05.988 WARN  [http-nio-8080-exec-12] ShopController - GET /categories/77/path not found",
-  "16:45:06.028 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5165 placed by ishaan, total 207, payment pay_002964",
-  "16:45:06.084 INFO  [http-nio-8080-exec-20] ReportService - Report for day 10 rendered",
-  "16:45:06.438 INFO  [http-nio-8080-exec-5] ReportService - Report for day 17 rendered",
-  "16:45:07.034 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5197 placed by neel, total 237, payment pay_071665",
-  "16:45:07.916 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-5243 placed by tara, total 233, payment pay_535869",
-  "16:45:08.091 WARN  [http-nio-8080-exec-14] ShopController - GET /categories/77/path not found",
-  "16:45:08.196 WARN  [http-nio-8080-exec-16] ShopController - GET /categories/77/path not found",
-  "16:45:08.735 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5274 placed by neel, total 598, payment pay_052419",
-  "16:45:09.345 WARN  [http-nio-8080-exec-13] ShopController - GET /categories/77/path not found",
-  "16:45:09.493 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-5316 placed by asha, total 494, payment pay_761155",
-  "16:45:10.292 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-5360 placed by neel, total 785, payment pay_368777",
-  "16:45:11.167 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-5407 placed by vikram, total 156, payment pay_185205",
-  "16:45:12.023 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5442 placed by vikram, total 485, payment pay_530334",
-  "16:45:12.631 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5483 placed by tara, total 159, payment pay_862398",
-  "16:45:13.405 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-5522 placed by tara, total 551, payment pay_081695",
-  "16:45:14.114 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5566 placed by tara, total 109, payment pay_751985",
-  "16:45:14.855 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-5599 placed by zoya, total 300, payment pay_536490",
-  "16:45:15.571 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-5636 placed by tara, total 249, payment pay_300481",
-  "16:45:16.344 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5685 placed by vikram, total 274, payment pay_901723",
-  "16:45:17.035 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-5726 placed by ishaan, total 231, payment pay_799888",
-  "16:45:17.903 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-5765 placed by neel, total 230, payment pay_811987",
-  "16:45:18.282 WARN  [http-nio-8080-exec-14] ShopController - GET /categories/77/path not found",
-  "16:45:18.601 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5804 placed by ishaan, total 279, payment pay_499080",
-  "16:45:19.565 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5828 placed by vikram, total 523, payment pay_553654",
-  "16:45:20.356 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-5883 placed by vikram, total 222, payment pay_966461",
-  "16:45:21.173 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5921 placed by neel, total 543, payment pay_444154",
-  "16:45:21.921 INFO  [http-nio-8080-exec-27] OrderService - Order ORD-5966 placed by tara, total 109, payment pay_231167",
-  "16:45:22.527 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...",
-  "16:45:22.533 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.",
-  "16:45:25.376 INFO  [main] ShopApplication - Starting ShopApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/shop.jar started by root in /)",
-  "16:45:25.407 INFO  [main] ShopApplication - No active profile set, falling back to 1 default profile: \"default\"",
-  "16:45:30.510 INFO  [main] ShopApplication - Started ShopApplication in 6.222 seconds (process running for 7.407)",
-  "16:45:30.866 INFO  [http-nio-8080-exec-14] HikariDataSource - HikariPool-1 - Starting...",
-  "16:45:30.925 INFO  [http-nio-8080-exec-14] HikariDataSource - HikariPool-1 - Start completed.",
-  "16:45:31.341 WARN  [http-nio-8080-exec-8] CatalogService - Slow query took 527 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:45:31.413 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider call failed for order ORD-5972 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:31.413 ERROR [http-nio-8080-exec-17] PaymentClient - Payment provider call failed for order ORD-5977 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:31.414 ERROR [http-nio-8080-exec-15] PaymentClient - Payment provider call failed for order ORD-5968 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:31.420 ERROR [http-nio-8080-exec-11] PaymentClient - Payment provider call failed for order ORD-5975 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:31.415 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
-  "java.lang.IllegalStateException: Payment failed for order ORD-5968",
+  "17:29:25.427 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5018 placed by neel, total 661, payment pay_278869",
+  "17:29:25.441 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5019 placed by zoya, total 515, payment pay_783133",
+  "17:29:25.628 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5022 placed by ishaan, total 143, payment pay_141523",
+  "17:29:25.641 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5020 placed by tara, total 472, payment pay_063202",
+  "17:29:25.648 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5021 placed by tara, total 290, payment pay_759147",
+  "17:29:25.819 WARN  [http-nio-8080-exec-8] ShopController - GET /categories/77/path not found",
+  "17:29:25.831 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5025 placed by tara, total 159, payment pay_816899",
+  "17:29:26.321 INFO  [http-nio-8080-exec-9] ReportService - Report for day 8 rendered",
+  "17:29:26.585 INFO  [http-nio-8080-exec-8] ReportService - Report for day 23 rendered",
+  "17:29:26.868 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5061 placed by vikram, total 153, payment pay_120260",
+  "17:29:27.157 INFO  [http-nio-8080-exec-1] ReportService - Report for day 22 rendered",
+  "17:29:27.644 INFO  [http-nio-8080-exec-14] ReportService - Report for day 20 rendered",
+  "17:29:27.678 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5098 placed by neel, total 485, payment pay_089824",
+  "17:29:27.681 WARN  [http-nio-8080-exec-14] ShopController - GET /categories/77/path not found",
+  "17:29:28.284 WARN  [http-nio-8080-exec-17] ShopController - GET /categories/77/path not found",
+  "17:29:28.286 WARN  [http-nio-8080-exec-2] ShopController - GET /categories/77/path not found",
+  "17:29:28.554 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5137 placed by asha, total 254, payment pay_108250",
+  "17:29:28.921 INFO  [http-nio-8080-exec-18] ReportService - Report for day 16 rendered",
+  "17:29:28.987 INFO  [http-nio-8080-exec-18] ReportService - Report for day 10 rendered",
+  "17:29:29.345 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-5180 placed by neel, total 508, payment pay_661654",
+  "17:29:29.458 WARN  [http-nio-8080-exec-10] ShopController - GET /categories/77/path not found",
+  "17:29:30.158 WARN  [http-nio-8080-exec-16] ShopController - GET /categories/77/path not found",
+  "17:29:30.235 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-5211 placed by zoya, total 552, payment pay_844439",
+  "17:29:31.146 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5262 placed by tara, total 203, payment pay_500898",
+  "17:29:32.079 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5306 placed by ishaan, total 104, payment pay_884238",
+  "17:29:32.916 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5340 placed by tara, total 138, payment pay_941379",
+  "17:29:33.720 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5361 placed by zoya, total 781, payment pay_037074",
+  "17:29:34.421 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5423 placed by zoya, total 141, payment pay_035644",
+  "17:29:35.304 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5464 placed by asha, total 119, payment pay_638500",
+  "17:29:36.075 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5496 placed by tara, total 618, payment pay_809248",
+  "17:29:36.970 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5542 placed by ishaan, total 126, payment pay_157299",
+  "17:29:37.618 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-5580 placed by tara, total 125, payment pay_395436",
+  "17:29:38.447 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-5614 placed by ishaan, total 708, payment pay_409317",
+  "17:29:39.334 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5658 placed by neel, total 117, payment pay_110813",
+  "17:29:40.188 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-5666 placed by ishaan, total 720, payment pay_735797",
+  "17:29:40.999 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5742 placed by asha, total 124, payment pay_934141",
+  "17:29:41.609 WARN  [http-nio-8080-exec-24] ShopController - GET /categories/77/path not found",
+  "17:29:41.761 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5780 placed by asha, total 605, payment pay_129565",
+  "17:29:42.692 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-5817 placed by tara, total 803, payment pay_969865",
+  "17:29:43.425 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5849 placed by asha, total 533, payment pay_277587",
+  "17:29:44.188 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5904 placed by zoya, total 116, payment pay_170420",
+  "17:29:45.057 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5928 placed by vikram, total 491, payment pay_827891",
+  "17:29:45.986 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...",
+  "17:29:45.995 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.",
+  "17:29:49.027 INFO  [main] ShopApplication - Starting ShopApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/shop.jar started by root in /)",
+  "17:29:49.032 INFO  [main] ShopApplication - No active profile set, falling back to 1 default profile: \"default\"",
+  "17:29:55.489 INFO  [main] ShopApplication - Started ShopApplication in 7.636 seconds (process running for 8.813)",
+  "17:29:55.883 INFO  [http-nio-8080-exec-2] HikariDataSource - HikariPool-1 - Starting...",
+  "17:29:55.937 INFO  [http-nio-8080-exec-2] HikariDataSource - HikariPool-1 - Start completed.",
+  "17:29:57.853 ERROR [http-nio-8080-exec-8] PaymentClient - Payment provider call failed for order ORD-5966 at http://payments.internal:8128: java.net.ConnectException",
+  "17:29:57.853 ERROR [http-nio-8080-exec-7] PaymentClient - Payment provider call failed for order ORD-5959 at http://payments.internal:8128: java.net.ConnectException",
+  "17:29:57.853 ERROR [http-nio-8080-exec-3] PaymentClient - Payment provider call failed for order ORD-5954 at http://payments.internal:8128: java.net.ConnectException",
+  "17:29:57.854 ERROR [http-nio-8080-exec-18] PaymentClient - Payment provider call failed for order ORD-5952 at http://payments.internal:8128: java.net.ConnectException",
+  "17:29:57.854 ERROR [http-nio-8080-exec-4] PaymentClient - Payment provider call failed for order ORD-5961 at http://payments.internal:8128: java.net.ConnectException",
+  "17:29:57.854 ERROR [http-nio-8080-exec-17] PaymentClient - Payment provider call failed for order ORD-5960 at http://payments.internal:8128: java.net.ConnectException",
+  "17:29:57.856 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-5955",
   "\tat com.shop.PaymentClient.charge(PaymentClient.java:39)",
   "\tat com.shop.OrderService.place(OrderService.java:55)",
   "\tat com.shop.ShopController.order(ShopController.java:33)",
@@ -1080,8 +1080,23 @@
   "\tat com.shop.PaymentClient.charge(PaymentClient.java:35)",
   "\tat com.shop.OrderService.place(OrderService.java:55)",
   "\tat com.shop.ShopController.order(ShopController.java:33)",
-  "16:45:31.414 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
-  "java.lang.IllegalStateException: Payment failed for order ORD-5972",
+  "\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)",
+  "Caused by: java.net.ConnectException",
+  "\tat java.net.http/jdk.internal.net.http.common.Utils.toConnectException(Unknown Source)",
+  "\tat java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(Unknown Source)",
+  "\tat java.net.http/jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(Unknown Source)",
+  "\tat java.net.http/jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$2(Unknown Source)",
+  "\tat java.base/java.util.concurrent.CompletableFuture.uniHandle(Unknown Source)",
+  "\tat java.base/java.util.concurrent.CompletableFuture$UniHandle.tryFire(Unknown Source)",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "\tat java.base/sun.nio.ch.SocketChannelImpl.ensureOpen(Unknown Source)",
+  "\tat java.base/sun.nio.ch.SocketChannelImpl.beginConnect(Unknown Source)",
+  "\tat java.base/sun.nio.ch.SocketChannelImpl.connect(Unknown Source)",
+  "\tat java.net.http/jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(Unknown Source)",
+  "\tat java.base/java.security.AccessController.doPrivileged(Unknown Source)",
+  "\tat java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(Unknown Source)",
+  "17:29:57.913 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-5952",
   "\tat com.shop.PaymentClient.charge(PaymentClient.java:39)",
   "\tat com.shop.OrderService.place(OrderService.java:55)",
   "\tat com.shop.ShopController.order(ShopController.java:33)",
@@ -1094,190 +1109,562 @@
   "\tat com.shop.PaymentClient.charge(PaymentClient.java:35)",
   "\tat com.shop.OrderService.place(OrderService.java:55)",
   "\tat com.shop.ShopController.order(ShopController.java:33)",
-  "16:45:31.414 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
-  "16:45:31.420 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
-  "16:45:31.466 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider call failed for order ORD-5971 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:31.466 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
-  "16:45:31.485 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:45:31.515 ERROR [http-nio-8080-exec-26] PaymentClient - Payment provider call failed for order ORD-5967 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:31.868 ERROR [http-nio-8080-exec-14] PaymentClient - Payment provider call failed for order ORD-5981 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:31.868 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
-  "16:45:32.398 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:45:32.419 ERROR [http-nio-8080-exec-19] PaymentClient - Payment provider call failed for order ORD-6024 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:32.787 ERROR [http-nio-8080-exec-6] PaymentClient - Payment provider call failed for order ORD-6048 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:32.786 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:45:33.223 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider call failed for order ORD-6058 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:33.224 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
-  "16:45:33.584 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
-  "16:45:33.610 ERROR [http-nio-8080-exec-30] PaymentClient - Payment provider call failed for order ORD-6096 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:34.020 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:45:34.071 ERROR [http-nio-8080-exec-6] PaymentClient - Payment provider call failed for order ORD-6119 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:34.480 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
-  "16:45:34.511 ERROR [http-nio-8080-exec-23] PaymentClient - Payment provider call failed for order ORD-6143 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:34.910 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
-  "16:45:34.924 ERROR [http-nio-8080-exec-6] PaymentClient - Payment provider call failed for order ORD-6168 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:35.358 ERROR [http-nio-8080-exec-26] PaymentClient - Payment provider call failed for order ORD-6195 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:35.358 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
-  "16:45:35.865 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
-  "16:45:35.891 ERROR [http-nio-8080-exec-6] PaymentClient - Payment provider call failed for order ORD-6225 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:36.288 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
-  "16:45:36.316 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider call failed for order ORD-6245 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:36.777 ERROR [http-nio-8080-exec-28] PaymentClient - Payment provider call failed for order ORD-6272 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:36.777 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:45:37.240 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
-  "16:45:37.265 ERROR [http-nio-8080-exec-27] PaymentClient - Payment provider call failed for order ORD-6287 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:37.475 WARN  [http-nio-8080-exec-27] ShopController - GET /categories/77/path not found",
-  "16:45:37.608 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:45:37.630 ERROR [http-nio-8080-exec-3] PaymentClient - Payment provider call failed for order ORD-6312 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:37.963 ERROR [http-nio-8080-exec-23] PaymentClient - Payment provider call failed for order ORD-6342 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:37.963 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
-  "16:45:38.409 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
-  "16:45:38.413 ERROR [http-nio-8080-exec-3] PaymentClient - Payment provider call failed for order ORD-6363 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:38.847 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:45:38.862 ERROR [http-nio-8080-exec-18] PaymentClient - Payment provider call failed for order ORD-6391 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:39.309 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
-  "16:45:39.355 ERROR [http-nio-8080-exec-11] PaymentClient - Payment provider call failed for order ORD-6405 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:39.829 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:45:39.855 ERROR [http-nio-8080-exec-7] PaymentClient - Payment provider call failed for order ORD-6429 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:40.291 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
-  "16:45:40.301 ERROR [http-nio-8080-exec-16] PaymentClient - Payment provider call failed for order ORD-6470 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:40.782 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
-  "16:45:40.802 ERROR [http-nio-8080-exec-17] PaymentClient - Payment provider call failed for order ORD-6488 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:41.247 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
-  "16:45:41.257 ERROR [http-nio-8080-exec-8] PaymentClient - Payment provider call failed for order ORD-6505 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:41.594 ERROR [http-nio-8080-exec-6] PaymentClient - Payment provider call failed for order ORD-6548 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:41.595 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
-  "16:45:42.030 ERROR [http-nio-8080-exec-30] ShopController - POST /orders failed with 500",
-  "16:45:42.039 ERROR [http-nio-8080-exec-15] PaymentClient - Payment provider call failed for order ORD-6569 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:42.430 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
-  "16:45:42.449 ERROR [http-nio-8080-exec-26] PaymentClient - Payment provider call failed for order ORD-6598 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:42.863 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
-  "16:45:42.866 ERROR [http-nio-8080-exec-18] PaymentClient - Payment provider call failed for order ORD-6619 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:43.254 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:45:43.264 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider call failed for order ORD-6630 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:43.717 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:45:43.728 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider call failed for order ORD-6670 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:44.054 INFO  [http-nio-8080-exec-18] ReportService - Report for day 24 rendered",
-  "16:45:44.176 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
-  "16:45:44.202 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider call failed for order ORD-6700 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:44.771 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
-  "16:45:44.775 ERROR [http-nio-8080-exec-14] PaymentClient - Payment provider call failed for order ORD-6721 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:45.170 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
-  "16:45:45.176 ERROR [http-nio-8080-exec-14] PaymentClient - Payment provider call failed for order ORD-6735 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:45.626 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
-  "16:45:45.697 ERROR [http-nio-8080-exec-6] PaymentClient - Payment provider call failed for order ORD-6771 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:46.269 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
-  "16:45:46.294 ERROR [http-nio-8080-exec-2] PaymentClient - Payment provider call failed for order ORD-6787 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:46.698 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
-  "16:45:46.718 ERROR [http-nio-8080-exec-1] PaymentClient - Payment provider call failed for order ORD-6816 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:47.133 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
-  "16:45:47.172 ERROR [http-nio-8080-exec-4] PaymentClient - Payment provider call failed for order ORD-6849 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:47.570 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
-  "16:45:47.596 ERROR [http-nio-8080-exec-7] PaymentClient - Payment provider call failed for order ORD-6869 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:48.005 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
-  "16:45:48.021 ERROR [http-nio-8080-exec-11] PaymentClient - Payment provider call failed for order ORD-6898 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:48.478 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:45:48.492 ERROR [http-nio-8080-exec-8] PaymentClient - Payment provider call failed for order ORD-6895 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:48.927 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
-  "16:45:48.932 ERROR [http-nio-8080-exec-7] PaymentClient - Payment provider call failed for order ORD-6944 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:49.422 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
-  "16:45:49.432 ERROR [http-nio-8080-exec-22] PaymentClient - Payment provider call failed for order ORD-6973 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:49.907 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
-  "16:45:49.932 ERROR [http-nio-8080-exec-28] PaymentClient - Payment provider call failed for order ORD-6975 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:50.364 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:45:50.386 ERROR [http-nio-8080-exec-4] PaymentClient - Payment provider call failed for order ORD-7021 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:50.873 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:45:50.898 ERROR [http-nio-8080-exec-4] PaymentClient - Payment provider call failed for order ORD-7040 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:51.096 WARN  [http-nio-8080-exec-6] ShopController - GET /categories/77/path not found",
-  "16:45:51.228 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
-  "16:45:51.232 ERROR [http-nio-8080-exec-6] PaymentClient - Payment provider call failed for order ORD-7070 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:51.843 ERROR [http-nio-8080-exec-30] PaymentClient - Payment provider call failed for order ORD-7098 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:51.843 ERROR [http-nio-8080-exec-30] ShopController - POST /orders failed with 500",
-  "16:45:52.402 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
-  "16:45:52.428 ERROR [http-nio-8080-exec-26] PaymentClient - Payment provider call failed for order ORD-7124 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:52.965 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
-  "16:45:52.965 ERROR [http-nio-8080-exec-17] PaymentClient - Payment provider call failed for order ORD-7141 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:53.372 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
-  "16:45:53.447 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider call failed for order ORD-7169 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:53.894 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
-  "16:45:53.905 ERROR [http-nio-8080-exec-14] PaymentClient - Payment provider call failed for order ORD-7184 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:54.351 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:45:54.355 ERROR [http-nio-8080-exec-28] PaymentClient - Payment provider call failed for order ORD-7212 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:54.751 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:45:54.761 ERROR [http-nio-8080-exec-17] PaymentClient - Payment provider call failed for order ORD-7232 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:55.045 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:45:55.086 ERROR [http-nio-8080-exec-27] PaymentClient - Payment provider call failed for order ORD-7246 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:55.486 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
-  "16:45:55.542 ERROR [http-nio-8080-exec-26] PaymentClient - Payment provider call failed for order ORD-7291 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:55.991 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
-  "16:45:55.995 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider call failed for order ORD-7321 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:56.363 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
-  "16:45:56.388 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider call failed for order ORD-7339 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:56.860 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
-  "16:45:56.874 ERROR [http-nio-8080-exec-15] PaymentClient - Payment provider call failed for order ORD-7358 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:57.268 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
-  "16:45:57.278 ERROR [http-nio-8080-exec-29] PaymentClient - Payment provider call failed for order ORD-7396 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:57.656 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:45:57.660 ERROR [http-nio-8080-exec-3] PaymentClient - Payment provider call failed for order ORD-7413 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:58.126 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
-  "16:45:58.186 ERROR [http-nio-8080-exec-22] PaymentClient - Payment provider call failed for order ORD-7428 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:58.534 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:45:58.556 ERROR [http-nio-8080-exec-5] PaymentClient - Payment provider call failed for order ORD-7464 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:58.970 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:45:59.012 ERROR [http-nio-8080-exec-8] PaymentClient - Payment provider call failed for order ORD-7474 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:59.455 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
-  "16:45:59.461 ERROR [http-nio-8080-exec-22] PaymentClient - Payment provider call failed for order ORD-7522 at http://payments.internal:8128: java.net.ConnectException",
-  "16:45:59.931 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:45:59.943 ERROR [http-nio-8080-exec-29] PaymentClient - Payment provider call failed for order ORD-7541 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:00.340 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:46:00.416 ERROR [http-nio-8080-exec-11] PaymentClient - Payment provider call failed for order ORD-7564 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:00.851 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:46:00.877 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider call failed for order ORD-7597 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:01.283 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
-  "16:46:01.290 ERROR [http-nio-8080-exec-14] PaymentClient - Payment provider call failed for order ORD-7620 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:01.713 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
-  "16:46:01.714 ERROR [http-nio-8080-exec-11] PaymentClient - Payment provider call failed for order ORD-7637 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:02.151 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
-  "16:46:02.171 ERROR [http-nio-8080-exec-30] PaymentClient - Payment provider call failed for order ORD-7662 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:02.572 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
-  "16:46:02.591 ERROR [http-nio-8080-exec-11] PaymentClient - Payment provider call failed for order ORD-7691 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:03.054 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:46:03.065 ERROR [http-nio-8080-exec-6] PaymentClient - Payment provider call failed for order ORD-7712 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:03.499 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
-  "16:46:03.501 ERROR [http-nio-8080-exec-19] PaymentClient - Payment provider call failed for order ORD-7747 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:03.537 WARN  [http-nio-8080-exec-20] ShopController - GET /categories/77/path not found",
-  "16:46:03.926 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
-  "16:46:03.936 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider call failed for order ORD-7768 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:04.313 ERROR [http-nio-8080-exec-30] ShopController - POST /orders failed with 500",
-  "16:46:04.314 ERROR [http-nio-8080-exec-18] PaymentClient - Payment provider call failed for order ORD-7797 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:04.692 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:46:04.698 ERROR [http-nio-8080-exec-30] PaymentClient - Payment provider call failed for order ORD-7822 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:05.230 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
-  "16:46:05.256 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider call failed for order ORD-7848 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:05.638 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:46:05.663 ERROR [http-nio-8080-exec-22] PaymentClient - Payment provider call failed for order ORD-7853 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:06.033 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
-  "16:46:06.054 ERROR [http-nio-8080-exec-17] PaymentClient - Payment provider call failed for order ORD-7893 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:06.532 ERROR [http-nio-8080-exec-1] PaymentClient - Payment provider call failed for order ORD-7922 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:06.532 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:46:06.878 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
-  "16:46:06.900 ERROR [http-nio-8080-exec-26] PaymentClient - Payment provider call failed for order ORD-7937 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:07.353 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:46:07.386 ERROR [http-nio-8080-exec-4] PaymentClient - Payment provider call failed for order ORD-7972 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:07.837 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:46:07.840 ERROR [http-nio-8080-exec-24] PaymentClient - Payment provider call failed for order ORD-7991 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:08.438 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
-  "16:46:08.457 ERROR [http-nio-8080-exec-14] PaymentClient - Payment provider call failed for order ORD-7990 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:08.906 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
-  "16:46:08.918 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider call failed for order ORD-8049 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:09.350 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
-  "16:46:09.386 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider call failed for order ORD-8063 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:09.767 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:46:09.792 ERROR [http-nio-8080-exec-24] PaymentClient - Payment provider call failed for order ORD-8095 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:10.113 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
-  "16:46:10.125 ERROR [http-nio-8080-exec-7] PaymentClient - Payment provider call failed for order ORD-8116 at http://payments.internal:8128: java.net.ConnectException",
-  "16:46:10.559 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
-  "16:46:10.564 ERROR [http-nio-8080-exec-2] PaymentClient - Payment provider call failed for order ORD-8139 at http://payments.internal:8128: java.net.ConnectException"
+  "\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)",
+  "Caused by: java.net.ConnectException",
+  "\tat java.net.http/jdk.internal.net.http.common.Utils.toConnectException(Unknown Source)",
+  "\tat java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(Unknown Source)",
+  "\tat java.net.http/jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(Unknown Source)",
+  "\tat java.net.http/jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$2(Unknown Source)",
+  "\tat java.base/java.util.concurrent.CompletableFuture.uniHandle(Unknown Source)",
+  "\tat java.base/java.util.concurrent.CompletableFuture$UniHandle.tryFire(Unknown Source)",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "\tat java.base/sun.nio.ch.SocketChannelImpl.ensureOpen(Unknown Source)",
+  "\tat java.base/sun.nio.ch.SocketChannelImpl.beginConnect(Unknown Source)",
+  "\tat java.base/sun.nio.ch.SocketChannelImpl.connect(Unknown Source)",
+  "\tat java.net.http/jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(Unknown Source)",
+  "\tat java.base/java.security.AccessController.doPrivileged(Unknown Source)",
+  "\tat java.net.http/jdk.internal.net.http.PlainHttpConnection.connectAsync(Unknown Source)",
+  "17:29:57.913 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-5970",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:29:57.855 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-5960",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:29:57.915 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-5965",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:29:57.916 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-5964",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:29:58.116 ERROR [http-nio-8080-exec-16] PaymentClient - Payment provider call failed for order ORD-5978 at http://payments.internal:8128: java.net.ConnectException",
+  "17:29:58.116 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-5967",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:29:58.814 ERROR [http-nio-8080-exec-29] PaymentClient - Payment provider call failed for order ORD-5999 at http://payments.internal:8128: java.net.ConnectException",
+  "17:29:58.815 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-5999",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:29:59.352 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider call failed for order ORD-6026 at http://payments.internal:8128: java.net.ConnectException",
+  "17:29:59.353 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6019",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:29:59.916 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider call failed for order ORD-6053 at http://payments.internal:8128: java.net.ConnectException",
+  "17:29:59.917 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6053",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:00.338 ERROR [http-nio-8080-exec-23] PaymentClient - Payment provider call failed for order ORD-6073 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:00.338 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6079",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:00.870 ERROR [http-nio-8080-exec-10] PaymentClient - Payment provider call failed for order ORD-6101 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:00.871 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6101",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:01.337 ERROR [http-nio-8080-exec-6] PaymentClient - Payment provider call failed for order ORD-6125 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:01.337 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6125",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:01.740 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider call failed for order ORD-6153 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:01.740 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6153",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:02.239 ERROR [http-nio-8080-exec-28] PaymentClient - Payment provider call failed for order ORD-6174 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:02.240 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6174",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:02.645 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider call failed for order ORD-6202 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:02.646 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6202",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:03.066 ERROR [http-nio-8080-exec-28] PaymentClient - Payment provider call failed for order ORD-6231 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:03.066 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6231",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:03.473 ERROR [http-nio-8080-exec-1] PaymentClient - Payment provider call failed for order ORD-6258 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:03.474 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6258",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:03.697 WARN  [http-nio-8080-exec-21] ShopController - GET /categories/77/path not found",
+  "17:30:03.892 ERROR [http-nio-8080-exec-4] PaymentClient - Payment provider call failed for order ORD-6279 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:03.893 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6278",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:04.246 ERROR [http-nio-8080-exec-16] PaymentClient - Payment provider call failed for order ORD-6305 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:04.246 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6305",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:04.796 ERROR [http-nio-8080-exec-2] PaymentClient - Payment provider call failed for order ORD-6332 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:04.796 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6324",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:05.170 ERROR [http-nio-8080-exec-17] PaymentClient - Payment provider call failed for order ORD-6352 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:05.170 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6356",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:05.684 ERROR [http-nio-8080-exec-24] PaymentClient - Payment provider call failed for order ORD-6380 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:05.684 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6380",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:06.031 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider call failed for order ORD-6396 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:06.031 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6396",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:06.580 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider call failed for order ORD-6416 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:06.580 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6416",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:07.061 ERROR [http-nio-8080-exec-6] PaymentClient - Payment provider call failed for order ORD-6454 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:07.061 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6454",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:07.518 ERROR [http-nio-8080-exec-7] PaymentClient - Payment provider call failed for order ORD-6482 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:07.519 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6482",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:07.980 ERROR [http-nio-8080-exec-3] PaymentClient - Payment provider call failed for order ORD-6495 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:07.980 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6495",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:08.587 ERROR [http-nio-8080-exec-5] PaymentClient - Payment provider call failed for order ORD-6525 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:08.587 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6525",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:08.929 ERROR [http-nio-8080-exec-7] PaymentClient - Payment provider call failed for order ORD-6549 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:08.929 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6549",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:09.542 ERROR [http-nio-8080-exec-24] PaymentClient - Payment provider call failed for order ORD-6582 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:09.543 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6582",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:09.856 INFO  [http-nio-8080-exec-24] ReportService - Report for day 1 rendered",
+  "17:30:09.946 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider call failed for order ORD-6599 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:09.946 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6599",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:10.461 ERROR [http-nio-8080-exec-29] PaymentClient - Payment provider call failed for order ORD-6632 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:10.462 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6632",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:10.902 ERROR [http-nio-8080-exec-19] PaymentClient - Payment provider call failed for order ORD-6648 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:10.903 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6648",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:11.373 ERROR [http-nio-8080-exec-3] PaymentClient - Payment provider call failed for order ORD-6680 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:11.374 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6680",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:11.744 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider call failed for order ORD-6700 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:11.745 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6700",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:12.232 ERROR [http-nio-8080-exec-17] PaymentClient - Payment provider call failed for order ORD-6733 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:12.233 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6733",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:12.751 ERROR [http-nio-8080-exec-29] PaymentClient - Payment provider call failed for order ORD-6754 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:12.751 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6754",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:13.225 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider call failed for order ORD-6773 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:13.226 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6773",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:13.966 ERROR [http-nio-8080-exec-6] PaymentClient - Payment provider call failed for order ORD-6795 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:13.967 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6795",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:14.507 ERROR [http-nio-8080-exec-16] PaymentClient - Payment provider call failed for order ORD-6831 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:14.508 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6831",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:14.938 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider call failed for order ORD-6859 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:14.938 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6859",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:15.559 ERROR [http-nio-8080-exec-14] PaymentClient - Payment provider call failed for order ORD-6858 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:15.559 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6858",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:16.074 ERROR [http-nio-8080-exec-11] PaymentClient - Payment provider call failed for order ORD-6911 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:16.074 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6911",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:16.636 ERROR [http-nio-8080-exec-10] PaymentClient - Payment provider call failed for order ORD-6928 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:16.637 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6928",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:17.044 ERROR [http-nio-8080-exec-26] PaymentClient - Payment provider call failed for order ORD-6950 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:17.044 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6950",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:17.220 WARN  [http-nio-8080-exec-6] ShopController - GET /categories/77/path not found",
+  "17:30:17.407 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider call failed for order ORD-6982 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:17.407 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6982",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:17.763 ERROR [http-nio-8080-exec-23] PaymentClient - Payment provider call failed for order ORD-7004 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:17.764 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7004",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:18.173 ERROR [http-nio-8080-exec-27] PaymentClient - Payment provider call failed for order ORD-7026 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:18.174 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7026",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:18.543 ERROR [http-nio-8080-exec-19] PaymentClient - Payment provider call failed for order ORD-7046 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:18.543 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7046",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:19.062 ERROR [http-nio-8080-exec-17] PaymentClient - Payment provider call failed for order ORD-7085 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:19.063 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7085",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:19.594 ERROR [http-nio-8080-exec-26] PaymentClient - Payment provider call failed for order ORD-7110 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:19.595 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7110",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:19.971 ERROR [http-nio-8080-exec-28] PaymentClient - Payment provider call failed for order ORD-7129 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:19.972 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7129",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:20.381 ERROR [http-nio-8080-exec-16] PaymentClient - Payment provider call failed for order ORD-7159 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:20.381 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7144",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:20.818 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider call failed for order ORD-7186 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:20.819 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7186",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:21.172 ERROR [http-nio-8080-exec-19] PaymentClient - Payment provider call failed for order ORD-7206 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:21.172 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7206",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:21.616 ERROR [http-nio-8080-exec-11] PaymentClient - Payment provider call failed for order ORD-7228 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:21.616 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7228",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:21.985 ERROR [http-nio-8080-exec-16] PaymentClient - Payment provider call failed for order ORD-7240 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:21.985 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7240",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:22.455 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider call failed for order ORD-7276 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:22.455 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7276",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:23.022 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider call failed for order ORD-7305 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:23.023 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7302",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:23.402 ERROR [http-nio-8080-exec-7] PaymentClient - Payment provider call failed for order ORD-7332 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:23.402 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7332",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:23.803 ERROR [http-nio-8080-exec-5] PaymentClient - Payment provider call failed for order ORD-7354 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:23.803 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7354",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:24.309 ERROR [http-nio-8080-exec-14] PaymentClient - Payment provider call failed for order ORD-7375 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:24.310 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7375",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:24.845 ERROR [http-nio-8080-exec-2] PaymentClient - Payment provider call failed for order ORD-7408 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:24.846 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7408",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:25.253 ERROR [http-nio-8080-exec-15] PaymentClient - Payment provider call failed for order ORD-7428 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:25.254 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7428",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:25.621 ERROR [http-nio-8080-exec-26] PaymentClient - Payment provider call failed for order ORD-7459 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:25.621 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7459",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:26.155 ERROR [http-nio-8080-exec-5] PaymentClient - Payment provider call failed for order ORD-7450 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:26.155 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7482",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:26.566 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider call failed for order ORD-7495 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:26.567 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7495",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:27.064 ERROR [http-nio-8080-exec-1] PaymentClient - Payment provider call failed for order ORD-7530 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:27.065 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7528",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:27.559 ERROR [http-nio-8080-exec-7] PaymentClient - Payment provider call failed for order ORD-7548 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:27.559 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7548",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:28.051 ERROR [http-nio-8080-exec-22] PaymentClient - Payment provider call failed for order ORD-7581 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:28.052 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7581",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:28.402 ERROR [http-nio-8080-exec-22] PaymentClient - Payment provider call failed for order ORD-7596 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:28.402 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7605",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:28.793 WARN  [http-nio-8080-exec-4] ShopController - GET /categories/77/path not found",
+  "17:30:28.840 ERROR [http-nio-8080-exec-10] PaymentClient - Payment provider call failed for order ORD-7616 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:28.840 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7616",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:29.340 ERROR [http-nio-8080-exec-10] PaymentClient - Payment provider call failed for order ORD-7648 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:29.340 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7648",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:29.735 ERROR [http-nio-8080-exec-3] PaymentClient - Payment provider call failed for order ORD-7662 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:29.736 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7662",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:30.102 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider call failed for order ORD-7690 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:30.102 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7690",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:30.486 ERROR [http-nio-8080-exec-3] PaymentClient - Payment provider call failed for order ORD-7729 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:30.486 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7729",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:30.911 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider call failed for order ORD-7752 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:30.912 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7750",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:31.395 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider call failed for order ORD-7770 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:31.395 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7770",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:31.784 ERROR [http-nio-8080-exec-26] PaymentClient - Payment provider call failed for order ORD-7801 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:31.784 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7801",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:32.228 ERROR [http-nio-8080-exec-14] PaymentClient - Payment provider call failed for order ORD-7825 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:32.228 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7819",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:32.728 ERROR [http-nio-8080-exec-10] PaymentClient - Payment provider call failed for order ORD-7855 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:32.729 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7855",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:33.202 ERROR [http-nio-8080-exec-18] PaymentClient - Payment provider call failed for order ORD-7882 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:33.202 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7882",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:33.712 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider call failed for order ORD-7909 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:33.713 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7909",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:34.216 ERROR [http-nio-8080-exec-24] PaymentClient - Payment provider call failed for order ORD-7917 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:34.216 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7917",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:34.729 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider call failed for order ORD-7954 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:34.730 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7954",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:35.156 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider call failed for order ORD-7968 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:35.156 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7968",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:35.506 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider call failed for order ORD-7998 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:35.506 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-7998",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:35.883 ERROR [http-nio-8080-exec-5] PaymentClient - Payment provider call failed for order ORD-8025 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:35.883 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-8025",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:36.291 ERROR [http-nio-8080-exec-3] PaymentClient - Payment provider call failed for order ORD-8052 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:36.291 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-8052",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:36.693 ERROR [http-nio-8080-exec-5] PaymentClient - Payment provider call failed for order ORD-8071 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:36.693 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-8071",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:37.131 ERROR [http-nio-8080-exec-27] PaymentClient - Payment provider call failed for order ORD-8100 at http://payments.internal:8128: java.net.ConnectException",
+  "17:30:37.131 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-8100",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.net.ConnectException",
+  "Caused by: java.nio.channels.ClosedChannelException",
+  "17:30:37.135 INFO  [http-nio-8080-exec-9] ReportService - Report for day 26 rendered"
  ],
  "answer": {
   "category": "BAD_CONFIG",
