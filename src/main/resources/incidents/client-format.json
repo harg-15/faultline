@@ -1,0 +1,1234 @@
+{
+ "id": "client-format",
+ "title": "Orders fail although customers are charged",
+ "symptom": "Payments go through, but the order page shows an error.",
+ "failureStartsAtSecond": 29,
+ "releasedDuringIncident": true,
+ "changes": [
+  {
+   "id": "PR-400",
+   "title": "Hide details in the health check",
+   "author": "Kabir",
+   "diff": "+ management.endpoint.health.show-details=never"
+  },
+  {
+   "id": "PR-415",
+   "title": "Make the buy button easier to read",
+   "author": "Priya",
+   "diff": "- .buy { color: #999; }\n+ .buy { color: #222; }"
+  },
+  {
+   "id": "PR-434",
+   "title": "Match our naming style in the payment client",
+   "author": "Arnav",
+   "diff": "- JsonNode id = body.get(\"paymentId\");\n+ JsonNode id = body.get(\"payment_id\");"
+  },
+  {
+   "id": "PR-734",
+   "title": "Log the customer name when an order is placed",
+   "author": "Kabir",
+   "diff": "- log.info(\"Order {} placed\", number);\n+ log.info(\"Order {} placed by {}\", number, customer);"
+  },
+  {
+   "id": "PR-757",
+   "title": "Describe the search endpoint in the API docs",
+   "author": "Meera",
+   "diff": "+ GET /products/search?q=  Finds products whose name starts with q."
+  }
+ ],
+ "metrics": {
+  "open_requests": [
+   [
+    3,
+    17
+   ],
+   [
+    6,
+    17
+   ],
+   [
+    9,
+    15
+   ],
+   [
+    12,
+    10
+   ],
+   [
+    15,
+    10
+   ],
+   [
+    18,
+    20
+   ],
+   [
+    30,
+    24
+   ],
+   [
+    33,
+    10
+   ],
+   [
+    36,
+    15
+   ],
+   [
+    39,
+    17
+   ],
+   [
+    42,
+    13
+   ],
+   [
+    45,
+    10
+   ],
+   [
+    48,
+    8
+   ],
+   [
+    51,
+    16
+   ],
+   [
+    54,
+    11
+   ],
+   [
+    57,
+    12
+   ],
+   [
+    60,
+    11
+   ],
+   [
+    63,
+    10
+   ],
+   [
+    66,
+    12
+   ]
+  ],
+  "heap_used_mb": [
+   [
+    3,
+    34.5
+   ],
+   [
+    6,
+    40.4
+   ],
+   [
+    9,
+    35.3
+   ],
+   [
+    12,
+    30.5
+   ],
+   [
+    15,
+    39.2
+   ],
+   [
+    18,
+    33.5
+   ],
+   [
+    30,
+    32.1
+   ],
+   [
+    33,
+    38.2
+   ],
+   [
+    36,
+    40.1
+   ],
+   [
+    39,
+    31.1
+   ],
+   [
+    42,
+    34.1
+   ],
+   [
+    45,
+    36.7
+   ],
+   [
+    48,
+    41.7
+   ],
+   [
+    51,
+    33.7
+   ],
+   [
+    54,
+    37.0
+   ],
+   [
+    57,
+    39.6
+   ],
+   [
+    60,
+    31.2
+   ],
+   [
+    63,
+    34.2
+   ],
+   [
+    66,
+    36.3
+   ]
+  ],
+  "heap_max_mb": [
+   [
+    3,
+    164.4
+   ],
+   [
+    6,
+    164.4
+   ],
+   [
+    9,
+    164.4
+   ],
+   [
+    12,
+    164.4
+   ],
+   [
+    15,
+    164.4
+   ],
+   [
+    18,
+    164.4
+   ],
+   [
+    30,
+    164.4
+   ],
+   [
+    33,
+    164.4
+   ],
+   [
+    36,
+    164.4
+   ],
+   [
+    39,
+    164.4
+   ],
+   [
+    42,
+    164.4
+   ],
+   [
+    45,
+    164.4
+   ],
+   [
+    48,
+    164.4
+   ],
+   [
+    51,
+    164.4
+   ],
+   [
+    54,
+    164.4
+   ],
+   [
+    57,
+    164.4
+   ],
+   [
+    60,
+    164.4
+   ],
+   [
+    63,
+    164.4
+   ],
+   [
+    66,
+    164.4
+   ]
+  ],
+  "db_connections_active": [
+   [
+    3,
+    10.0
+   ],
+   [
+    6,
+    9.0
+   ],
+   [
+    9,
+    8.0
+   ],
+   [
+    12,
+    10.0
+   ],
+   [
+    15,
+    3.0
+   ],
+   [
+    18,
+    10.0
+   ],
+   [
+    30,
+    5.0
+   ],
+   [
+    33,
+    7.0
+   ],
+   [
+    36,
+    10.0
+   ],
+   [
+    39,
+    10.0
+   ],
+   [
+    42,
+    6.0
+   ],
+   [
+    45,
+    2.0
+   ],
+   [
+    48,
+    4.0
+   ],
+   [
+    51,
+    10.0
+   ],
+   [
+    54,
+    8.0
+   ],
+   [
+    57,
+    9.0
+   ],
+   [
+    60,
+    7.0
+   ],
+   [
+    63,
+    6.0
+   ],
+   [
+    66,
+    9.0
+   ]
+  ],
+  "db_connections_waiting": [
+   [
+    3,
+    17.0
+   ],
+   [
+    6,
+    0.0
+   ],
+   [
+    9,
+    0.0
+   ],
+   [
+    12,
+    0.0
+   ],
+   [
+    15,
+    0.0
+   ],
+   [
+    18,
+    1.0
+   ],
+   [
+    30,
+    7.0
+   ],
+   [
+    33,
+    0.0
+   ],
+   [
+    36,
+    0.0
+   ],
+   [
+    39,
+    5.0
+   ],
+   [
+    42,
+    0.0
+   ],
+   [
+    45,
+    0.0
+   ],
+   [
+    48,
+    0.0
+   ],
+   [
+    51,
+    5.0
+   ],
+   [
+    54,
+    0.0
+   ],
+   [
+    57,
+    0.0
+   ],
+   [
+    60,
+    0.0
+   ],
+   [
+    63,
+    0.0
+   ],
+   [
+    66,
+    0.0
+   ]
+  ],
+  "db_connections_max": [
+   [
+    3,
+    10.0
+   ],
+   [
+    6,
+    10.0
+   ],
+   [
+    9,
+    10.0
+   ],
+   [
+    12,
+    10.0
+   ],
+   [
+    15,
+    10.0
+   ],
+   [
+    18,
+    10.0
+   ],
+   [
+    30,
+    10.0
+   ],
+   [
+    33,
+    10.0
+   ],
+   [
+    36,
+    10.0
+   ],
+   [
+    39,
+    10.0
+   ],
+   [
+    42,
+    10.0
+   ],
+   [
+    45,
+    10.0
+   ],
+   [
+    48,
+    10.0
+   ],
+   [
+    51,
+    10.0
+   ],
+   [
+    54,
+    10.0
+   ],
+   [
+    57,
+    10.0
+   ],
+   [
+    60,
+    10.0
+   ],
+   [
+    63,
+    10.0
+   ],
+   [
+    66,
+    10.0
+   ]
+  ],
+  "web_threads_busy": [
+   [
+    3,
+    28.0
+   ],
+   [
+    6,
+    16.0
+   ],
+   [
+    9,
+    15.0
+   ],
+   [
+    12,
+    11.0
+   ],
+   [
+    15,
+    10.0
+   ],
+   [
+    18,
+    16.0
+   ],
+   [
+    30,
+    16.0
+   ],
+   [
+    33,
+    15.0
+   ],
+   [
+    36,
+    15.0
+   ],
+   [
+    39,
+    18.0
+   ],
+   [
+    42,
+    14.0
+   ],
+   [
+    45,
+    9.0
+   ],
+   [
+    48,
+    7.0
+   ],
+   [
+    51,
+    19.0
+   ],
+   [
+    54,
+    10.0
+   ],
+   [
+    57,
+    11.0
+   ],
+   [
+    60,
+    10.0
+   ],
+   [
+    63,
+    11.0
+   ],
+   [
+    66,
+    17.0
+   ]
+  ],
+  "web_threads_max": [
+   [
+    3,
+    60.0
+   ],
+   [
+    6,
+    60.0
+   ],
+   [
+    9,
+    60.0
+   ],
+   [
+    12,
+    60.0
+   ],
+   [
+    15,
+    60.0
+   ],
+   [
+    18,
+    60.0
+   ],
+   [
+    30,
+    60.0
+   ],
+   [
+    33,
+    60.0
+   ],
+   [
+    36,
+    60.0
+   ],
+   [
+    39,
+    60.0
+   ],
+   [
+    42,
+    60.0
+   ],
+   [
+    45,
+    60.0
+   ],
+   [
+    48,
+    60.0
+   ],
+   [
+    51,
+    60.0
+   ],
+   [
+    54,
+    60.0
+   ],
+   [
+    57,
+    60.0
+   ],
+   [
+    60,
+    60.0
+   ],
+   [
+    63,
+    60.0
+   ],
+   [
+    66,
+    60.0
+   ]
+  ],
+  "cpu_percent": [
+   [
+    3,
+    96.5
+   ],
+   [
+    6,
+    67.7
+   ],
+   [
+    9,
+    63.1
+   ],
+   [
+    12,
+    42.2
+   ],
+   [
+    15,
+    53.3
+   ],
+   [
+    18,
+    45.8
+   ],
+   [
+    30,
+    97.1
+   ],
+   [
+    33,
+    100.0
+   ],
+   [
+    36,
+    68.2
+   ],
+   [
+    39,
+    48.3
+   ],
+   [
+    42,
+    47.0
+   ],
+   [
+    45,
+    40.2
+   ],
+   [
+    48,
+    38.8
+   ],
+   [
+    51,
+    38.8
+   ],
+   [
+    54,
+    38.5
+   ],
+   [
+    57,
+    33.7
+   ],
+   [
+    60,
+    39.0
+   ],
+   [
+    63,
+    34.5
+   ],
+   [
+    66,
+    41.7
+   ]
+  ],
+  "requests_per_second": [
+   [
+    3,
+    82.3
+   ],
+   [
+    6,
+    74.3
+   ],
+   [
+    9,
+    97.3
+   ],
+   [
+    12,
+    100.0
+   ],
+   [
+    15,
+    106.7
+   ],
+   [
+    18,
+    90.3
+   ],
+   [
+    33,
+    95.0
+   ],
+   [
+    36,
+    92.0
+   ],
+   [
+    39,
+    97.7
+   ],
+   [
+    42,
+    105.0
+   ],
+   [
+    45,
+    100.0
+   ],
+   [
+    48,
+    110.3
+   ],
+   [
+    51,
+    103.3
+   ],
+   [
+    54,
+    98.3
+   ],
+   [
+    57,
+    100.7
+   ],
+   [
+    60,
+    104.0
+   ],
+   [
+    63,
+    102.0
+   ],
+   [
+    66,
+    99.3
+   ]
+  ],
+  "error_rate_percent": [
+   [
+    3,
+    0.0
+   ],
+   [
+    6,
+    0.0
+   ],
+   [
+    9,
+    0.0
+   ],
+   [
+    12,
+    0.0
+   ],
+   [
+    15,
+    0.0
+   ],
+   [
+    18,
+    0.0
+   ],
+   [
+    33,
+    47.7
+   ],
+   [
+    36,
+    51.8
+   ],
+   [
+    39,
+    52.2
+   ],
+   [
+    42,
+    45.1
+   ],
+   [
+    45,
+    49.0
+   ],
+   [
+    48,
+    48.9
+   ],
+   [
+    51,
+    49.7
+   ],
+   [
+    54,
+    53.2
+   ],
+   [
+    57,
+    49.0
+   ],
+   [
+    60,
+    49.0
+   ],
+   [
+    63,
+    49.7
+   ],
+   [
+    66,
+    48.7
+   ]
+  ],
+  "response_time_p95_ms": [
+   [
+    3,
+    584.1
+   ],
+   [
+    6,
+    724.0
+   ],
+   [
+    9,
+    451.8
+   ],
+   [
+    12,
+    433.3
+   ],
+   [
+    15,
+    402.7
+   ],
+   [
+    18,
+    411.2
+   ],
+   [
+    33,
+    570.8
+   ],
+   [
+    36,
+    458.4
+   ],
+   [
+    39,
+    451.8
+   ],
+   [
+    42,
+    420.0
+   ],
+   [
+    45,
+    415.1
+   ],
+   [
+    48,
+    300.5
+   ],
+   [
+    51,
+    352.6
+   ],
+   [
+    54,
+    440.4
+   ],
+   [
+    57,
+    455.9
+   ],
+   [
+    60,
+    334.4
+   ],
+   [
+    63,
+    385.8
+   ],
+   [
+    66,
+    366.3
+   ]
+  ]
+ },
+ "log": [
+  "16:46:11.342 WARN  [http-nio-8080-exec-4] ShopController - GET /categories/77/path not found",
+  "16:46:11.348 INFO  [http-nio-8080-exec-25] ReportService - Report for day 28 rendered",
+  "16:46:11.421 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5002 placed by ishaan, total 130, payment pay_145708",
+  "16:46:11.441 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-5009 placed by tara, total 128, payment pay_485932",
+  "16:46:11.442 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5003 placed by tara, total 256, payment pay_149142",
+  "16:46:11.547 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5005 placed by neel, total 593, payment pay_077667",
+  "16:46:11.581 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5006 placed by ishaan, total 792, payment pay_114141",
+  "16:46:11.607 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5008 placed by neel, total 792, payment pay_122502",
+  "16:46:11.724 WARN  [http-nio-8080-exec-7] ShopController - GET /categories/77/path not found",
+  "16:46:11.841 WARN  [http-nio-8080-exec-22] ShopController - GET /categories/77/path not found",
+  "16:46:12.385 INFO  [http-nio-8080-exec-6] ReportService - Report for day 12 rendered",
+  "16:46:12.520 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-5043 placed by asha, total 746, payment pay_158825",
+  "16:46:12.689 WARN  [http-nio-8080-exec-30] ShopController - GET /categories/77/path not found",
+  "16:46:12.724 WARN  [http-nio-8080-exec-21] ShopController - GET /categories/77/path not found",
+  "16:46:12.853 WARN  [http-nio-8080-exec-26] ShopController - GET /categories/77/path not found",
+  "16:46:13.324 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-5084 placed by neel, total 738, payment pay_107343",
+  "16:46:14.525 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-5127 placed by ishaan, total 245, payment pay_393020",
+  "16:46:15.536 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5162 placed by ishaan, total 513, payment pay_102799",
+  "16:46:16.244 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-5192 placed by ishaan, total 661, payment pay_545342",
+  "16:46:17.186 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5240 placed by zoya, total 245, payment pay_577268",
+  "16:46:17.654 INFO  [http-nio-8080-exec-9] ReportService - Report for day 4 rendered",
+  "16:46:17.927 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-5276 placed by neel, total 529, payment pay_540161",
+  "16:46:18.811 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5300 placed by zoya, total 98, payment pay_315947",
+  "16:46:18.999 INFO  [http-nio-8080-exec-19] ReportService - Report for day 2 rendered",
+  "16:46:19.586 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-5364 placed by vikram, total 366, payment pay_322455",
+  "16:46:19.960 INFO  [http-nio-8080-exec-18] ReportService - Report for day 23 rendered",
+  "16:46:20.370 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5406 placed by vikram, total 241, payment pay_996094",
+  "16:46:20.780 INFO  [http-nio-8080-exec-8] ReportService - Report for day 25 rendered",
+  "16:46:21.254 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5447 placed by asha, total 114, payment pay_308303",
+  "16:46:21.606 WARN  [http-nio-8080-exec-4] ShopController - GET /categories/77/path not found",
+  "16:46:22.094 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5477 placed by neel, total 666, payment pay_620250",
+  "16:46:22.896 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-5519 placed by asha, total 532, payment pay_518964",
+  "16:46:23.710 INFO  [http-nio-8080-exec-27] OrderService - Order ORD-5565 placed by zoya, total 220, payment pay_274125",
+  "16:46:24.462 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5597 placed by ishaan, total 445, payment pay_857458",
+  "16:46:25.180 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-5630 placed by asha, total 693, payment pay_516826",
+  "16:46:25.889 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5684 placed by neel, total 120, payment pay_475253",
+  "16:46:26.771 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-5707 placed by zoya, total 319, payment pay_247750",
+  "16:46:27.462 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5761 placed by zoya, total 394, payment pay_492116",
+  "16:46:28.236 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5793 placed by asha, total 443, payment pay_686215",
+  "16:46:29.217 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5844 placed by neel, total 520, payment pay_430761",
+  "16:46:30.116 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5889 placed by zoya, total 152, payment pay_063035",
+  "16:46:30.984 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-5914 placed by zoya, total 493, payment pay_623206",
+  "16:46:31.901 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...",
+  "16:46:31.907 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.",
+  "16:46:34.058 INFO  [main] ShopApplication - Starting ShopApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/shop.jar started by root in /)",
+  "16:46:34.069 INFO  [main] ShopApplication - No active profile set, falling back to 1 default profile: \"default\"",
+  "16:46:39.569 INFO  [main] ShopApplication - Started ShopApplication in 6.367 seconds (process running for 7.154)",
+  "16:46:40.163 INFO  [http-nio-8080-exec-11] HikariDataSource - HikariPool-1 - Starting...",
+  "16:46:40.258 INFO  [http-nio-8080-exec-11] HikariDataSource - HikariPool-1 - Start completed.",
+  "16:46:40.670 WARN  [http-nio-8080-exec-5] CatalogService - Slow query took 514 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
+  "16:46:40.673 WARN  [http-nio-8080-exec-6] CatalogService - Slow query took 517 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
+  "16:46:40.715 WARN  [http-nio-8080-exec-14] CatalogService - Slow query took 506 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
+  "16:46:40.737 WARN  [http-nio-8080-exec-7] CatalogService - Slow query took 582 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
+  "16:46:40.776 ERROR [http-nio-8080-exec-30] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:721)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:798)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForList(JdbcTemplate.java:937)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=2, active=2, idle=0, waiting=15)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
+  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
+  "16:46:40.838 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:396)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:480)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:490)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:522)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:528)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 502ms (total=2, active=2, idle=0, waiting=16)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
+  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
+  "16:46:40.839 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:396)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:480)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:490)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:522)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:528)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=2, active=2, idle=0, waiting=14)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
+  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
+  "16:46:40.839 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "16:46:41.137 ERROR [http-nio-8080-exec-28] PaymentClient - Cannot read payment response for order ORD-5949: expected field 'payment_id' in {\"paymentId\": \"pay_028038\", \"status\": \"ok\"}",
+  "16:46:41.137 ERROR [http-nio-8080-exec-23] PaymentClient - Cannot read payment response for order ORD-5957: expected field 'payment_id' in {\"paymentId\": \"pay_216172\", \"status\": \"ok\"}",
+  "16:46:41.138 ERROR [http-nio-8080-exec-25] PaymentClient - Cannot read payment response for order ORD-5948: expected field 'payment_id' in {\"paymentId\": \"pay_781983\", \"status\": \"ok\"}",
+  "16:46:41.139 ERROR [http-nio-8080-exec-20] PaymentClient - Cannot read payment response for order ORD-5945: expected field 'payment_id' in {\"paymentId\": \"pay_961797\", \"status\": \"ok\"}",
+  "16:46:41.138 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
+  "16:46:41.139 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "16:46:41.140 ERROR [http-nio-8080-exec-3] PaymentClient - Cannot read payment response for order ORD-5946: expected field 'payment_id' in {\"paymentId\": \"pay_251447\", \"status\": \"ok\"}",
+  "16:46:41.138 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "16:46:41.238 ERROR [http-nio-8080-exec-1] PaymentClient - Cannot read payment response for order ORD-5947: expected field 'payment_id' in {\"paymentId\": \"pay_508450\", \"status\": \"ok\"}",
+  "16:46:41.641 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "16:46:41.709 ERROR [http-nio-8080-exec-27] PaymentClient - Cannot read payment response for order ORD-5964: expected field 'payment_id' in {\"paymentId\": \"pay_367010\", \"status\": \"ok\"}",
+  "16:46:42.237 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "16:46:42.339 ERROR [http-nio-8080-exec-26] PaymentClient - Cannot read payment response for order ORD-5978: expected field 'payment_id' in {\"paymentId\": \"pay_543610\", \"status\": \"ok\"}",
+  "16:46:42.758 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
+  "16:46:42.809 ERROR [http-nio-8080-exec-19] PaymentClient - Cannot read payment response for order ORD-6011: expected field 'payment_id' in {\"paymentId\": \"pay_137901\", \"status\": \"ok\"}",
+  "16:46:43.273 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
+  "16:46:43.323 ERROR [http-nio-8080-exec-30] PaymentClient - Cannot read payment response for order ORD-6041: expected field 'payment_id' in {\"paymentId\": \"pay_131381\", \"status\": \"ok\"}",
+  "16:46:43.791 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
+  "16:46:43.827 ERROR [http-nio-8080-exec-11] PaymentClient - Cannot read payment response for order ORD-6064: expected field 'payment_id' in {\"paymentId\": \"pay_649840\", \"status\": \"ok\"}",
+  "16:46:44.322 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
+  "16:46:44.399 ERROR [http-nio-8080-exec-17] PaymentClient - Cannot read payment response for order ORD-6097: expected field 'payment_id' in {\"paymentId\": \"pay_809496\", \"status\": \"ok\"}",
+  "16:46:44.893 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "16:46:44.996 ERROR [http-nio-8080-exec-26] PaymentClient - Cannot read payment response for order ORD-6117: expected field 'payment_id' in {\"paymentId\": \"pay_470688\", \"status\": \"ok\"}",
+  "16:46:45.339 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
+  "16:46:45.391 ERROR [http-nio-8080-exec-7] PaymentClient - Cannot read payment response for order ORD-6146: expected field 'payment_id' in {\"paymentId\": \"pay_633392\", \"status\": \"ok\"}",
+  "16:46:45.784 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
+  "16:46:45.861 ERROR [http-nio-8080-exec-26] PaymentClient - Cannot read payment response for order ORD-6171: expected field 'payment_id' in {\"paymentId\": \"pay_860714\", \"status\": \"ok\"}",
+  "16:46:46.327 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "16:46:46.432 ERROR [http-nio-8080-exec-1] PaymentClient - Cannot read payment response for order ORD-6198: expected field 'payment_id' in {\"paymentId\": \"pay_469457\", \"status\": \"ok\"}",
+  "16:46:46.889 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "16:46:46.971 ERROR [http-nio-8080-exec-2] PaymentClient - Cannot read payment response for order ORD-6204: expected field 'payment_id' in {\"paymentId\": \"pay_449457\", \"status\": \"ok\"}",
+  "16:46:47.374 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
+  "16:46:47.419 ERROR [http-nio-8080-exec-13] PaymentClient - Cannot read payment response for order ORD-6249: expected field 'payment_id' in {\"paymentId\": \"pay_574541\", \"status\": \"ok\"}",
+  "16:46:47.812 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
+  "16:46:47.916 ERROR [http-nio-8080-exec-2] PaymentClient - Cannot read payment response for order ORD-6276: expected field 'payment_id' in {\"paymentId\": \"pay_452054\", \"status\": \"ok\"}",
+  "16:46:48.360 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "16:46:48.487 ERROR [http-nio-8080-exec-21] PaymentClient - Cannot read payment response for order ORD-6301: expected field 'payment_id' in {\"paymentId\": \"pay_049064\", \"status\": \"ok\"}",
+  "16:46:48.873 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
+  "16:46:48.913 ERROR [http-nio-8080-exec-16] PaymentClient - Cannot read payment response for order ORD-6302: expected field 'payment_id' in {\"paymentId\": \"pay_120612\", \"status\": \"ok\"}",
+  "16:46:49.251 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
+  "16:46:49.354 ERROR [http-nio-8080-exec-26] PaymentClient - Cannot read payment response for order ORD-6341: expected field 'payment_id' in {\"paymentId\": \"pay_221302\", \"status\": \"ok\"}",
+  "16:46:49.424 WARN  [http-nio-8080-exec-22] ShopController - GET /categories/77/path not found",
+  "16:46:49.859 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "16:46:49.904 ERROR [http-nio-8080-exec-2] PaymentClient - Cannot read payment response for order ORD-6367: expected field 'payment_id' in {\"paymentId\": \"pay_948366\", \"status\": \"ok\"}",
+  "16:46:50.363 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
+  "16:46:50.430 ERROR [http-nio-8080-exec-20] PaymentClient - Cannot read payment response for order ORD-6388: expected field 'payment_id' in {\"paymentId\": \"pay_558332\", \"status\": \"ok\"}",
+  "16:46:50.870 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
+  "16:46:50.902 ERROR [http-nio-8080-exec-5] PaymentClient - Cannot read payment response for order ORD-6420: expected field 'payment_id' in {\"paymentId\": \"pay_955972\", \"status\": \"ok\"}",
+  "16:46:51.351 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
+  "16:46:51.412 ERROR [http-nio-8080-exec-28] PaymentClient - Cannot read payment response for order ORD-6449: expected field 'payment_id' in {\"paymentId\": \"pay_768365\", \"status\": \"ok\"}",
+  "16:46:51.925 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
+  "16:46:52.025 ERROR [http-nio-8080-exec-7] PaymentClient - Cannot read payment response for order ORD-6474: expected field 'payment_id' in {\"paymentId\": \"pay_069806\", \"status\": \"ok\"}",
+  "16:46:52.500 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
+  "16:46:52.583 ERROR [http-nio-8080-exec-3] PaymentClient - Cannot read payment response for order ORD-6487: expected field 'payment_id' in {\"paymentId\": \"pay_299710\", \"status\": \"ok\"}",
+  "16:46:53.076 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "16:46:53.129 ERROR [http-nio-8080-exec-7] PaymentClient - Cannot read payment response for order ORD-6521: expected field 'payment_id' in {\"paymentId\": \"pay_185468\", \"status\": \"ok\"}",
+  "16:46:53.482 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
+  "16:46:53.558 ERROR [http-nio-8080-exec-27] PaymentClient - Cannot read payment response for order ORD-6542: expected field 'payment_id' in {\"paymentId\": \"pay_587140\", \"status\": \"ok\"}",
+  "16:46:54.017 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "16:46:54.040 ERROR [http-nio-8080-exec-27] PaymentClient - Cannot read payment response for order ORD-6574: expected field 'payment_id' in {\"paymentId\": \"pay_057064\", \"status\": \"ok\"}",
+  "16:46:54.567 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
+  "16:46:54.620 ERROR [http-nio-8080-exec-22] PaymentClient - Cannot read payment response for order ORD-6591: expected field 'payment_id' in {\"paymentId\": \"pay_033324\", \"status\": \"ok\"}",
+  "16:46:55.041 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "16:46:55.127 ERROR [http-nio-8080-exec-4] PaymentClient - Cannot read payment response for order ORD-6619: expected field 'payment_id' in {\"paymentId\": \"pay_218799\", \"status\": \"ok\"}",
+  "16:46:55.649 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "16:46:55.699 ERROR [http-nio-8080-exec-8] PaymentClient - Cannot read payment response for order ORD-6647: expected field 'payment_id' in {\"paymentId\": \"pay_623376\", \"status\": \"ok\"}",
+  "16:46:56.079 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "16:46:56.113 ERROR [http-nio-8080-exec-1] PaymentClient - Cannot read payment response for order ORD-6663: expected field 'payment_id' in {\"paymentId\": \"pay_323853\", \"status\": \"ok\"}",
+  "16:46:56.606 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
+  "16:46:56.661 ERROR [http-nio-8080-exec-22] PaymentClient - Cannot read payment response for order ORD-6695: expected field 'payment_id' in {\"paymentId\": \"pay_350297\", \"status\": \"ok\"}",
+  "16:46:57.014 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "16:46:57.062 ERROR [http-nio-8080-exec-28] PaymentClient - Cannot read payment response for order ORD-6714: expected field 'payment_id' in {\"paymentId\": \"pay_103871\", \"status\": \"ok\"}",
+  "16:46:57.441 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
+  "16:46:57.517 ERROR [http-nio-8080-exec-27] PaymentClient - Cannot read payment response for order ORD-6742: expected field 'payment_id' in {\"paymentId\": \"pay_104464\", \"status\": \"ok\"}",
+  "16:46:57.828 INFO  [http-nio-8080-exec-20] ReportService - Report for day 22 rendered",
+  "16:46:57.866 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "16:46:57.937 ERROR [http-nio-8080-exec-17] PaymentClient - Cannot read payment response for order ORD-6771: expected field 'payment_id' in {\"paymentId\": \"pay_835361\", \"status\": \"ok\"}",
+  "16:46:58.406 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
+  "16:46:58.491 ERROR [http-nio-8080-exec-2] PaymentClient - Cannot read payment response for order ORD-6779: expected field 'payment_id' in {\"paymentId\": \"pay_147150\", \"status\": \"ok\"}",
+  "16:46:58.872 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "16:46:58.977 ERROR [http-nio-8080-exec-14] PaymentClient - Cannot read payment response for order ORD-6817: expected field 'payment_id' in {\"paymentId\": \"pay_476275\", \"status\": \"ok\"}",
+  "16:46:59.347 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "16:46:59.361 ERROR [http-nio-8080-exec-2] PaymentClient - Cannot read payment response for order ORD-6845: expected field 'payment_id' in {\"paymentId\": \"pay_126229\", \"status\": \"ok\"}",
+  "16:46:59.834 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "16:46:59.898 ERROR [http-nio-8080-exec-25] PaymentClient - Cannot read payment response for order ORD-6869: expected field 'payment_id' in {\"paymentId\": \"pay_308715\", \"status\": \"ok\"}",
+  "16:47:00.301 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
+  "16:47:00.372 ERROR [http-nio-8080-exec-7] PaymentClient - Cannot read payment response for order ORD-6895: expected field 'payment_id' in {\"paymentId\": \"pay_118984\", \"status\": \"ok\"}",
+  "16:47:00.798 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
+  "16:47:00.849 ERROR [http-nio-8080-exec-11] PaymentClient - Cannot read payment response for order ORD-6908: expected field 'payment_id' in {\"paymentId\": \"pay_285040\", \"status\": \"ok\"}",
+  "16:47:00.906 WARN  [http-nio-8080-exec-7] ShopController - GET /categories/77/path not found",
+  "16:47:01.283 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
+  "16:47:01.370 ERROR [http-nio-8080-exec-19] PaymentClient - Cannot read payment response for order ORD-6944: expected field 'payment_id' in {\"paymentId\": \"pay_201804\", \"status\": \"ok\"}",
+  "16:47:01.767 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "16:47:01.834 ERROR [http-nio-8080-exec-22] PaymentClient - Cannot read payment response for order ORD-6971: expected field 'payment_id' in {\"paymentId\": \"pay_672468\", \"status\": \"ok\"}",
+  "16:47:02.305 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "16:47:02.352 ERROR [http-nio-8080-exec-19] PaymentClient - Cannot read payment response for order ORD-6996: expected field 'payment_id' in {\"paymentId\": \"pay_825194\", \"status\": \"ok\"}",
+  "16:47:02.683 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
+  "16:47:02.737 ERROR [http-nio-8080-exec-8] PaymentClient - Cannot read payment response for order ORD-7020: expected field 'payment_id' in {\"paymentId\": \"pay_351778\", \"status\": \"ok\"}",
+  "16:47:03.292 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "16:47:03.320 ERROR [http-nio-8080-exec-28] PaymentClient - Cannot read payment response for order ORD-7051: expected field 'payment_id' in {\"paymentId\": \"pay_427544\", \"status\": \"ok\"}",
+  "16:47:03.778 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
+  "16:47:03.803 ERROR [http-nio-8080-exec-18] PaymentClient - Cannot read payment response for order ORD-7073: expected field 'payment_id' in {\"paymentId\": \"pay_646449\", \"status\": \"ok\"}",
+  "16:47:04.201 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "16:47:04.225 ERROR [http-nio-8080-exec-20] PaymentClient - Cannot read payment response for order ORD-7094: expected field 'payment_id' in {\"paymentId\": \"pay_234592\", \"status\": \"ok\"}",
+  "16:47:04.571 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
+  "16:47:04.646 ERROR [http-nio-8080-exec-2] PaymentClient - Cannot read payment response for order ORD-7123: expected field 'payment_id' in {\"paymentId\": \"pay_576728\", \"status\": \"ok\"}",
+  "16:47:05.092 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
+  "16:47:05.221 ERROR [http-nio-8080-exec-7] PaymentClient - Cannot read payment response for order ORD-7134: expected field 'payment_id' in {\"paymentId\": \"pay_547270\", \"status\": \"ok\"}",
+  "16:47:05.652 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "16:47:05.689 ERROR [http-nio-8080-exec-9] PaymentClient - Cannot read payment response for order ORD-7146: expected field 'payment_id' in {\"paymentId\": \"pay_675848\", \"status\": \"ok\"}",
+  "16:47:06.143 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "16:47:06.193 ERROR [http-nio-8080-exec-18] PaymentClient - Cannot read payment response for order ORD-7200: expected field 'payment_id' in {\"paymentId\": \"pay_235329\", \"status\": \"ok\"}",
+  "16:47:06.726 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "16:47:06.773 ERROR [http-nio-8080-exec-29] PaymentClient - Cannot read payment response for order ORD-7222: expected field 'payment_id' in {\"paymentId\": \"pay_067999\", \"status\": \"ok\"}",
+  "16:47:07.134 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
+  "16:47:07.205 ERROR [http-nio-8080-exec-22] PaymentClient - Cannot read payment response for order ORD-7243: expected field 'payment_id' in {\"paymentId\": \"pay_880384\", \"status\": \"ok\"}",
+  "16:47:07.628 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "16:47:07.689 ERROR [http-nio-8080-exec-14] PaymentClient - Cannot read payment response for order ORD-7270: expected field 'payment_id' in {\"paymentId\": \"pay_088318\", \"status\": \"ok\"}",
+  "16:47:08.183 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "16:47:08.221 ERROR [http-nio-8080-exec-29] PaymentClient - Cannot read payment response for order ORD-7285: expected field 'payment_id' in {\"paymentId\": \"pay_406681\", \"status\": \"ok\"}",
+  "16:47:08.603 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "16:47:08.679 ERROR [http-nio-8080-exec-24] PaymentClient - Cannot read payment response for order ORD-7307: expected field 'payment_id' in {\"paymentId\": \"pay_020886\", \"status\": \"ok\"}",
+  "16:47:09.143 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
+  "16:47:09.227 ERROR [http-nio-8080-exec-23] PaymentClient - Cannot read payment response for order ORD-7340: expected field 'payment_id' in {\"paymentId\": \"pay_388283\", \"status\": \"ok\"}",
+  "16:47:09.633 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
+  "16:47:09.703 ERROR [http-nio-8080-exec-21] PaymentClient - Cannot read payment response for order ORD-7369: expected field 'payment_id' in {\"paymentId\": \"pay_581419\", \"status\": \"ok\"}",
+  "16:47:10.120 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "16:47:10.165 ERROR [http-nio-8080-exec-21] PaymentClient - Cannot read payment response for order ORD-7387: expected field 'payment_id' in {\"paymentId\": \"pay_108924\", \"status\": \"ok\"}",
+  "16:47:10.644 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "16:47:10.684 ERROR [http-nio-8080-exec-19] PaymentClient - Cannot read payment response for order ORD-7421: expected field 'payment_id' in {\"paymentId\": \"pay_452462\", \"status\": \"ok\"}",
+  "16:47:11.114 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
+  "16:47:11.140 ERROR [http-nio-8080-exec-23] PaymentClient - Cannot read payment response for order ORD-7443: expected field 'payment_id' in {\"paymentId\": \"pay_427313\", \"status\": \"ok\"}",
+  "16:47:11.616 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
+  "16:47:11.642 ERROR [http-nio-8080-exec-6] PaymentClient - Cannot read payment response for order ORD-7467: expected field 'payment_id' in {\"paymentId\": \"pay_604418\", \"status\": \"ok\"}",
+  "16:47:12.085 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
+  "16:47:12.139 ERROR [http-nio-8080-exec-24] PaymentClient - Cannot read payment response for order ORD-7494: expected field 'payment_id' in {\"paymentId\": \"pay_499300\", \"status\": \"ok\"}",
+  "16:47:12.567 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
+  "16:47:12.645 ERROR [http-nio-8080-exec-2] PaymentClient - Cannot read payment response for order ORD-7519: expected field 'payment_id' in {\"paymentId\": \"pay_119789\", \"status\": \"ok\"}",
+  "16:47:13.086 ERROR [http-nio-8080-exec-30] ShopController - POST /orders failed with 500",
+  "16:47:13.116 ERROR [http-nio-8080-exec-29] PaymentClient - Cannot read payment response for order ORD-7543: expected field 'payment_id' in {\"paymentId\": \"pay_044144\", \"status\": \"ok\"}",
+  "16:47:13.592 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
+  "16:47:13.676 ERROR [http-nio-8080-exec-30] PaymentClient - Cannot read payment response for order ORD-7560: expected field 'payment_id' in {\"paymentId\": \"pay_669760\", \"status\": \"ok\"}",
+  "16:47:14.112 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "16:47:14.138 ERROR [http-nio-8080-exec-13] PaymentClient - Cannot read payment response for order ORD-7599: expected field 'payment_id' in {\"paymentId\": \"pay_046480\", \"status\": \"ok\"}",
+  "16:47:14.623 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
+  "16:47:14.684 ERROR [http-nio-8080-exec-13] PaymentClient - Cannot read payment response for order ORD-7619: expected field 'payment_id' in {\"paymentId\": \"pay_823633\", \"status\": \"ok\"}",
+  "16:47:15.073 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "16:47:15.132 ERROR [http-nio-8080-exec-8] PaymentClient - Cannot read payment response for order ORD-7645: expected field 'payment_id' in {\"paymentId\": \"pay_095497\", \"status\": \"ok\"}",
+  "16:47:15.566 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
+  "16:47:15.590 ERROR [http-nio-8080-exec-24] PaymentClient - Cannot read payment response for order ORD-7664: expected field 'payment_id' in {\"paymentId\": \"pay_136375\", \"status\": \"ok\"}",
+  "16:47:15.964 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
+  "16:47:16.065 ERROR [http-nio-8080-exec-21] PaymentClient - Cannot read payment response for order ORD-7699: expected field 'payment_id' in {\"paymentId\": \"pay_594158\", \"status\": \"ok\"}",
+  "16:47:16.535 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "16:47:16.571 ERROR [http-nio-8080-exec-3] PaymentClient - Cannot read payment response for order ORD-7724: expected field 'payment_id' in {\"paymentId\": \"pay_354765\", \"status\": \"ok\"}",
+  "16:47:17.154 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "16:47:17.233 ERROR [http-nio-8080-exec-28] PaymentClient - Cannot read payment response for order ORD-7729: expected field 'payment_id' in {\"paymentId\": \"pay_195579\", \"status\": \"ok\"}",
+  "16:47:17.762 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "16:47:17.814 ERROR [http-nio-8080-exec-13] PaymentClient - Cannot read payment response for order ORD-7756: expected field 'payment_id' in {\"paymentId\": \"pay_159359\", \"status\": \"ok\"}",
+  "16:47:18.407 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "16:47:18.456 ERROR [http-nio-8080-exec-24] PaymentClient - Cannot read payment response for order ORD-7798: expected field 'payment_id' in {\"paymentId\": \"pay_724025\", \"status\": \"ok\"}",
+  "16:47:18.725 WARN  [http-nio-8080-exec-13] ShopController - GET /categories/77/path not found",
+  "16:47:18.895 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
+  "16:47:18.921 ERROR [http-nio-8080-exec-6] PaymentClient - Cannot read payment response for order ORD-7815: expected field 'payment_id' in {\"paymentId\": \"pay_132178\", \"status\": \"ok\"}",
+  "16:47:19.390 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "16:47:19.435 ERROR [http-nio-8080-exec-13] PaymentClient - Cannot read payment response for order ORD-7848: expected field 'payment_id' in {\"paymentId\": \"pay_199101\", \"status\": \"ok\"}",
+  "16:47:19.807 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "16:47:19.864 ERROR [http-nio-8080-exec-29] PaymentClient - Cannot read payment response for order ORD-7870: expected field 'payment_id' in {\"paymentId\": \"pay_724047\", \"status\": \"ok\"}"
+ ],
+ "answer": {
+  "category": "BAD_RESPONSE_FORMAT",
+  "changeId": "PR-434"
+ }
+}
