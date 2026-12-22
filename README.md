@@ -6,6 +6,8 @@
 
 Faultline reads the logs, metrics and recent changes around an incident. An AI model names the likely cause, the change to blame and the first thing to fix. Then plain Java code checks that every line the model quotes really exists. If the model invented something, the answer is not trusted.
 
+**Live site: https://faultline-dre5.onrender.com** (it runs on a free plan that sleeps when nobody visits, so the first page can take a minute to load)
+
 ![The home page: 20 recorded incidents, each drawn as a line that is calm until the shop breaks](docs/home.png)
 
 | A report with its proof | The same page on a phone |
