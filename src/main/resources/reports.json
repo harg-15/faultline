@@ -1,0 +1,1044 @@
+[ {
+  "id" : "ff82cf2f-f59b-452d-9afa-f2191549e448",
+  "incidentId" : "payment-key",
+  "status" : "DONE",
+  "model" : "gemini-3.5-flash-lite",
+  "steps" : [ {
+    "kind" : "TOOL",
+    "title" : "searchLogs(\"ERROR\")",
+    "detail" : "(77 times) 17:31:02.223 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider answered 401 for order ORD-5986: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}\n(77 times) 17:31:02.254 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500\njava.lang.IllegalStateException: Payment provider returned HTTP 401\n\tat com.shop.PaymentClient.charge(PaymentClient.java:43)\n\tat com.shop.OrderService.place(OrderService.java:55)",
+    "atMillis" : 6735
+  }, {
+    "kind" : "TOOL",
+    "title" : "getMetrics()",
+    "detail" : "metric: average before -> average after (highest after)\ncpu_percent: 56.8 -> 56.8 (91.7)\nheap_max_mb: 164 -> 164 (164)\nheap_used_mb: 33.5 -> 37.7 (44.9)\nopen_requests: 14.7 -> 15.3 (23)\nweb_threads_max: 60 -> 60 (60)\nweb_threads_busy: 12.5 -> 12.6 (22)\ndb_connections_max: 10 -> 10 (10)\nerror_rate_percent: 0 -> 50.2 (54.9)\nrequests_per_second: 95.1 -> 90.7 (100)\nresponse_time_p95_ms: 455 -> 470 (617)\ndb_connections_active: 7.8 -> 7.2 (10)\ndb_connections_waiting: 1.8 -> 1.1 (7)",
+    "atMillis" : 6739
+  }, {
+    "kind" : "TOOL",
+    "title" : "getRecentChanges()",
+    "detail" : "PR-403 Sort imports in the catalog package\n- import java.util.Map;\n- import java.util.List;\n+ import java.util.List;\n+ import java.util.Map;\n\nPR-429 Show prices with two decimals on the website\n- {{ price }}\n+ {{ price | number: 2 }}\n\nPR-628 Rename a variable in the report code\n- long c = rows.getLong(1);\n+ long count = rows.getLong(1);\n\nPR-812 Describe the search endpoint in the API docs\n+ GET /products/search?q=  Finds products whose name starts with q.\n\nPR-837 Clean up old keys\n- PAYMENT_KEY=${PAYMENT_KEY_2026}\n+ PAYMENT_KEY=${PAYMENT_KEY_2025}",
+    "atMillis" : 6740
+  }, {
+    "kind" : "PAST_INCIDENTS",
+    "title" : "Found 3 similar past incidents",
+    "detail" : "Map service refused every call\nSeen: The map provider answered 401 with a message about the API key.\nCause: BAD_CONFIG. An expired key was put into the settings.\nFix: Use the current key, and make a new one if it leaked.\n\nExchange rates stopped updating\nSeen: Calls to the rates service failed with ConnectException right after a release that changed settings.\nCause: BAD_CONFIG. The new address of the service had a typing mistake.\nFix: Correct the address, and check settings at startup.\n\nSMS codes were not delivered\nSeen: The SMS provider answered 503 service unavailable. Our own app was healthy.\nCause: DOWNSTREAM_ERROR. The provider had an outage.\nFix: Retry later with a queue, and check the provider's status page.",
+    "atMillis" : 14440
+  }, {
+    "kind" : "ANSWER",
+    "title" : "Wrote a report",
+    "detail" : "{\"cause\":\"BAD_CONFIG\",\"changeId\":\"PR-837\",\"explanation\":\"PR-837 updated the payment key configuration to an older, expired version, causing the payment provider to return 401 Unauthorized for all payment requests.\",\"evidence\":[{\"quote\":\"PaymentClient - Payment provider answered 401 for order ORD-5986: {\\\"error\\\": \\\"key_expired\\\", \\\"message\\\": \\\"This API key is no longer valid\\\"}\",\"proves\":\"The payment provider rejected the API key\"},{\"quote\":\"- PAYMENT_KEY=${PAYMENT_KEY_2026}\",\"proves\":\"An outdated payment key was recently configured\"},{\"quote\":\"+ PAYMENT_KEY=${PAYMENT_KEY_2025}\",\"proves\":\"The configuration was changed to use an old key\"}],\"fix\":\"Revert the change to use the valid payment key and ensure configuration values are up to date.\"}",
+    "atMillis" : 21104
+  }, {
+    "kind" : "CHECK",
+    "title" : "Every quote was found in the data",
+    "detail" : "",
+    "atMillis" : 21106
+  } ],
+  "report" : {
+    "cause" : "BAD_CONFIG",
+    "changeId" : "PR-837",
+    "explanation" : "PR-837 updated the payment key configuration to an older, expired version, causing the payment provider to return 401 Unauthorized for all payment requests.",
+    "evidence" : [ {
+      "quote" : "PaymentClient - Payment provider answered 401 for order ORD-5986: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+      "proves" : "The payment provider rejected the API key"
+    }, {
+      "quote" : "- PAYMENT_KEY=${PAYMENT_KEY_2026}",
+      "proves" : "An outdated payment key was recently configured"
+    }, {
+      "quote" : "+ PAYMENT_KEY=${PAYMENT_KEY_2025}",
+      "proves" : "The configuration was changed to use an old key"
+    } ],
+    "fix" : "Revert the change to use the valid payment key and ensure configuration values are up to date."
+  },
+  "problem" : null,
+  "createdAt" : "2026-12-22T12:07:08.829250481Z",
+  "finishedAt" : "2026-12-22T12:07:29.935269125Z"
+}, {
+  "id" : "6fb6240c-9a75-4d88-9253-972ad9994e81",
+  "incidentId" : "recursion",
+  "status" : "DONE",
+  "model" : "gemini-3.5-flash-lite",
+  "steps" : [ {
+    "kind" : "TOOL",
+    "title" : "searchLogs(\"ERROR\")",
+    "detail" : "(24 times) 17:31:34.337 ERROR [http-nio-8080-exec-7] ShopController - GET /categories/3/path failed with 500\njakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError\n\tat org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:967)\n\tat org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:855)\nCaused by: java.lang.StackOverflowError\n\tat java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(Unknown Source)",
+    "atMillis" : 967
+  }, {
+    "kind" : "TOOL",
+    "title" : "getMetrics()",
+    "detail" : "metric: average before -> average after (highest after)\ncpu_percent: 66.4 -> 52.2 (74.1)\nheap_max_mb: 164 -> 164 (164)\nheap_used_mb: 35.9 -> 35.8 (44.2)\nopen_requests: 14.4 -> 10.7 (18)\nweb_threads_max: 60 -> 60 (60)\nweb_threads_busy: 10.8 -> 11.7 (18)\ndb_connections_max: 10 -> 10 (10)\nerror_rate_percent: 0 -> 12.0 (14.7)\nrequests_per_second: 91.2 -> 98.9 (109)\nresponse_time_p95_ms: 432 -> 400 (520)\ndb_connections_active: 6 -> 6.4 (10)\ndb_connections_waiting: 0.2 -> 0.3 (3)",
+    "atMillis" : 968
+  }, {
+    "kind" : "TOOL",
+    "title" : "getRecentChanges()",
+    "detail" : "PR-236 Hide details in the health check\n+ management.endpoint.health.show-details=never\n\nPR-437 Fix a typo on the returns page\n- You can return any item within 30 dyas.\n+ You can return any item within 30 days.\n\nPR-489 Show the full category path\n- if (parent == null) return name;\n- return path(parent) + \" > \" + name;\n+ return path(parent == null ? id : parent) + \" > \" + name;\n\nPR-671 Make the buy button easier to read\n- .buy { color: #999; }\n+ .buy { color: #222; }\n\nPR-897 Add tests for the discount rules\n+ @Test void saveCouponTakesTenPercentOff() { ... }",
+    "atMillis" : 968
+  }, {
+    "kind" : "PAST_INCIDENTS",
+    "title" : "Found 3 similar past incidents",
+    "detail" : "Everything was slow but nothing failed\nSeen: All pages waited, even simple ones. No errors in the log. Busy web threads equalled the maximum, and CPU was low.\nCause: THREAD_POOL_EXHAUSTED. There were too few web server threads for the traffic.\nFix: Raise the maximum number of threads, and watch the busy threads.\n\nImage service died every few hours\nSeen: Used memory climbed steadily after each restart until: OutOfMemoryError, Java heap space.\nCause: MEMORY_LEAK. A map used as a cache never removed anything.\nFix: Use a cache with a size limit, and remove old entries.\n\nExchange rates stopped updating\nSeen: Calls to the rates service failed with ConnectException right after a release that changed settings.\nCause: BAD_CONFIG. The new address of the service had a typing mistake.\nFix: Correct the address, and check settings at startup.",
+    "atMillis" : 16681
+  }, {
+    "kind" : "ANSWER",
+    "title" : "Wrote a report",
+    "detail" : "{\"cause\":\"CODE_BUG\",\"changeId\":\"PR-489\",\"explanation\":\"PR-489 introduced an infinite recursion bug where calling the path method with a non-null parent passes the id instead of the parent object, causing endless recursion and a StackOverflowError. This results in 500 errors when users try to view category pages.\",\"evidence\":[{\"quote\":\"jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError\",\"proves\":\"The application failed with a StackOverflowError during category path generation.\"},{\"quote\":\"+ return path(parent == null ? id : parent) + \\\" > \\\" + name;\",\"proves\":\"PR-489 introduced incorrect recursive logic using the category id instead of the parent object.\"}],\"fix\":\"Revert the change in PR-489 or fix the recursive method to correctly pass the parent object instead of the id.\"}",
+    "atMillis" : 21668
+  }, {
+    "kind" : "CHECK",
+    "title" : "Every quote was found in the data",
+    "detail" : "",
+    "atMillis" : 21669
+  } ],
+  "report" : {
+    "cause" : "CODE_BUG",
+    "changeId" : "PR-489",
+    "explanation" : "PR-489 introduced an infinite recursion bug where calling the path method with a non-null parent passes the id instead of the parent object, causing endless recursion and a StackOverflowError. This results in 500 errors when users try to view category pages.",
+    "evidence" : [ {
+      "quote" : "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.StackOverflowError",
+      "proves" : "The application failed with a StackOverflowError during category path generation."
+    }, {
+      "quote" : "+ return path(parent == null ? id : parent) + \" > \" + name;",
+      "proves" : "PR-489 introduced incorrect recursive logic using the category id instead of the parent object."
+    } ],
+    "fix" : "Revert the change in PR-489 or fix the recursive method to correctly pass the parent object instead of the id."
+  },
+  "problem" : null,
+  "createdAt" : "2026-12-22T12:07:53.057965032Z",
+  "finishedAt" : "2026-12-22T12:08:14.727266017Z"
+}, {
+  "id" : "9f35ef17-e756-4742-82a3-ffe629275b50",
+  "incidentId" : "payment-slow",
+  "status" : "DONE",
+  "model" : "gemini-3.5-flash-lite",
+  "steps" : [ {
+    "kind" : "TOOL",
+    "title" : "searchLogs(\"ERROR\")",
+    "detail" : "(25 times) 17:29:28.090 ERROR [http-nio-8080-exec-8] PaymentClient - Payment provider call failed for order ORD-5878 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out\n(25 times) 17:29:28.092 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500\njava.lang.IllegalStateException: Payment failed for order ORD-5878\n\tat com.shop.PaymentClient.charge(PaymentClient.java:39)\n\tat com.shop.OrderService.place(OrderService.java:55)\nCaused by: java.net.http.HttpTimeoutException: request timed out\n\tat java.net.http/jdk.internal.net.http.HttpClientImpl.send(Unknown Source)",
+    "atMillis" : 1888
+  }, {
+    "kind" : "TOOL",
+    "title" : "getMetrics()",
+    "detail" : "metric: average before -> average after (highest after)\ncpu_percent: 64.8 -> 19.5 (32.9)\nheap_max_mb: 164 -> 164 (164)\nheap_used_mb: 35.1 -> 36.4 (43.4)\nopen_requests: 13.2 -> 25.7 (29)\nweb_threads_max: 60 -> 60 (60)\nweb_threads_busy: 12 -> 25.5 (29)\ndb_connections_max: 10 -> 10 (10)\nerror_rate_percent: 0 -> 53.1 (58.7)\nrequests_per_second: 88.6 -> 23.5 (27.3)\nresponse_time_p95_ms: 479 -> 2186 (2290)\ndb_connections_active: 6.8 -> 1 (5)\ndb_connections_waiting: 0 -> 0 (0)",
+    "atMillis" : 1889
+  }, {
+    "kind" : "TOOL",
+    "title" : "getRecentChanges()",
+    "detail" : "PR-210 Hide details in the health check\n+ management.endpoint.health.show-details=never\n\nPR-435 Update the logo in the order email\n- <img src=\"logo-2025.png\">\n+ <img src=\"logo-2026.png\">\n\nPR-614 Make the buy button easier to read\n- .buy { color: #999; }\n+ .buy { color: #222; }\n\nPR-617 Describe the search endpoint in the API docs\n+ GET /products/search?q=  Finds products whose name starts with q.\n\nPR-752 Rename a variable in the report code\n- long c = rows.getLong(1);\n+ long count = rows.getLong(1);",
+    "atMillis" : 1889
+  }, {
+    "kind" : "PAST_INCIDENTS",
+    "title" : "Found 3 similar past incidents",
+    "detail" : "Booking service stopped answering at lunch\nSeen: Requests waited, then failed with: Connection is not available, request timed out. The database itself was idle. Active connections stayed at the maximum.\nCause: DB_POOL_EXHAUSTED. One code path took a connection and never gave it back.\nFix: Close the connection in try-with-resources, and turn on leak detection.\n\nShipping quotes hung\nSeen: Calls to the courier failed with: request timed out. Nothing had been released.\nCause: DOWNSTREAM_TIMEOUT. The courier's service had become very slow.\nFix: Contact the courier. Show a saved price while it is slow.\n\nInvoice service queued up after moving to small servers\nSeen: Slower responses and some timeouts waiting for a connection. The maximum number of connections in the metrics had dropped.\nCause: DB_POOL_EXHAUSTED. The connection pool was set too small for normal traffic.\nFix: Put the pool size back, and test new sizes under real load.",
+    "atMillis" : 3510
+  }, {
+    "kind" : "ANSWER",
+    "title" : "Wrote a report",
+    "detail" : "{\"cause\":\"DOWNSTREAM_TIMEOUT\",\"changeId\":\"NONE\",\"explanation\":\"Checkout orders are failing because calls to the payment service at http://payments.internal:8182 are timing out, causing the requests to hang and return 500 errors. No recent changes are to blame.\",\"evidence\":[{\"quote\":\"java.net.http.HttpTimeoutException: request timed out\",\"proves\":\"Payment provider calls are timing out.\"},{\"quote\":\"java.lang.IllegalStateException: Payment failed for order ORD-5878\",\"proves\":\"The application fails because the payment call takes too long.\"}],\"fix\":\"Contact the payment provider team to check their service status and latency.\"}",
+    "atMillis" : 5358
+  }, {
+    "kind" : "CHECK",
+    "title" : "Every quote was found in the data",
+    "detail" : "",
+    "atMillis" : 5359
+  } ],
+  "report" : {
+    "cause" : "DOWNSTREAM_TIMEOUT",
+    "changeId" : "NONE",
+    "explanation" : "Checkout orders are failing because calls to the payment service at http://payments.internal:8182 are timing out, causing the requests to hang and return 500 errors. No recent changes are to blame.",
+    "evidence" : [ {
+      "quote" : "java.net.http.HttpTimeoutException: request timed out",
+      "proves" : "Payment provider calls are timing out."
+    }, {
+      "quote" : "java.lang.IllegalStateException: Payment failed for order ORD-5878",
+      "proves" : "The application fails because the payment call takes too long."
+    } ],
+    "fix" : "Contact the payment provider team to check their service status and latency."
+  },
+  "problem" : null,
+  "createdAt" : "2026-12-22T12:08:39.158469799Z",
+  "finishedAt" : "2026-12-22T12:08:44.517514160Z"
+}, {
+  "id" : "1bf47c2a-7e77-41f7-90ea-8ebb8052041c",
+  "incidentId" : "payment-url",
+  "status" : "DONE",
+  "model" : "gemini-3.5-flash-lite",
+  "steps" : [ {
+    "kind" : "TOOL",
+    "title" : "searchLogs(\"ERROR\")",
+    "detail" : "(92 times) 17:29:57.853 ERROR [http-nio-8080-exec-8] PaymentClient - Payment provider call failed for order ORD-5966 at http://payments.internal:8128: java.net.ConnectException\n(92 times) 17:29:57.856 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500\njava.lang.IllegalStateException: Payment failed for order ORD-5955\n\tat com.shop.PaymentClient.charge(PaymentClient.java:39)\n\tat com.shop.OrderService.place(OrderService.java:55)\nCaused by: java.net.ConnectException\n\tat java.net.http/jdk.internal.net.http.HttpClientImpl.send(Unknown Source)\nCaused by: java.net.ConnectException\n\tat java.net.http/jdk.internal.net.http.common.Utils.toConnectException(Unknown Source)\nCaused by: java.nio.channels.ClosedChannelException",
+    "atMillis" : 2832
+  }, {
+    "kind" : "TOOL",
+    "title" : "getMetrics()",
+    "detail" : "metric: average before -> average after (highest after)\ncpu_percent: 61.2 -> 56.6 (92.9)\nheap_max_mb: 164 -> 164 (164)\nheap_used_mb: 33.7 -> 35.6 (42.5)\nopen_requests: 13.2 -> 10.4 (20)\nweb_threads_max: 60 -> 60 (60)\nweb_threads_busy: 13 -> 10 (20)\ndb_connections_max: 10 -> 10 (10)\nerror_rate_percent: 0 -> 50.1 (53.9)\nrequests_per_second: 97.0 -> 111 (123)\nresponse_time_p95_ms: 436 -> 368 (548)\ndb_connections_active: 7.2 -> 8.1 (10)\ndb_connections_waiting: 1.2 -> 1.2 (10)",
+    "atMillis" : 2851
+  }, {
+    "kind" : "TOOL",
+    "title" : "getRecentChanges()",
+    "detail" : "PR-212 Use the new payment address\n- PAYMENT_URL=http://payments.internal:8182\n+ PAYMENT_URL=http://payments.internal:8128\n\nPR-283 Update the logo in the order email\n- <img src=\"logo-2025.png\">\n+ <img src=\"logo-2026.png\">\n\nPR-287 Make the buy button easier to read\n- .buy { color: #999; }\n+ .buy { color: #222; }\n\nPR-629 Hide details in the health check\n+ management.endpoint.health.show-details=never\n\nPR-877 Add tests for the discount rules\n+ @Test void saveCouponTakesTenPercentOff() { ... }",
+    "atMillis" : 2862
+  }, {
+    "kind" : "PAST_INCIDENTS",
+    "title" : "Found 3 similar past incidents",
+    "detail" : "Exchange rates stopped updating\nSeen: Calls to the rates service failed with ConnectException right after a release that changed settings.\nCause: BAD_CONFIG. The new address of the service had a typing mistake.\nFix: Correct the address, and check settings at startup.\n\nInvoice service queued up after moving to small servers\nSeen: Slower responses and some timeouts waiting for a connection. The maximum number of connections in the metrics had dropped.\nCause: DB_POOL_EXHAUSTED. The connection pool was set too small for normal traffic.\nFix: Put the pool size back, and test new sizes under real load.\n\nBooking service stopped answering at lunch\nSeen: Requests waited, then failed with: Connection is not available, request timed out. The database itself was idle. Active connections stayed at the maximum.\nCause: DB_POOL_EXHAUSTED. One code path took a connection and never gave it back.\nFix: Close the connection in try-with-resources, and turn on leak detection.",
+    "atMillis" : 5134
+  }, {
+    "kind" : "ANSWER",
+    "title" : "Wrote a report",
+    "detail" : "{\"cause\":\"BAD_CONFIG\",\"changeId\":\"PR-212\",\"explanation\":\"A recent change updated the PAYMENT_URL configuration to an incorrect port, causing all connection attempts to the payment provider to fail with a ConnectException.\",\"evidence\":[{\"quote\":\"17:29:57.853 ERROR [http-nio-8080-exec-8] PaymentClient - Payment provider call failed for order ORD-5966 at http://payments.internal:8128: java.net.ConnectException\",\"proves\":\"The payment provider call fails with a connection exception\"},{\"quote\":\"+ PAYMENT_URL=http://payments.internal:8128\",\"proves\":\"The recent change modified the payment URL to the wrong port\"}],\"fix\":\"Revert the payment URL configuration to the correct address and verify settings during startup.\"}",
+    "atMillis" : 10627
+  }, {
+    "kind" : "CHECK",
+    "title" : "Every quote was found in the data",
+    "detail" : "",
+    "atMillis" : 10638
+  } ],
+  "report" : {
+    "cause" : "BAD_CONFIG",
+    "changeId" : "PR-212",
+    "explanation" : "A recent change updated the PAYMENT_URL configuration to an incorrect port, causing all connection attempts to the payment provider to fail with a ConnectException.",
+    "evidence" : [ {
+      "quote" : "17:29:57.853 ERROR [http-nio-8080-exec-8] PaymentClient - Payment provider call failed for order ORD-5966 at http://payments.internal:8128: java.net.ConnectException",
+      "proves" : "The payment provider call fails with a connection exception"
+    }, {
+      "quote" : "+ PAYMENT_URL=http://payments.internal:8128",
+      "proves" : "The recent change modified the payment URL to the wrong port"
+    } ],
+    "fix" : "Revert the payment URL configuration to the correct address and verify settings during startup."
+  },
+  "problem" : null,
+  "createdAt" : "2026-12-22T12:09:48.723704962Z",
+  "finishedAt" : "2026-12-22T12:09:59.362310561Z"
+}, {
+  "id" : "276fbec1-9f49-4c42-a70b-20f6cfd19a78",
+  "incidentId" : "threads",
+  "status" : "DONE",
+  "model" : "gemini-3.5-flash-lite",
+  "steps" : [ {
+    "kind" : "TOOL",
+    "title" : "getMetrics()",
+    "detail" : "metric: average before -> average after (highest after)\ncpu_percent: 69.5 -> 16.0 (28.5)\nheap_max_mb: 164 -> 164 (164)\nheap_used_mb: 34.9 -> 31.8 (37.4)\nopen_requests: 16.7 -> 26.9 (29)\nweb_threads_max: 50.3 -> 2 (2)\nweb_threads_busy: 12.2 -> 2 (2)\ndb_connections_max: 10 -> 10 (10)\nerror_rate_percent: 0 -> 0 (0)\nrequests_per_second: 90.7 -> 21.7 (25)\nresponse_time_p95_ms: 439 -> 1543 (1806)\ndb_connections_active: 7.5 -> 1.2 (2)\ndb_connections_waiting: 1 -> 0 (0)",
+    "atMillis" : 3669
+  }, {
+    "kind" : "TOOL",
+    "title" : "searchLogs(\"slow\")",
+    "detail" : "(2 times) 17:29:38.557 WARN  [http-nio-8080-exec-1] CatalogService - Slow query took 551 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
+    "atMillis" : 3670
+  }, {
+    "kind" : "TOOL",
+    "title" : "getRecentChanges()",
+    "detail" : "PR-537 Show prices with two decimals on the website\n- {{ price }}\n+ {{ price | number: 2 }}\n\nPR-654 Set limits for the smaller server\n- server.tomcat.threads.max=60\n+ server.tomcat.threads.max=2\n\nPR-730 Log the customer name when an order is placed\n- log.info(\"Order {} placed\", number);\n+ log.info(\"Order {} placed by {}\", number, customer);\n\nPR-734 Rename a variable in the report code\n- long c = rows.getLong(1);\n+ long count = rows.getLong(1);\n\nPR-852 Fix a typo on the returns page\n- You can return any item within 30 dyas.\n+ You can return any item within 30 days.",
+    "atMillis" : 3670
+  }, {
+    "kind" : "PAST_INCIDENTS",
+    "title" : "Found 3 similar past incidents",
+    "detail" : "Everything was slow but nothing failed\nSeen: All pages waited, even simple ones. No errors in the log. Busy web threads equalled the maximum, and CPU was low.\nCause: THREAD_POOL_EXHAUSTED. There were too few web server threads for the traffic.\nFix: Raise the maximum number of threads, and watch the busy threads.\n\nAddress lookup took seconds\nSeen: One kind of request became very slow. The log warned about slow queries. Other pages were fine at first.\nCause: DB_SLOW_QUERY. A new filter could not use the index, so the database read the whole table.\nFix: Add an index that fits the filter, or go back to the old query.\n\nTicket sale overloaded the site\nSeen: Requests per second were many times higher than usual. Everything became slow at once. Nothing had been released.\nCause: TRAFFIC_SPIKE. A sale brought far more visitors than planned.\nFix: Add servers, limit requests per visitor, and use a waiting room.",
+    "atMillis" : 7908
+  }, {
+    "kind" : "ANSWER",
+    "title" : "Wrote a report",
+    "detail" : "{\"cause\":\"THREAD_POOL_EXHAUSTED\",\"changeId\":\"PR-654\",\"explanation\":\"PR-654 set the maximum number of Tomcat threads to just 2 for the smaller server. This severely limited the application's concurrency, causing all incoming requests to queue up and making every page slow without generating errors.\",\"evidence\":[{\"quote\":\"server.tomcat.threads.max=2\",\"proves\":\"The maximum web threads were drastically reduced by PR-654\"},{\"quote\":\"web_threads_max: 50.3 -> 2 (2)\",\"proves\":\"Web threads maximum dropped to 2, causing requests to queue up\"}],\"fix\":\"Revert PR-654 or increase the maximum number of web server threads to an appropriate value for the workload.\"}",
+    "atMillis" : 11163
+  }, {
+    "kind" : "CHECK",
+    "title" : "Every quote was found in the data",
+    "detail" : "",
+    "atMillis" : 11164
+  } ],
+  "report" : {
+    "cause" : "THREAD_POOL_EXHAUSTED",
+    "changeId" : "PR-654",
+    "explanation" : "PR-654 set the maximum number of Tomcat threads to just 2 for the smaller server. This severely limited the application's concurrency, causing all incoming requests to queue up and making every page slow without generating errors.",
+    "evidence" : [ {
+      "quote" : "server.tomcat.threads.max=2",
+      "proves" : "The maximum web threads were drastically reduced by PR-654"
+    }, {
+      "quote" : "web_threads_max: 50.3 -> 2 (2)",
+      "proves" : "Web threads maximum dropped to 2, causing requests to queue up"
+    } ],
+    "fix" : "Revert PR-654 or increase the maximum number of web server threads to an appropriate value for the workload."
+  },
+  "problem" : null,
+  "createdAt" : "2026-12-22T12:10:20.365544792Z",
+  "finishedAt" : "2026-12-22T12:10:31.530406401Z"
+}, {
+  "id" : "c9255539-a2ac-4d4a-837c-8130afc1e4f7",
+  "incidentId" : "db-password",
+  "status" : "DONE",
+  "model" : "gemini-3.5-flash-lite",
+  "steps" : [ {
+    "kind" : "TOOL",
+    "title" : "searchLogs(\"ERROR\")",
+    "detail" : "(40 times) 17:28:22.823 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:396)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=0, active=0, idle=0, waiting=23)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\nCaused by: org.postgresql.util.PSQLException: FATAL: password authentication failed for user \"shop\"\n\tat org.postgresql.core.v3.ConnectionFactoryImpl.doAuthentication(ConnectionFactoryImpl.java:845)\n(34 times) 17:28:02.254 ERROR [http-nio-8080-exec-4] ShopController - GET /products/search failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 504ms (total=0, active=0, idle=0, waiting=1)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\nCaused by: org.postgresql.util.PSQLException: FATAL: password authentication failed for user \"shop\"\n\tat org.postgresql.core.v3.ConnectionFactoryImpl.doAuthentication(ConnectionFactoryImpl.java:845)\n(15 times) 17:28:22.793 ERROR [http-nio-8080-exec-9] ShopController - GET /categories/77/path failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=0, active=0, idle=0, waiting=27)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\nCaused by: org.postgresql.util.PSQLException: FATAL: password authentication failed for user \"shop\"\n\tat org.postgresql.core.v3.ConnectionFactoryImpl.doAuthentication(ConnectionFactoryImpl.java:845)\n(6 times) 17:28:24.113 ERROR [http-nio-8080-exec-4] ShopController - GET /reports/daily failed with 500\njava.lang.IllegalStateException: Report for day 29 failed\n\tat com.shop.ReportService.daily(ReportService.java:46)\n\tat com.shop.ShopController.report(ShopController.java:36)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=0, active=0, idle=0, waiting=19)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\nCaused by: org.postgresql.util.PSQLException: FATAL: password authentication failed for user \"shop\"\n\tat org.postgresql.core.v3.ConnectionFactoryImpl.doAuthentication(ConnectionFactoryImpl.java:845)",
+    "atMillis" : 2183
+  }, {
+    "kind" : "TOOL",
+    "title" : "getMetrics()",
+    "detail" : "metric: average before -> average after (highest after)\ncpu_percent: 60.5 -> 15.8 (37.8)\nheap_max_mb: 164 -> 164 (164)\nheap_used_mb: 34.4 -> 32.7 (37.7)\nopen_requests: 13.6 -> 22.3 (25)\nweb_threads_max: 60 -> 60 (60)\nweb_threads_busy: 9.4 -> 22 (26)\ndb_connections_max: 10 -> 10 (10)\nerror_rate_percent: 0 -> 100 (100)\nrequests_per_second: 85.6 -> 41.4 (44.3)\nresponse_time_p95_ms: 498 -> 680 (868)\ndb_connections_active: 4 -> 0 (0)\ndb_connections_waiting: 0 -> 20 (23)",
+    "atMillis" : 2185
+  }, {
+    "kind" : "TOOL",
+    "title" : "getRecentChanges()",
+    "detail" : "PR-664 Log the customer name when an order is placed\n- log.info(\"Order {} placed\", number);\n+ log.info(\"Order {} placed by {}\", number, customer);\n\nPR-753 Move settings to the new secrets file\n- DB_PASSWORD=${OLD_SECRETS_DB_PASSWORD}\n+ DB_PASSWORD=${SECRETS_DB_PASS}\n\nPR-772 Update the logo in the order email\n- <img src=\"logo-2025.png\">\n+ <img src=\"logo-2026.png\">\n\nPR-773 Fix a typo on the returns page\n- You can return any item within 30 dyas.\n+ You can return any item within 30 days.\n\nPR-833 Sort imports in the catalog package\n- import java.util.Map;\n- import java.util.List;\n+ import java.util.List;\n+ import java.util.Map;",
+    "atMillis" : 2185
+  }, {
+    "kind" : "PAST_INCIDENTS",
+    "title" : "Found 3 similar past incidents",
+    "detail" : "Booking service stopped answering at lunch\nSeen: Requests waited, then failed with: Connection is not available, request timed out. The database itself was idle. Active connections stayed at the maximum.\nCause: DB_POOL_EXHAUSTED. One code path took a connection and never gave it back.\nFix: Close the connection in try-with-resources, and turn on leak detection.\n\nTicket sale overloaded the site\nSeen: Requests per second were many times higher than usual. Everything became slow at once. Nothing had been released.\nCause: TRAFFIC_SPIKE. A sale brought far more visitors than planned.\nFix: Add servers, limit requests per visitor, and use a waiting room.\n\nProfile page broke after a release\nSeen: Every save failed with: column does not exist. Reading still worked.\nCause: DB_SCHEMA_MISMATCH. The code was released before the database migration ran.\nFix: Run the migration first, then release the code.",
+    "atMillis" : 6603
+  }, {
+    "kind" : "ANSWER",
+    "title" : "Wrote a report",
+    "detail" : "{\"cause\":\"DB_CONNECTION_FAILED\",\"changeId\":\"PR-753\",\"explanation\":\"After PR-753 moved settings to a new secrets file, the database password was changed or misconfigured, causing authentication to fail for the user shop. As a result, the application could not obtain JDBC connections and all data-dependent requests failed.\",\"evidence\":[{\"quote\":\"Caused by: org.postgresql.util.PSQLException: FATAL: password authentication failed for user \\\"shop\\\"\",\"proves\":\"The database refused the connection due to password authentication failure.\"},{\"quote\":\"+ DB_PASSWORD=${SECRETS_DB_PASS}\",\"proves\":\"PR-753 changed the database password configuration variable.\"}],\"fix\":\"Correct the database password in the secrets file or revert PR-753 until the correct secret is provisioned.\"}",
+    "atMillis" : 11753
+  }, {
+    "kind" : "CHECK",
+    "title" : "Every quote was found in the data",
+    "detail" : "",
+    "atMillis" : 11755
+  } ],
+  "report" : {
+    "cause" : "DB_CONNECTION_FAILED",
+    "changeId" : "PR-753",
+    "explanation" : "After PR-753 moved settings to a new secrets file, the database password was changed or misconfigured, causing authentication to fail for the user shop. As a result, the application could not obtain JDBC connections and all data-dependent requests failed.",
+    "evidence" : [ {
+      "quote" : "Caused by: org.postgresql.util.PSQLException: FATAL: password authentication failed for user \"shop\"",
+      "proves" : "The database refused the connection due to password authentication failure."
+    }, {
+      "quote" : "+ DB_PASSWORD=${SECRETS_DB_PASS}",
+      "proves" : "PR-753 changed the database password configuration variable."
+    } ],
+    "fix" : "Correct the database password in the secrets file or revert PR-753 until the correct secret is provisioned."
+  },
+  "problem" : null,
+  "createdAt" : "2026-12-22T12:10:48.048466283Z",
+  "finishedAt" : "2026-12-22T12:10:59.804394478Z"
+}, {
+  "id" : "24b0d7fd-93df-40b1-af28-07453941009c",
+  "incidentId" : "schema",
+  "status" : "DONE",
+  "model" : "gemini-3.5-flash-lite",
+  "steps" : [ {
+    "kind" : "TOOL",
+    "title" : "searchLogs(\"ERROR\")",
+    "detail" : "(93 times) 17:28:03.678 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500\norg.springframework.jdbc.BadSqlGrammarException: PreparedStatementCallback; bad SQL grammar [INSERT INTO orders(number, customer, total, gift_note) VALUES (?, ?, ?, ?)]\n\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:127)\n\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:91)\nCaused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist\n  Position: 45\n(4 times) 17:28:01.995 ERROR [http-nio-8080-exec-1] ShopController - GET /products/search failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 502ms (total=0, active=0, idle=0, waiting=0)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+    "atMillis" : 1462
+  }, {
+    "kind" : "TOOL",
+    "title" : "getMetrics()",
+    "detail" : "metric: average before -> average after (highest after)\ncpu_percent: 60.5 -> 33.6 (96.1)\nheap_max_mb: 164 -> 164 (164)\nheap_used_mb: 34.4 -> 35.4 (40.2)\nopen_requests: 14 -> 12.3 (19)\nweb_threads_max: 60 -> 60 (60)\nweb_threads_busy: 13 -> 11.8 (19)\ndb_connections_max: 10 -> 10 (10)\nerror_rate_percent: 0 -> 51.1 (54.5)\nrequests_per_second: 87.4 -> 110 (127)\nresponse_time_p95_ms: 434 -> 382 (530)\ndb_connections_active: 6.8 -> 8.9 (10)\ndb_connections_waiting: 0 -> 2.5 (10)",
+    "atMillis" : 1463
+  }, {
+    "kind" : "TOOL",
+    "title" : "getRecentChanges()",
+    "detail" : "PR-245 Store a gift note with each order\n- INSERT INTO orders(number, customer, total)\n+ INSERT INTO orders(number, customer, total, gift_note)\n\nPR-488 Show prices with two decimals on the website\n- {{ price }}\n+ {{ price | number: 2 }}\n\nPR-550 Add tests for the discount rules\n+ @Test void saveCouponTakesTenPercentOff() { ... }\n\nPR-575 Describe the search endpoint in the API docs\n+ GET /products/search?q=  Finds products whose name starts with q.\n\nPR-673 Rename a variable in the report code\n- long c = rows.getLong(1);\n+ long count = rows.getLong(1);",
+    "atMillis" : 1463
+  }, {
+    "kind" : "PAST_INCIDENTS",
+    "title" : "Found 3 similar past incidents",
+    "detail" : "Profile page broke after a release\nSeen: Every save failed with: column does not exist. Reading still worked.\nCause: DB_SCHEMA_MISMATCH. The code was released before the database migration ran.\nFix: Run the migration first, then release the code.\n\nTwo tickets got the same number\nSeen: Inserts failed with: duplicate key value violates unique constraint, mostly at busy times.\nCause: CODE_BUG. Numbers were made in a way that can repeat when two requests arrive together.\nFix: Let a database sequence create the numbers.\n\nSeat reservations failed now and then\nSeen: Some transactions were cancelled with: deadlock detected. Retrying often worked.\nCause: DB_DEADLOCK. Two requests locked the same rows in opposite order.\nFix: Always lock rows in the same order, for example sorted by id.",
+    "atMillis" : 3707
+  }, {
+    "kind" : "ANSWER",
+    "title" : "Wrote a report",
+    "detail" : "{\"cause\":\"DB_SCHEMA_MISMATCH\",\"changeId\":\"PR-245\",\"explanation\":\"PR-245 updated the insert statement to include a new gift_note column, but the corresponding database migration has not been applied yet. As a result, all order placement requests fail with a bad SQL grammar exception.\",\"evidence\":[{\"quote\":\"Caused by: org.postgresql.util.PSQLException: ERROR: column \\\"gift_note\\\" of relation \\\"orders\\\" does not exist\",\"proves\":\"The application code attempts to insert into a column that does not exist in the database table.\"},{\"quote\":\"+ INSERT INTO orders(number, customer, total, gift_note)\",\"proves\":\"PR-245 added the gift_note column to the insert statement before the database migration was run.\"}],\"fix\":\"Run the database migration to add the missing gift_note column to the orders table.\"}",
+    "atMillis" : 10744
+  }, {
+    "kind" : "CHECK",
+    "title" : "Every quote was found in the data",
+    "detail" : "",
+    "atMillis" : 10745
+  } ],
+  "report" : {
+    "cause" : "DB_SCHEMA_MISMATCH",
+    "changeId" : "PR-245",
+    "explanation" : "PR-245 updated the insert statement to include a new gift_note column, but the corresponding database migration has not been applied yet. As a result, all order placement requests fail with a bad SQL grammar exception.",
+    "evidence" : [ {
+      "quote" : "Caused by: org.postgresql.util.PSQLException: ERROR: column \"gift_note\" of relation \"orders\" does not exist",
+      "proves" : "The application code attempts to insert into a column that does not exist in the database table."
+    }, {
+      "quote" : "+ INSERT INTO orders(number, customer, total, gift_note)",
+      "proves" : "PR-245 added the gift_note column to the insert statement before the database migration was run."
+    } ],
+    "fix" : "Run the database migration to add the missing gift_note column to the orders table."
+  },
+  "problem" : null,
+  "createdAt" : "2026-12-22T12:11:29.264003113Z",
+  "finishedAt" : "2026-12-22T12:11:40.009282080Z"
+}, {
+  "id" : "43325736-4824-428a-97f1-0719364e50df",
+  "incidentId" : "pool-size",
+  "status" : "DONE",
+  "model" : "gemini-3.5-flash-lite",
+  "steps" : [ {
+    "kind" : "TOOL",
+    "title" : "getMetrics()",
+    "detail" : "metric: average before -> average after (highest after)\ncpu_percent: 55.4 -> 20.4 (48.8)\nheap_max_mb: 164 -> 164 (164)\nheap_used_mb: 34.7 -> 37.0 (41.2)\nopen_requests: 16 -> 21.3 (29)\nweb_threads_max: 60 -> 60 (60)\nweb_threads_busy: 14 -> 21.6 (29)\ndb_connections_max: 10 -> 2 (2)\nerror_rate_percent: 0 -> 10.2 (22.7)\nrequests_per_second: 84.6 -> 49.9 (55)\nresponse_time_p95_ms: 500 -> 832 (958)\ndb_connections_active: 7.8 -> 2 (2)\ndb_connections_waiting: 1.2 -> 16.8 (25)",
+    "atMillis" : 6465
+  }, {
+    "kind" : "TOOL",
+    "title" : "searchLogs(\"ERROR\")",
+    "detail" : "(9 times) 17:28:01.825 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:396)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 517ms (total=2, active=2, idle=0, waiting=16)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\n(8 times) 17:28:00.004 ERROR [http-nio-8080-exec-3] ShopController - GET /products/search failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 504ms (total=1, active=1, idle=0, waiting=0)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\n(8 times) 17:28:01.825 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500\norg.springframework.transaction.CannotCreateTransactionException: Could not open JDBC Connection for transaction\n\tat org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:308)\n\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.startTransaction(AbstractPlatformTransactionManager.java:521)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 508ms (total=2, active=2, idle=0, waiting=14)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\n(2 times) 17:28:02.495 ERROR [http-nio-8080-exec-17] ShopController - GET /reports/daily failed with 500\njava.lang.IllegalStateException: Report for day 24 failed\n\tat com.shop.ReportService.daily(ReportService.java:46)\n\tat com.shop.ShopController.report(ShopController.java:36)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=2, active=2, idle=0, waiting=19)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\n(1 time) 17:28:40.828 ERROR [http-nio-8080-exec-15] ShopController - GET /categories/77/path failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=2, active=2, idle=0, waiting=17)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+    "atMillis" : 6466
+  }, {
+    "kind" : "TOOL",
+    "title" : "getRecentChanges()",
+    "detail" : "PR-295 Update the logo in the order email\n- <img src=\"logo-2025.png\">\n+ <img src=\"logo-2026.png\">\n\nPR-478 Log the customer name when an order is placed\n- log.info(\"Order {} placed\", number);\n+ log.info(\"Order {} placed by {}\", number, customer);\n\nPR-705 Describe the search endpoint in the API docs\n+ GET /products/search?q=  Finds products whose name starts with q.\n\nPR-730 Lower the resources each instance uses\n- spring.datasource.hikari.maximum-pool-size=10\n+ spring.datasource.hikari.maximum-pool-size=2\n\nPR-891 Add tests for the discount rules\n+ @Test void saveCouponTakesTenPercentOff() { ... }",
+    "atMillis" : 6466
+  }, {
+    "kind" : "PAST_INCIDENTS",
+    "title" : "Found 3 similar past incidents",
+    "detail" : "Booking service stopped answering at lunch\nSeen: Requests waited, then failed with: Connection is not available, request timed out. The database itself was idle. Active connections stayed at the maximum.\nCause: DB_POOL_EXHAUSTED. One code path took a connection and never gave it back.\nFix: Close the connection in try-with-resources, and turn on leak detection.\n\nInvoice service queued up after moving to small servers\nSeen: Slower responses and some timeouts waiting for a connection. The maximum number of connections in the metrics had dropped.\nCause: DB_POOL_EXHAUSTED. The connection pool was set too small for normal traffic.\nFix: Put the pool size back, and test new sizes under real load.\n\nEverything was slow but nothing failed\nSeen: All pages waited, even simple ones. No errors in the log. Busy web threads equalled the maximum, and CPU was low.\nCause: THREAD_POOL_EXHAUSTED. There were too few web server threads for the traffic.\nFix: Raise the maximum number of threads, and watch the busy threads.",
+    "atMillis" : 13225
+  }, {
+    "kind" : "ANSWER",
+    "title" : "Wrote a report",
+    "detail" : "{\"cause\":\"DB_POOL_EXHAUSTED\",\"changeId\":\"PR-730\",\"explanation\":\"PR-730 lowered the maximum database pool size from 10 to 2. This is too small for normal traffic, causing requests to queue up and fail with connection timeouts.\",\"evidence\":[{\"quote\":\"+ spring.datasource.hikari.maximum-pool-size=2\",\"proves\":\"The database connection pool maximum size was reduced to 2.\"},{\"quote\":\"Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 517ms (total=2, active=2, idle=0, waiting=16)\",\"proves\":\"Requests are failing because the database connection pool is exhausted and timing out.\"}],\"fix\":\"Revert the change to set the database pool size back to a higher number and test under real load.\"}",
+    "atMillis" : 22554
+  }, {
+    "kind" : "CHECK",
+    "title" : "Every quote was found in the data",
+    "detail" : "",
+    "atMillis" : 22555
+  } ],
+  "report" : {
+    "cause" : "DB_POOL_EXHAUSTED",
+    "changeId" : "PR-730",
+    "explanation" : "PR-730 lowered the maximum database pool size from 10 to 2. This is too small for normal traffic, causing requests to queue up and fail with connection timeouts.",
+    "evidence" : [ {
+      "quote" : "+ spring.datasource.hikari.maximum-pool-size=2",
+      "proves" : "The database connection pool maximum size was reduced to 2."
+    }, {
+      "quote" : "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 517ms (total=2, active=2, idle=0, waiting=16)",
+      "proves" : "Requests are failing because the database connection pool is exhausted and timing out."
+    } ],
+    "fix" : "Revert the change to set the database pool size back to a higher number and test under real load."
+  },
+  "problem" : null,
+  "createdAt" : "2026-12-22T12:11:59.680957574Z",
+  "finishedAt" : "2026-12-22T12:12:22.236376440Z"
+}, {
+  "id" : "654bdb07-fd66-4efb-a165-d1ab4a115df9",
+  "incidentId" : "client-format",
+  "status" : "DONE",
+  "model" : "gemini-3.5-flash-lite",
+  "steps" : [ {
+    "kind" : "TOOL",
+    "title" : "searchLogs(\"ERROR\")",
+    "detail" : "(76 times) 17:31:04.923 ERROR [http-nio-8080-exec-16] PaymentClient - Cannot read payment response for order ORD-5998: expected field 'payment_id' in {\"paymentId\": \"pay_870921\", \"status\": \"ok\"}\n(76 times) 17:31:04.926 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500\njava.lang.IllegalStateException: Unreadable payment response\n\tat com.shop.PaymentClient.charge(PaymentClient.java:50)\n\tat com.shop.OrderService.place(OrderService.java:55)\n(3 times) 17:31:02.463 ERROR [http-nio-8080-exec-2] ShopController - GET /products/search failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 502ms (total=1, active=1, idle=0, waiting=0)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+    "atMillis" : 5609
+  }, {
+    "kind" : "TOOL",
+    "title" : "getMetrics()",
+    "detail" : "metric: average before -> average after (highest after)\ncpu_percent: 50.0 -> 56.5 (97.6)\nheap_max_mb: 164 -> 164 (164)\nheap_used_mb: 34.5 -> 36.0 (45)\nopen_requests: 11.6 -> 13.5 (20)\nweb_threads_max: 60 -> 60 (60)\nweb_threads_busy: 11.8 -> 11.8 (20)\ndb_connections_max: 10 -> 10 (10)\nerror_rate_percent: 0 -> 50.1 (55.4)\nrequests_per_second: 103 -> 90.6 (101)\nresponse_time_p95_ms: 405 -> 467 (619)\ndb_connections_active: 6 -> 6.8 (10)\ndb_connections_waiting: 0 -> 1.3 (7)",
+    "atMillis" : 5610
+  }, {
+    "kind" : "TOOL",
+    "title" : "getRecentChanges()",
+    "detail" : "PR-400 Hide details in the health check\n+ management.endpoint.health.show-details=never\n\nPR-415 Make the buy button easier to read\n- .buy { color: #999; }\n+ .buy { color: #222; }\n\nPR-434 Match our naming style in the payment client\n- JsonNode id = body.get(\"paymentId\");\n+ JsonNode id = body.get(\"payment_id\");\n\nPR-734 Log the customer name when an order is placed\n- log.info(\"Order {} placed\", number);\n+ log.info(\"Order {} placed by {}\", number, customer);\n\nPR-757 Describe the search endpoint in the API docs\n+ GET /products/search?q=  Finds products whose name starts with q.",
+    "atMillis" : 5610
+  }, {
+    "kind" : "PAST_INCIDENTS",
+    "title" : "Found 3 similar past incidents",
+    "detail" : "Two tickets got the same number\nSeen: Inserts failed with: duplicate key value violates unique constraint, mostly at busy times.\nCause: CODE_BUG. Numbers were made in a way that can repeat when two requests arrive together.\nFix: Let a database sequence create the numbers.\n\nSeat reservations failed now and then\nSeen: Some transactions were cancelled with: deadlock detected. Retrying often worked.\nCause: DB_DEADLOCK. Two requests locked the same rows in opposite order.\nFix: Always lock rows in the same order, for example sorted by id.\n\nBooking service stopped answering at lunch\nSeen: Requests waited, then failed with: Connection is not available, request timed out. The database itself was idle. Active connections stayed at the maximum.\nCause: DB_POOL_EXHAUSTED. One code path took a connection and never gave it back.\nFix: Close the connection in try-with-resources, and turn on leak detection.",
+    "atMillis" : 12787
+  }, {
+    "kind" : "ANSWER",
+    "title" : "Wrote a report",
+    "detail" : "{\"cause\":\"BAD_RESPONSE_FORMAT\",\"changeId\":\"PR-434\",\"explanation\":\"PR-434 updated the payment client to look for the field 'payment_id' in the payment response. However, the payment service returns 'paymentId', causing the code to fail to read the response and throw an exception when placing an order.\",\"evidence\":[{\"quote\":\"PaymentClient - Cannot read payment response for order ORD-5998: expected field 'payment_id' in {\\\"paymentId\\\": \\\"pay_870921\\\", \\\"status\\\": \\\"ok\\\"}\",\"proves\":\"The payment response uses 'paymentId' but the code expects 'payment_id'\"},{\"quote\":\"- JsonNode id = body.get(\\\"paymentId\\\");\",\"proves\":\"PR-434 changed the payment client to look for payment_id instead of paymentId\"}],\"fix\":\"Revert PR-434 or update the payment client code to look for the correct 'paymentId' field matching the payment service response.\"}",
+    "atMillis" : 18770
+  }, {
+    "kind" : "CHECK",
+    "title" : "Every quote was found in the data",
+    "detail" : "",
+    "atMillis" : 18771
+  } ],
+  "report" : {
+    "cause" : "BAD_RESPONSE_FORMAT",
+    "changeId" : "PR-434",
+    "explanation" : "PR-434 updated the payment client to look for the field 'payment_id' in the payment response. However, the payment service returns 'paymentId', causing the code to fail to read the response and throw an exception when placing an order.",
+    "evidence" : [ {
+      "quote" : "PaymentClient - Cannot read payment response for order ORD-5998: expected field 'payment_id' in {\"paymentId\": \"pay_870921\", \"status\": \"ok\"}",
+      "proves" : "The payment response uses 'paymentId' but the code expects 'payment_id'"
+    }, {
+      "quote" : "- JsonNode id = body.get(\"paymentId\");",
+      "proves" : "PR-434 changed the payment client to look for payment_id instead of paymentId"
+    } ],
+    "fix" : "Revert PR-434 or update the payment client code to look for the correct 'paymentId' field matching the payment service response."
+  },
+  "problem" : null,
+  "createdAt" : "2026-12-22T12:12:35.509746692Z",
+  "finishedAt" : "2026-12-22T12:12:54.280803881Z"
+}, {
+  "id" : "8121ba07-f83d-4246-a154-535f6c405082",
+  "incidentId" : "duplicate-number",
+  "status" : "DONE",
+  "model" : "gemini-3.5-flash-lite",
+  "steps" : [ {
+    "kind" : "TOOL",
+    "title" : "searchLogs(\"ERROR\")",
+    "detail" : "(10 times) 17:32:37.354 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500\norg.springframework.dao.DuplicateKeyException: PreparedStatementCallback; SQL [INSERT INTO orders(number, customer, total) VALUES (?, ?, ?)]; ERROR: duplicate key value violates unique constraint \"orders_number_key\"\n  Detail: Key (number)=(ORD-1797940957156) already exists.\n\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:131)\nCaused by: org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint \"orders_number_key\"\n  Detail: Key (number)=(ORD-1797940957156) already exists.\n(4 times) 17:32:35.806 ERROR [http-nio-8080-exec-1] ShopController - GET /products/search failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 503ms (total=0, active=0, idle=0, waiting=0)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+    "atMillis" : 9087
+  }, {
+    "kind" : "TOOL",
+    "title" : "getMetrics()",
+    "detail" : "metric: average before -> average after (highest after)\ncpu_percent: 52.7 -> 32.1 (48.8)\nheap_max_mb: 164 -> 164 (164)\nheap_used_mb: 36.9 -> 34.3 (41.8)\nopen_requests: 10.8 -> 12.8 (20)\nweb_threads_max: 60 -> 60 (60)\nweb_threads_busy: 12.2 -> 12.8 (20)\ndb_connections_max: 10 -> 10 (10)\nerror_rate_percent: 0 -> 2.4 (3.5)\nrequests_per_second: 92.9 -> 101 (110)\nresponse_time_p95_ms: 520 -> 415 (741)\ndb_connections_active: 7.6 -> 7.7 (10)\ndb_connections_waiting: 0 -> 1.3 (8)",
+    "atMillis" : 9088
+  }, {
+    "kind" : "TOOL",
+    "title" : "getRecentChanges()",
+    "detail" : "PR-335 Log the customer name when an order is placed\n- log.info(\"Order {} placed\", number);\n+ log.info(\"Order {} placed by {}\", number, customer);\n\nPR-748 Make the buy button easier to read\n- .buy { color: #999; }\n+ .buy { color: #222; }\n\nPR-804 Make order numbers easier to read\n- \"ORD-\" + nextval('order_numbers')\n+ \"ORD-\" + System.currentTimeMillis()\n\nPR-812 Hide details in the health check\n+ management.endpoint.health.show-details=never\n\nPR-984 Fix a typo on the returns page\n- You can return any item within 30 dyas.\n+ You can return any item within 30 days.",
+    "atMillis" : 9088
+  }, {
+    "kind" : "PAST_INCIDENTS",
+    "title" : "Found 3 similar past incidents",
+    "detail" : "Two tickets got the same number\nSeen: Inserts failed with: duplicate key value violates unique constraint, mostly at busy times.\nCause: CODE_BUG. Numbers were made in a way that can repeat when two requests arrive together.\nFix: Let a database sequence create the numbers.\n\nSeat reservations failed now and then\nSeen: Some transactions were cancelled with: deadlock detected. Retrying often worked.\nCause: DB_DEADLOCK. Two requests locked the same rows in opposite order.\nFix: Always lock rows in the same order, for example sorted by id.\n\nTicket sale overloaded the site\nSeen: Requests per second were many times higher than usual. Everything became slow at once. Nothing had been released.\nCause: TRAFFIC_SPIKE. A sale brought far more visitors than planned.\nFix: Add servers, limit requests per visitor, and use a waiting room.",
+    "atMillis" : 18509
+  }, {
+    "kind" : "ANSWER",
+    "title" : "Wrote a report",
+    "detail" : "{\"cause\":\"CODE_BUG\",\"changeId\":\"PR-804\",\"explanation\":\"PR-804 changed the order number generation to use System.currentTimeMillis() instead of a database sequence. When multiple orders are placed at the same time, they can generate the same timestamp, resulting in duplicate key violations in the database.\",\"evidence\":[{\"quote\":\"- \\\"ORD-\\\" + nextval('order_numbers')\",\"proves\":\"Order numbers are generated using the system time, which can collide when multiple requests arrive simultaneously.\"},{\"quote\":\"org.springframework.dao.DuplicateKeyException: PreparedStatementCallback; SQL [INSERT INTO orders(number, customer, total) VALUES (?, ?, ?)]; ERROR: duplicate key value violates unique constraint \\\"orders_number_key\\\"\",\"proves\":\"Orders fail with a duplicate key error because the generated order numbers are not unique.\"}],\"fix\":\"Revert the order number generation to use a database sequence instead of system time.\"}",
+    "atMillis" : 24831
+  }, {
+    "kind" : "CHECK",
+    "title" : "Every quote was found in the data",
+    "detail" : "",
+    "atMillis" : 24832
+  } ],
+  "report" : {
+    "cause" : "CODE_BUG",
+    "changeId" : "PR-804",
+    "explanation" : "PR-804 changed the order number generation to use System.currentTimeMillis() instead of a database sequence. When multiple orders are placed at the same time, they can generate the same timestamp, resulting in duplicate key violations in the database.",
+    "evidence" : [ {
+      "quote" : "- \"ORD-\" + nextval('order_numbers')",
+      "proves" : "Order numbers are generated using the system time, which can collide when multiple requests arrive simultaneously."
+    }, {
+      "quote" : "org.springframework.dao.DuplicateKeyException: PreparedStatementCallback; SQL [INSERT INTO orders(number, customer, total) VALUES (?, ?, ?)]; ERROR: duplicate key value violates unique constraint \"orders_number_key\"",
+      "proves" : "Orders fail with a duplicate key error because the generated order numbers are not unique."
+    } ],
+    "fix" : "Revert the order number generation to use a database sequence instead of system time."
+  },
+  "problem" : null,
+  "createdAt" : "2026-12-22T12:13:16.702796480Z",
+  "finishedAt" : "2026-12-22T12:13:41.534853401Z"
+}, {
+  "id" : "3d304bbb-a960-4a10-ad39-d3a1589ffe62",
+  "incidentId" : "disk",
+  "status" : "DONE",
+  "model" : "gemini-3.5-flash-lite",
+  "steps" : [ {
+    "kind" : "TOOL",
+    "title" : "searchLogs(\"ERROR\")",
+    "detail" : "(64 times) 17:32:47.660 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500\njava.io.UncheckedIOException: Could not write invoice ORD-6461\n\tat com.shop.OrderService.writeInvoice(OrderService.java:74)\n\tat com.shop.OrderService.place(OrderService.java:56)\nCaused by: java.io.IOException: No space left on device\n\tat java.base/sun.nio.ch.UnixFileDispatcherImpl.write0(Native Method)\n(2 times) 17:32:37.265 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:396)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=4)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+    "atMillis" : 5576
+  }, {
+    "kind" : "TOOL",
+    "title" : "getMetrics()",
+    "detail" : "metric: average before -> average after (highest after)\ncpu_percent: 56.3 -> 36.1 (51.4)\nheap_max_mb: 164 -> 164 (164)\nheap_used_mb: 35.0 -> 37.0 (43.8)\nopen_requests: 13 -> 11.8 (20)\nweb_threads_max: 60 -> 60 (60)\nweb_threads_busy: 13.6 -> 11.9 (22)\ndb_connections_max: 10 -> 10 (10)\nerror_rate_percent: 0 -> 40.6 (54.8)\nrequests_per_second: 98.3 -> 99.8 (108)\nresponse_time_p95_ms: 397 -> 426 (515)\ndb_connections_active: 7.6 -> 6.2 (10)\ndb_connections_waiting: 0 -> 0.5 (6)",
+    "atMillis" : 5577
+  }, {
+    "kind" : "TOOL",
+    "title" : "getRecentChanges()",
+    "detail" : "PR-297 Make the buy button easier to read\n- .buy { color: #999; }\n+ .buy { color: #222; }\n\nPR-587 Log the customer name when an order is placed\n- log.info(\"Order {} placed\", number);\n+ log.info(\"Order {} placed by {}\", number, customer);\n\nPR-677 Fix a typo on the returns page\n- You can return any item within 30 dyas.\n+ You can return any item within 30 days.\n\nPR-779 Sort imports in the catalog package\n- import java.util.Map;\n- import java.util.List;\n+ import java.util.List;\n+ import java.util.Map;\n\nPR-979 Keep a copy of every invoice\n  Files.write(file, invoice);\n- Files.delete(file);",
+    "atMillis" : 5577
+  }, {
+    "kind" : "PAST_INCIDENTS",
+    "title" : "Found 3 similar past incidents",
+    "detail" : "Uploads failed on one server\nSeen: Writing files failed with: No space left on device. It had worked for days.\nCause: DISK_FULL. Old files were never deleted.\nFix: Delete old files, and alert when the disk is 80 percent full.\n\nInvoice service queued up after moving to small servers\nSeen: Slower responses and some timeouts waiting for a connection. The maximum number of connections in the metrics had dropped.\nCause: DB_POOL_EXHAUSTED. The connection pool was set too small for normal traffic.\nFix: Put the pool size back, and test new sizes under real load.\n\nBooking service stopped answering at lunch\nSeen: Requests waited, then failed with: Connection is not available, request timed out. The database itself was idle. Active connections stayed at the maximum.\nCause: DB_POOL_EXHAUSTED. One code path took a connection and never gave it back.\nFix: Close the connection in try-with-resources, and turn on leak detection.",
+    "atMillis" : 7313
+  }, {
+    "kind" : "ANSWER",
+    "title" : "Wrote a report",
+    "detail" : "{\"cause\":\"DISK_FULL\",\"changeId\":\"PR-979\",\"explanation\":\"A recent code change stopped the application from deleting invoice copies after writing them, eventually filling up the disk space. Once the disk was full, writing new invoices failed and caused order placement to return errors.\",\"evidence\":[{\"quote\":\"Caused by: java.io.IOException: No space left on device\",\"proves\":\"The disk ran out of space when trying to write invoices.\"},{\"quote\":\"- Files.delete(file);\",\"proves\":\"The recent change stopped invoice copies from being deleted.\"}],\"fix\":\"Revert PR-979 to restore file deletion, clean up the disk space, and implement disk usage monitoring.\"}",
+    "atMillis" : 8646
+  }, {
+    "kind" : "CHECK",
+    "title" : "Every quote was found in the data",
+    "detail" : "",
+    "atMillis" : 8647
+  } ],
+  "report" : {
+    "cause" : "DISK_FULL",
+    "changeId" : "PR-979",
+    "explanation" : "A recent code change stopped the application from deleting invoice copies after writing them, eventually filling up the disk space. Once the disk was full, writing new invoices failed and caused order placement to return errors.",
+    "evidence" : [ {
+      "quote" : "Caused by: java.io.IOException: No space left on device",
+      "proves" : "The disk ran out of space when trying to write invoices."
+    }, {
+      "quote" : "- Files.delete(file);",
+      "proves" : "The recent change stopped invoice copies from being deleted."
+    } ],
+    "fix" : "Revert PR-979 to restore file deletion, clean up the disk space, and implement disk usage monitoring."
+  },
+  "problem" : null,
+  "createdAt" : "2026-12-22T12:14:51.585001564Z",
+  "finishedAt" : "2026-12-22T12:15:00.232526786Z"
+}, {
+  "id" : "f7367de4-5f71-421a-a958-c86e0e3a8c44",
+  "incidentId" : "provider-format",
+  "status" : "DONE",
+  "model" : "gemini-3.5-flash-lite",
+  "steps" : [ {
+    "kind" : "TOOL",
+    "title" : "searchLogs(\"ERROR\")",
+    "detail" : "(81 times) 17:30:56.993 ERROR [http-nio-8080-exec-9] PaymentClient - Cannot read payment response for order ORD-5919: expected field 'paymentId' in {\"payment\": {\"id\": \"pay_994467\"}, \"status\": \"ok\"}\n(81 times) 17:30:56.994 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500\njava.lang.IllegalStateException: Unreadable payment response\n\tat com.shop.PaymentClient.charge(PaymentClient.java:50)\n\tat com.shop.OrderService.place(OrderService.java:55)",
+    "atMillis" : 415
+  }, {
+    "kind" : "TOOL",
+    "title" : "getMetrics()",
+    "detail" : "metric: average before -> average after (highest after)\ncpu_percent: 61.4 -> 43.1 (62.3)\nheap_max_mb: 164 -> 164 (164)\nheap_used_mb: 34.9 -> 34.7 (40.1)\nopen_requests: 11.6 -> 13.1 (19)\nweb_threads_max: 60 -> 60 (60)\nweb_threads_busy: 10.2 -> 11.4 (15)\ndb_connections_max: 10 -> 10 (10)\nerror_rate_percent: 0 -> 50.4 (56.5)\nrequests_per_second: 93.9 -> 94.5 (114)\nresponse_time_p95_ms: 470 -> 424 (572)\ndb_connections_active: 5.4 -> 6.6 (10)\ndb_connections_waiting: 0 -> 0.2 (2)",
+    "atMillis" : 416
+  }, {
+    "kind" : "TOOL",
+    "title" : "getRecentChanges()",
+    "detail" : "PR-216 Fix a typo on the returns page\n- You can return any item within 30 dyas.\n+ You can return any item within 30 days.\n\nPR-271 Hide details in the health check\n+ management.endpoint.health.show-details=never\n\nPR-829 Rename a variable in the report code\n- long c = rows.getLong(1);\n+ long count = rows.getLong(1);\n\nPR-921 Update the logo in the order email\n- <img src=\"logo-2025.png\">\n+ <img src=\"logo-2026.png\">\n\nPR-969 Add tests for the discount rules\n+ @Test void saveCouponTakesTenPercentOff() { ... }",
+    "atMillis" : 416
+  }, {
+    "kind" : "PAST_INCIDENTS",
+    "title" : "Found 3 similar past incidents",
+    "detail" : "Tracking page showed errors although parcels moved\nSeen: The courier answered 200, but our code said: expected field not found in the response.\nCause: BAD_RESPONSE_FORMAT. The field had a different name than our code expected. Check who changed: our client code or the other service.\nFix: Read the field name that is really sent. Add a test with a real response.\n\nTwo tickets got the same number\nSeen: Inserts failed with: duplicate key value violates unique constraint, mostly at busy times.\nCause: CODE_BUG. Numbers were made in a way that can repeat when two requests arrive together.\nFix: Let a database sequence create the numbers.\n\nTicket sale overloaded the site\nSeen: Requests per second were many times higher than usual. Everything became slow at once. Nothing had been released.\nCause: TRAFFIC_SPIKE. A sale brought far more visitors than planned.\nFix: Add servers, limit requests per visitor, and use a waiting room.",
+    "atMillis" : 7835
+  }, {
+    "kind" : "ANSWER",
+    "title" : "Wrote a report",
+    "detail" : "{\"cause\":\"BAD_RESPONSE_FORMAT\",\"changeId\":\"NONE\",\"explanation\":\"Payments are successfully processed by the payment service, but our application fails to read the response because it looks for a 'paymentId' field while the actual response uses 'id' inside a 'payment' object. No recent changes caused this, indicating an external change or a pre-existing format mismatch.\",\"evidence\":[{\"quote\":\"17:30:56.993 ERROR [http-nio-8080-exec-9] PaymentClient - Cannot read payment response for order ORD-5919: expected field 'paymentId' in {\\\"payment\\\": {\\\"id\\\": \\\"pay_994467\\\"}, \\\"status\\\": \\\"ok\\\"}\",\"proves\":\"The application fails to parse the payment response because it expects a 'paymentId' field that is missing or named differently.\"},{\"quote\":\"java.lang.IllegalStateException: Unreadable payment response\",\"proves\":\"This parsing failure leads to an unreadable payment response exception and 500 errors on the order placement.\"}],\"fix\":\"Update the payment client code to correctly parse the field name returned by the payment service and add a test using the real response structure.\"}",
+    "atMillis" : 9558
+  }, {
+    "kind" : "CHECK",
+    "title" : "Every quote was found in the data",
+    "detail" : "",
+    "atMillis" : 9559
+  } ],
+  "report" : {
+    "cause" : "BAD_RESPONSE_FORMAT",
+    "changeId" : "NONE",
+    "explanation" : "Payments are successfully processed by the payment service, but our application fails to read the response because it looks for a 'paymentId' field while the actual response uses 'id' inside a 'payment' object. No recent changes caused this, indicating an external change or a pre-existing format mismatch.",
+    "evidence" : [ {
+      "quote" : "17:30:56.993 ERROR [http-nio-8080-exec-9] PaymentClient - Cannot read payment response for order ORD-5919: expected field 'paymentId' in {\"payment\": {\"id\": \"pay_994467\"}, \"status\": \"ok\"}",
+      "proves" : "The application fails to parse the payment response because it expects a 'paymentId' field that is missing or named differently."
+    }, {
+      "quote" : "java.lang.IllegalStateException: Unreadable payment response",
+      "proves" : "This parsing failure leads to an unreadable payment response exception and 500 errors on the order placement."
+    } ],
+    "fix" : "Update the payment client code to correctly parse the field name returned by the payment service and add a test using the real response structure."
+  },
+  "problem" : null,
+  "createdAt" : "2026-12-22T12:15:31.616561364Z",
+  "finishedAt" : "2026-12-22T12:15:41.175784444Z"
+}, {
+  "id" : "97c4aca2-d8d3-4b2a-b11b-f056ebb0d47e",
+  "incidentId" : "payment-down",
+  "status" : "DONE",
+  "model" : "gemini-3.5-flash-lite",
+  "steps" : [ {
+    "kind" : "TOOL",
+    "title" : "searchLogs(\"ERROR\")",
+    "detail" : "(83 times) 17:29:25.357 ERROR [http-nio-8080-exec-10] PaymentClient - Payment provider answered 503 for order ORD-5848: {\"error\": \"service_unavailable\"}\n(83 times) 17:29:25.359 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500\njava.lang.IllegalStateException: Payment provider returned HTTP 503\n\tat com.shop.PaymentClient.charge(PaymentClient.java:43)\n\tat com.shop.OrderService.place(OrderService.java:55)",
+    "atMillis" : 1198
+  }, {
+    "kind" : "TOOL",
+    "title" : "getMetrics()",
+    "detail" : "metric: average before -> average after (highest after)\ncpu_percent: 63.3 -> 45.1 (65.7)\nheap_max_mb: 164 -> 164 (164)\nheap_used_mb: 33.9 -> 34.8 (40.1)\nopen_requests: 12.8 -> 11.3 (17)\nweb_threads_max: 60 -> 60 (60)\nweb_threads_busy: 11 -> 10.8 (18)\ndb_connections_max: 10 -> 10 (10)\nerror_rate_percent: 0 -> 48.9 (53.9)\nrequests_per_second: 90.2 -> 99.6 (106)\nresponse_time_p95_ms: 508 -> 423 (618)\ndb_connections_active: 6.4 -> 6.8 (9)\ndb_connections_waiting: 1.4 -> 0.4 (5)",
+    "atMillis" : 1199
+  }, {
+    "kind" : "TOOL",
+    "title" : "getRecentChanges()",
+    "detail" : "PR-220 Log the customer name when an order is placed\n- log.info(\"Order {} placed\", number);\n+ log.info(\"Order {} placed by {}\", number, customer);\n\nPR-428 Fix a typo on the returns page\n- You can return any item within 30 dyas.\n+ You can return any item within 30 days.\n\nPR-467 Show prices with two decimals on the website\n- {{ price }}\n+ {{ price | number: 2 }}\n\nPR-644 Sort imports in the catalog package\n- import java.util.Map;\n- import java.util.List;\n+ import java.util.List;\n+ import java.util.Map;\n\nPR-934 Add tests for the discount rules\n+ @Test void saveCouponTakesTenPercentOff() { ... }",
+    "atMillis" : 1199
+  }, {
+    "kind" : "PAST_INCIDENTS",
+    "title" : "Found 3 similar past incidents",
+    "detail" : "SMS codes were not delivered\nSeen: The SMS provider answered 503 service unavailable. Our own app was healthy.\nCause: DOWNSTREAM_ERROR. The provider had an outage.\nFix: Retry later with a queue, and check the provider's status page.\n\nBooking service stopped answering at lunch\nSeen: Requests waited, then failed with: Connection is not available, request timed out. The database itself was idle. Active connections stayed at the maximum.\nCause: DB_POOL_EXHAUSTED. One code path took a connection and never gave it back.\nFix: Close the connection in try-with-resources, and turn on leak detection.\n\nTicket sale overloaded the site\nSeen: Requests per second were many times higher than usual. Everything became slow at once. Nothing had been released.\nCause: TRAFFIC_SPIKE. A sale brought far more visitors than planned.\nFix: Add servers, limit requests per visitor, and use a waiting room.",
+    "atMillis" : 10357
+  }, {
+    "kind" : "ANSWER",
+    "title" : "Wrote a report",
+    "detail" : "{\"cause\":\"DOWNSTREAM_ERROR\",\"changeId\":\"NONE\",\"explanation\":\"The payment provider experienced an outage and returned 503 service unavailable errors, causing the payment step and orders to fail. No recent changes are to blame for this external issue.\",\"evidence\":[{\"quote\":\"Payment provider answered 503 for order ORD-5848: {\\\"error\\\": \\\"service_unavailable\\\"}\",\"proves\":\"The payment provider returned a 503 service unavailable error.\"},{\"quote\":\"java.lang.IllegalStateException: Payment provider returned HTTP 503\",\"proves\":\"Orders failed because the payment provider returned HTTP 503.\"}],\"fix\":\"Retry later with a queue, and check the payment provider's status page.\"}",
+    "atMillis" : 16469
+  }, {
+    "kind" : "CHECK",
+    "title" : "Every quote was found in the data",
+    "detail" : "",
+    "atMillis" : 16469
+  } ],
+  "report" : {
+    "cause" : "DOWNSTREAM_ERROR",
+    "changeId" : "NONE",
+    "explanation" : "The payment provider experienced an outage and returned 503 service unavailable errors, causing the payment step and orders to fail. No recent changes are to blame for this external issue.",
+    "evidence" : [ {
+      "quote" : "Payment provider answered 503 for order ORD-5848: {\"error\": \"service_unavailable\"}",
+      "proves" : "The payment provider returned a 503 service unavailable error."
+    }, {
+      "quote" : "java.lang.IllegalStateException: Payment provider returned HTTP 503",
+      "proves" : "Orders failed because the payment provider returned HTTP 503."
+    } ],
+    "fix" : "Retry later with a queue, and check the payment provider's status page."
+  },
+  "problem" : null,
+  "createdAt" : "2026-12-22T12:15:58.332680629Z",
+  "finishedAt" : "2026-12-22T12:16:14.802535629Z"
+}, {
+  "id" : "de927098-c222-4173-8252-b4994cea76ba",
+  "incidentId" : "slow-query",
+  "status" : "DONE",
+  "model" : "gemini-3.5-flash-lite",
+  "steps" : [ {
+    "kind" : "TOOL",
+    "title" : "searchLogs(\"ERROR\")",
+    "detail" : "(19 times) 17:34:16.045 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:396)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=10)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\n(14 times) 17:34:16.571 ERROR [http-nio-8080-exec-23] ShopController - GET /products/search failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=16)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\n(7 times) 17:34:16.046 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500\norg.springframework.transaction.CannotCreateTransactionException: Could not open JDBC Connection for transaction\n\tat org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:308)\n\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.startTransaction(AbstractPlatformTransactionManager.java:521)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=8)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\n(6 times) 17:34:18.404 ERROR [http-nio-8080-exec-7] ShopController - GET /categories/77/path failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=11)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\n(5 times) 17:34:16.690 ERROR [http-nio-8080-exec-9] ShopController - GET /reports/daily failed with 500\njava.lang.IllegalStateException: Report for day 7 failed\n\tat com.shop.ReportService.daily(ReportService.java:46)\n\tat com.shop.ShopController.report(ShopController.java:36)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 502ms (total=10, active=10, idle=0, waiting=15)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+    "atMillis" : 2875
+  }, {
+    "kind" : "TOOL",
+    "title" : "getMetrics()",
+    "detail" : "metric: average before -> average after (highest after)\ncpu_percent: 22.4 -> 18.4 (40.5)\nheap_max_mb: 164 -> 164 (164)\nheap_used_mb: 34.6 -> 32.8 (38.4)\nopen_requests: 14.5 -> 24.1 (27)\nweb_threads_max: 60 -> 60 (60)\nweb_threads_busy: 12.7 -> 24.3 (28)\ndb_connections_max: 10 -> 10 (10)\nerror_rate_percent: 0 -> 46.1 (58.7)\nrequests_per_second: 99.7 -> 33.7 (38)\nresponse_time_p95_ms: 424 -> 2479 (2951)\ndb_connections_active: 8.3 -> 10 (10)\ndb_connections_waiting: 1 -> 13.3 (16)",
+    "atMillis" : 2875
+  }, {
+    "kind" : "TOOL",
+    "title" : "getRecentChanges()",
+    "detail" : "PR-210 Hide details in the health check\n+ management.endpoint.health.show-details=never\n\nPR-390 Fix a typo on the returns page\n- You can return any item within 30 dyas.\n+ You can return any item within 30 days.\n\nPR-605 Describe the search endpoint in the API docs\n+ GET /products/search?q=  Finds products whose name starts with q.\n\nPR-653 Log the customer name when an order is placed\n- log.info(\"Order {} placed\", number);\n+ log.info(\"Order {} placed by {}\", number, customer);\n\nPR-921 Let customers search inside descriptions\n- WHERE name LIKE ? || '%'\n+ WHERE lower(description) LIKE '%' || lower(?) || '%'",
+    "atMillis" : 2876
+  }, {
+    "kind" : "PAST_INCIDENTS",
+    "title" : "Found 3 similar past incidents",
+    "detail" : "Booking service stopped answering at lunch\nSeen: Requests waited, then failed with: Connection is not available, request timed out. The database itself was idle. Active connections stayed at the maximum.\nCause: DB_POOL_EXHAUSTED. One code path took a connection and never gave it back.\nFix: Close the connection in try-with-resources, and turn on leak detection.\n\nEverything was slow but nothing failed\nSeen: All pages waited, even simple ones. No errors in the log. Busy web threads equalled the maximum, and CPU was low.\nCause: THREAD_POOL_EXHAUSTED. There were too few web server threads for the traffic.\nFix: Raise the maximum number of threads, and watch the busy threads.\n\nInvoice service queued up after moving to small servers\nSeen: Slower responses and some timeouts waiting for a connection. The maximum number of connections in the metrics had dropped.\nCause: DB_POOL_EXHAUSTED. The connection pool was set too small for normal traffic.\nFix: Put the pool size back, and test new sizes under real load.",
+    "atMillis" : 10351
+  }, {
+    "kind" : "ANSWER",
+    "title" : "Wrote a report",
+    "detail" : "{\"cause\":\"DB_POOL_EXHAUSTED\",\"changeId\":\"PR-921\",\"explanation\":\"PR-921 changed the product search query to perform a sequential scan on lowercase descriptions instead of an indexed prefix match on names. This caused queries to run much slower, holding onto database connections until the pool was completely exhausted.\",\"evidence\":[{\"quote\":\"Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=16)\",\"proves\":\"Database connection pool is exhausted with all connections active and requests timing out waiting for a connection.\"},{\"quote\":\"- WHERE name LIKE ? || '%'\",\"proves\":\"The change in PR-921 introduced an unindexed search query on descriptions, causing queries to hold onto database connections much longer.\"}],\"fix\":\"Revert the inefficient query change in PR-921 or add appropriate indexing to support the search on descriptions.\"}",
+    "atMillis" : 12120
+  }, {
+    "kind" : "CHECK",
+    "title" : "Every quote was found in the data",
+    "detail" : "",
+    "atMillis" : 12120
+  } ],
+  "report" : {
+    "cause" : "DB_POOL_EXHAUSTED",
+    "changeId" : "PR-921",
+    "explanation" : "PR-921 changed the product search query to perform a sequential scan on lowercase descriptions instead of an indexed prefix match on names. This caused queries to run much slower, holding onto database connections until the pool was completely exhausted.",
+    "evidence" : [ {
+      "quote" : "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=16)",
+      "proves" : "Database connection pool is exhausted with all connections active and requests timing out waiting for a connection."
+    }, {
+      "quote" : "- WHERE name LIKE ? || '%'",
+      "proves" : "The change in PR-921 introduced an unindexed search query on descriptions, causing queries to hold onto database connections much longer."
+    } ],
+    "fix" : "Revert the inefficient query change in PR-921 or add appropriate indexing to support the search on descriptions."
+  },
+  "problem" : null,
+  "createdAt" : "2026-12-22T12:17:43.845192272Z",
+  "finishedAt" : "2026-12-22T12:17:55.966123179Z"
+}, {
+  "id" : "25712d07-994d-4a79-867e-1ef9c2392eac",
+  "incidentId" : "divide",
+  "status" : "DONE",
+  "model" : "gemini-3.5-flash-lite",
+  "steps" : [ {
+    "kind" : "TOOL",
+    "title" : "searchLogs(\"ERROR\")",
+    "detail" : "(25 times) 17:32:29.907 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500\njava.lang.ArithmeticException: / by zero\n\tat com.shop.OrderService.discount(OrderService.java:63)\n\tat com.shop.OrderService.lambda$place$0(OrderService.java:47)",
+    "atMillis" : 1348
+  }, {
+    "kind" : "TOOL",
+    "title" : "getMetrics()",
+    "detail" : "metric: average before -> average after (highest after)\ncpu_percent: 54.5 -> 39.6 (80)\nheap_max_mb: 164 -> 164 (164)\nheap_used_mb: 37.4 -> 34.9 (42.2)\nopen_requests: 13.6 -> 12.3 (17)\nweb_threads_max: 60 -> 60 (60)\nweb_threads_busy: 13 -> 11.8 (18)\ndb_connections_max: 10 -> 10 (10)\nerror_rate_percent: 0 -> 12.2 (15)\nrequests_per_second: 90.0 -> 102 (110)\nresponse_time_p95_ms: 471 -> 417 (577)\ndb_connections_active: 6.8 -> 8.3 (10)\ndb_connections_waiting: 1.8 -> 0.9 (6)",
+    "atMillis" : 1349
+  }, {
+    "kind" : "TOOL",
+    "title" : "getRecentChanges()",
+    "detail" : "PR-329 Update the logo in the order email\n- <img src=\"logo-2025.png\">\n+ <img src=\"logo-2026.png\">\n\nPR-424 Base the discount on the other items\n- return hasCoupon ? sum / 10 : 0;\n+ return sum / (count - 1) / 20;\n\nPR-545 Show prices with two decimals on the website\n- {{ price }}\n+ {{ price | number: 2 }}\n\nPR-817 Describe the search endpoint in the API docs\n+ GET /products/search?q=  Finds products whose name starts with q.\n\nPR-851 Rename a variable in the report code\n- long c = rows.getLong(1);\n+ long count = rows.getLong(1);",
+    "atMillis" : 1349
+  }, {
+    "kind" : "PAST_INCIDENTS",
+    "title" : "Found 3 similar past incidents",
+    "detail" : "Export button failed for some users\nSeen: NullPointerException for users without a phone number. Others were fine.\nCause: CODE_BUG. The code did not expect an empty value.\nFix: Handle the empty value, and add a test for it.\n\nInvoice service queued up after moving to small servers\nSeen: Slower responses and some timeouts waiting for a connection. The maximum number of connections in the metrics had dropped.\nCause: DB_POOL_EXHAUSTED. The connection pool was set too small for normal traffic.\nFix: Put the pool size back, and test new sizes under real load.\n\nTwo tickets got the same number\nSeen: Inserts failed with: duplicate key value violates unique constraint, mostly at busy times.\nCause: CODE_BUG. Numbers were made in a way that can repeat when two requests arrive together.\nFix: Let a database sequence create the numbers.",
+    "atMillis" : 7630
+  }, {
+    "kind" : "ANSWER",
+    "title" : "Wrote a report",
+    "detail" : "{\"cause\":\"CODE_BUG\",\"changeId\":\"PR-424\",\"explanation\":\"PR-424 introduced a calculation that divides by count minus one. For orders with a single product, the count is one, leading to division by zero and an ArithmeticException.\",\"evidence\":[{\"quote\":\"java.lang.ArithmeticException: / by zero\",\"proves\":\"Orders with one product fail due to a division by zero error.\"},{\"quote\":\"+ return sum / (count - 1) / 20;\",\"proves\":\"The recent code change calculates the discount by dividing by count minus one, which results in zero when there is only one item.\"}],\"fix\":\"Revert the change or add a check to ensure count minus one is greater than zero before performing the division.\"}",
+    "atMillis" : 14072
+  }, {
+    "kind" : "CHECK",
+    "title" : "Every quote was found in the data",
+    "detail" : "",
+    "atMillis" : 14072
+  } ],
+  "report" : {
+    "cause" : "CODE_BUG",
+    "changeId" : "PR-424",
+    "explanation" : "PR-424 introduced a calculation that divides by count minus one. For orders with a single product, the count is one, leading to division by zero and an ArithmeticException.",
+    "evidence" : [ {
+      "quote" : "java.lang.ArithmeticException: / by zero",
+      "proves" : "Orders with one product fail due to a division by zero error."
+    }, {
+      "quote" : "+ return sum / (count - 1) / 20;",
+      "proves" : "The recent code change calculates the discount by dividing by count minus one, which results in zero when there is only one item."
+    } ],
+    "fix" : "Revert the change or add a check to ensure count minus one is greater than zero before performing the division."
+  },
+  "problem" : null,
+  "createdAt" : "2026-12-22T12:18:19.392971618Z",
+  "finishedAt" : "2026-12-22T12:18:33.465278766Z"
+}, {
+  "id" : "0f32f313-330d-48a5-bcc0-6e0a46e8b44b",
+  "incidentId" : "null-coupon",
+  "status" : "DONE",
+  "model" : "gemini-3.5-flash-lite",
+  "steps" : [ {
+    "kind" : "TOOL",
+    "title" : "searchLogs(\"ERROR\")",
+    "detail" : "(44 times) 17:31:16.873 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500\njava.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null\n\tat com.shop.OrderService.discount(OrderService.java:62)\n\tat com.shop.OrderService.lambda$place$0(OrderService.java:47)\n(3 times) 17:31:14.870 ERROR [http-nio-8080-exec-3] ShopController - GET /products/search failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 502ms (total=1, active=1, idle=0, waiting=0)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+    "atMillis" : 1213
+  }, {
+    "kind" : "TOOL",
+    "title" : "getMetrics()",
+    "detail" : "metric: average before -> average after (highest after)\ncpu_percent: 69.1 -> 48.7 (78.6)\nheap_max_mb: 164 -> 164 (164)\nheap_used_mb: 35.3 -> 36.1 (41.1)\nopen_requests: 15.2 -> 10.6 (16)\nweb_threads_max: 60 -> 60 (60)\nweb_threads_busy: 13.6 -> 9.9 (14)\ndb_connections_max: 10 -> 10 (10)\nerror_rate_percent: 0 -> 24.7 (28.6)\nrequests_per_second: 96.2 -> 102 (113)\nresponse_time_p95_ms: 426 -> 411 (585)\ndb_connections_active: 8.4 -> 7.4 (10)\ndb_connections_waiting: 0.8 -> 0 (0)",
+    "atMillis" : 1214
+  }, {
+    "kind" : "TOOL",
+    "title" : "getRecentChanges()",
+    "detail" : "PR-274 Show prices with two decimals on the website\n- {{ price }}\n+ {{ price | number: 2 }}\n\nPR-644 Sort imports in the catalog package\n- import java.util.Map;\n- import java.util.List;\n+ import java.util.List;\n+ import java.util.Map;\n\nPR-831 Describe the search endpoint in the API docs\n+ GET /products/search?q=  Finds products whose name starts with q.\n\nPR-888 Log the customer name when an order is placed\n- log.info(\"Order {} placed\", number);\n+ log.info(\"Order {} placed by {}\", number, customer);\n\nPR-897 Make the coupon check shorter\n- if (coupon != null && coupon.startsWith(\"SAVE\"))\n+ if (coupon.startsWith(\"SAVE\"))",
+    "atMillis" : 1214
+  }, {
+    "kind" : "PAST_INCIDENTS",
+    "title" : "Found 3 similar past incidents",
+    "detail" : "Booking service stopped answering at lunch\nSeen: Requests waited, then failed with: Connection is not available, request timed out. The database itself was idle. Active connections stayed at the maximum.\nCause: DB_POOL_EXHAUSTED. One code path took a connection and never gave it back.\nFix: Close the connection in try-with-resources, and turn on leak detection.\n\nTicket sale overloaded the site\nSeen: Requests per second were many times higher than usual. Everything became slow at once. Nothing had been released.\nCause: TRAFFIC_SPIKE. A sale brought far more visitors than planned.\nFix: Add servers, limit requests per visitor, and use a waiting room.\n\nInvoice service queued up after moving to small servers\nSeen: Slower responses and some timeouts waiting for a connection. The maximum number of connections in the metrics had dropped.\nCause: DB_POOL_EXHAUSTED. The connection pool was set too small for normal traffic.\nFix: Put the pool size back, and test new sizes under real load.",
+    "atMillis" : 2919
+  }, {
+    "kind" : "ANSWER",
+    "title" : "Wrote a report",
+    "detail" : "{\"cause\":\"CODE_BUG\",\"changeId\":\"PR-897\",\"explanation\":\"A recent change (PR-897) removed the null check on the coupon field when placing an order. When customers place an order without a coupon, coupon() returns null, causing a NullPointerException and a 500 error.\",\"evidence\":[{\"quote\":\"java.lang.NullPointerException: Cannot invoke \\\"String.startsWith(String)\\\" because the return value of \\\"com.shop.ShopController$OrderRequest.coupon()\\\" is null\",\"proves\":\"Placing an order fails with a NullPointerException because the coupon can be null.\"},{\"quote\":\"- if (coupon != null && coupon.startsWith(\\\"SAVE\\\"))\",\"proves\":\"The recent change removed the null check for the coupon before calling startsWith.\"}],\"fix\":\"Revert PR-897 or add back the null check for the coupon before invoking methods on it.\"}",
+    "atMillis" : 4393
+  }, {
+    "kind" : "CHECK",
+    "title" : "Every quote was found in the data",
+    "detail" : "",
+    "atMillis" : 4394
+  } ],
+  "report" : {
+    "cause" : "CODE_BUG",
+    "changeId" : "PR-897",
+    "explanation" : "A recent change (PR-897) removed the null check on the coupon field when placing an order. When customers place an order without a coupon, coupon() returns null, causing a NullPointerException and a 500 error.",
+    "evidence" : [ {
+      "quote" : "java.lang.NullPointerException: Cannot invoke \"String.startsWith(String)\" because the return value of \"com.shop.ShopController$OrderRequest.coupon()\" is null",
+      "proves" : "Placing an order fails with a NullPointerException because the coupon can be null."
+    }, {
+      "quote" : "- if (coupon != null && coupon.startsWith(\"SAVE\"))",
+      "proves" : "The recent change removed the null check for the coupon before calling startsWith."
+    } ],
+    "fix" : "Revert PR-897 or add back the null check for the coupon before invoking methods on it."
+  },
+  "problem" : null,
+  "createdAt" : "2026-12-22T12:18:58.833641488Z",
+  "finishedAt" : "2026-12-22T12:19:03.228094470Z"
+}, {
+  "id" : "be7352fd-f3e6-452f-8a3d-123da09c7f50",
+  "incidentId" : "deadlock",
+  "status" : "DONE",
+  "model" : "gemini-3.5-flash-lite",
+  "steps" : [ {
+    "kind" : "TOOL",
+    "title" : "searchLogs(\"ERROR\")",
+    "detail" : "(32 times) 17:28:05.750 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500\norg.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected\n  Detail: Process 171 waits for ShareLock on transaction 5500; blocked by process 173.\n(24 times) Process 175 waits for ShareLock on transaction 5500; blocked by process 173.\n  Hint: See server log for query details.\n  Where: while updating tuple (12511,12) in relation \"products\"\n\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:139)\nCaused by: org.postgresql.util.PSQLException: ERROR: deadlock detected\n  Detail: Process 173 waits for ShareLock on transaction 5513; blocked by process 175.\n(16 times) 17:28:05.121 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:396)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=4)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\n(12 times) 17:28:03.091 ERROR [http-nio-8080-exec-2] ShopController - GET /products/search failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 502ms (total=1, active=1, idle=0, waiting=0)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\n(12 times) Process 175 waits for ShareLock on transaction 5500; blocked by process 173.\n  Hint: See server log for query details.\n  Where: while updating tuple (12511,12) in relation \"products\"\n\tat org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:3050)\n(8 times) 17:28:05.092 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500\norg.springframework.transaction.CannotCreateTransactionException: Could not open JDBC Connection for transaction\n\tat org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:308)\n\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.startTransaction(AbstractPlatformTransactionManager.java:521)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=9)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\n(8 times) Process 175 waits for ExclusiveLock on tuple (12521,12) of relation 16386 of database 16425; blocked by process 171.\n  Hint: See server log for query details.\n  Where: while updating tuple (12521,12) in relation \"products\"\n\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:139)\nCaused by: org.postgresql.util.PSQLException: ERROR: deadlock detected\n  Detail: Process 171 waits for ShareLock on transaction 5500; blocked by process 173.\n(6 times) 17:28:05.236 ERROR [http-nio-8080-exec-29] ShopController - GET /categories/77/path failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 507ms (total=10, active=10, idle=0, waiting=2)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\n... and 2 more kinds of entries. Search for something more exact.",
+    "atMillis" : 6629
+  }, {
+    "kind" : "TOOL",
+    "title" : "getMetrics()",
+    "detail" : "metric: average before -> average after (highest after)\ncpu_percent: 62.6 -> 15.9 (40)\nheap_max_mb: 164 -> 164 (164)\nheap_used_mb: 35.4 -> 34.9 (42.6)\nopen_requests: 15.6 -> 22.3 (28)\nweb_threads_max: 60 -> 60 (60)\nweb_threads_busy: 11.6 -> 22.3 (26)\ndb_connections_max: 10 -> 10 (10)\nerror_rate_percent: 0 -> 33.1 (54.8)\nrequests_per_second: 87.4 -> 43.8 (72.7)\nresponse_time_p95_ms: 434 -> 1896 (2871)\ndb_connections_active: 6.6 -> 10 (10)\ndb_connections_waiting: 0 -> 10.9 (16)",
+    "atMillis" : 6629
+  }, {
+    "kind" : "TOOL",
+    "title" : "getRecentChanges()",
+    "detail" : "PR-429 Sort imports in the catalog package\n- import java.util.Map;\n- import java.util.List;\n+ import java.util.List;\n+ import java.util.Map;\n\nPR-475 Tidy up the order code\n- int[] items = sorted(request.items());\n+ int[] items = request.items();\n  for (int item : items) updateStock(item);\n\nPR-655 Update the logo in the order email\n- <img src=\"logo-2025.png\">\n+ <img src=\"logo-2026.png\">\n\nPR-661 Add tests for the discount rules\n+ @Test void saveCouponTakesTenPercentOff() { ... }\n\nPR-895 Hide details in the health check\n+ management.endpoint.health.show-details=never",
+    "atMillis" : 6629
+  }, {
+    "kind" : "PAST_INCIDENTS",
+    "title" : "Found 3 similar past incidents",
+    "detail" : "Seat reservations failed now and then\nSeen: Some transactions were cancelled with: deadlock detected. Retrying often worked.\nCause: DB_DEADLOCK. Two requests locked the same rows in opposite order.\nFix: Always lock rows in the same order, for example sorted by id.\n\nTwo tickets got the same number\nSeen: Inserts failed with: duplicate key value violates unique constraint, mostly at busy times.\nCause: CODE_BUG. Numbers were made in a way that can repeat when two requests arrive together.\nFix: Let a database sequence create the numbers.\n\nBooking service stopped answering at lunch\nSeen: Requests waited, then failed with: Connection is not available, request timed out. The database itself was idle. Active connections stayed at the maximum.\nCause: DB_POOL_EXHAUSTED. One code path took a connection and never gave it back.\nFix: Close the connection in try-with-resources, and turn on leak detection.",
+    "atMillis" : 9883
+  }, {
+    "kind" : "ANSWER",
+    "title" : "Wrote a report",
+    "detail" : "{\"cause\":\"DB_DEADLOCK\",\"changeId\":\"PR-475\",\"explanation\":\"PR-475 removed the sorting of items before updating stock, which means concurrent requests update product rows in different orders. This leads to database deadlocks and exhausted connection pools as threads wait on blocked transactions.\",\"evidence\":[{\"quote\":\"org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected\",\"proves\":\"Deadlocks are occurring during product updates\"},{\"quote\":\"- int[] items = sorted(request.items());\",\"proves\":\"The recent change removed sorting on items, causing locks to occur in arbitrary order\"}],\"fix\":\"Restore the sorting of items in PR-475 so that all transactions lock rows in a consistent order.\"}",
+    "atMillis" : 16499
+  }, {
+    "kind" : "CHECK",
+    "title" : "Every quote was found in the data",
+    "detail" : "",
+    "atMillis" : 16500
+  } ],
+  "report" : {
+    "cause" : "DB_DEADLOCK",
+    "changeId" : "PR-475",
+    "explanation" : "PR-475 removed the sorting of items before updating stock, which means concurrent requests update product rows in different orders. This leads to database deadlocks and exhausted connection pools as threads wait on blocked transactions.",
+    "evidence" : [ {
+      "quote" : "org.springframework.dao.PessimisticLockingFailureException: PreparedStatementCallback; SQL [UPDATE products SET sold = sold + 1 WHERE id = ?]; ERROR: deadlock detected",
+      "proves" : "Deadlocks are occurring during product updates"
+    }, {
+      "quote" : "- int[] items = sorted(request.items());",
+      "proves" : "The recent change removed sorting on items, causing locks to occur in arbitrary order"
+    } ],
+    "fix" : "Restore the sorting of items in PR-475 so that all transactions lock rows in a consistent order."
+  },
+  "problem" : null,
+  "createdAt" : "2026-12-22T12:19:24.722555411Z",
+  "finishedAt" : "2026-12-22T12:19:41.223261797Z"
+}, {
+  "id" : "95b57992-6a73-414b-a491-a0fff685f708",
+  "incidentId" : "memory",
+  "status" : "DONE",
+  "model" : "gemini-3.5-flash-lite",
+  "steps" : [ {
+    "kind" : "TOOL",
+    "title" : "searchLogs(\"ERROR\")",
+    "detail" : "(6 times) 17:29:59.268 ERROR [http-nio-8080-exec-17] ShopController - GET /reports/daily failed with 500\njakarta.servlet.ServletException: Handler dispatch failed: java.lang.OutOfMemoryError: Java heap space\n\tat org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:967)\n\tat org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:855)\nCaused by: java.lang.OutOfMemoryError: Java heap space\n\tat com.shop.ReportService.daily(ReportService.java:36)\n(5 times) 17:29:36.969 ERROR [http-nio-8080-exec-2] ShopController - GET /products/search failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 501ms (total=1, active=1, idle=0, waiting=0)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\n(3 times) 17:29:38.875 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:396)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=8, active=8, idle=0, waiting=7)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\n(2 times) 17:29:38.874 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500\norg.springframework.transaction.CannotCreateTransactionException: Could not open JDBC Connection for transaction\n\tat org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:308)\n\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.startTransaction(AbstractPlatformTransactionManager.java:521)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=8, active=8, idle=0, waiting=8)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+    "atMillis" : 629
+  }, {
+    "kind" : "TOOL",
+    "title" : "getMetrics()",
+    "detail" : "metric: average before -> average after (highest after)\ncpu_percent: 67.3 -> 58.6 (88.3)\nheap_max_mb: 164 -> 164 (164)\nheap_used_mb: 34.5 -> 125 (149)\nopen_requests: 15.3 -> 16.8 (30)\nweb_threads_max: 60 -> 60 (60)\nweb_threads_busy: 15.3 -> 15.3 (25)\ndb_connections_max: 10 -> 10 (10)\nerror_rate_percent: 0 -> 1.1 (3.9)\nrequests_per_second: 92.7 -> 81.1 (108)\nresponse_time_p95_ms: 446 -> 711 (1443)\ndb_connections_active: 6.3 -> 7.7 (10)\ndb_connections_waiting: 2.8 -> 5.3 (14)",
+    "atMillis" : 629
+  }, {
+    "kind" : "TOOL",
+    "title" : "getRecentChanges()",
+    "detail" : "PR-402 Keep finished reports so they open faster\n+ private final Map<String, byte[]> rendered = new ConcurrentHashMap<>();\n+ rendered.put(day + \"-\" + System.nanoTime(), page);\n\nPR-508 Make the buy button easier to read\n- .buy { color: #999; }\n+ .buy { color: #222; }\n\nPR-528 Hide details in the health check\n+ management.endpoint.health.show-details=never\n\nPR-816 Add tests for the discount rules\n+ @Test void saveCouponTakesTenPercentOff() { ... }\n\nPR-868 Describe the search endpoint in the API docs\n+ GET /products/search?q=  Finds products whose name starts with q.",
+    "atMillis" : 630
+  }, {
+    "kind" : "PAST_INCIDENTS",
+    "title" : "Found 3 similar past incidents",
+    "detail" : "Image service died every few hours\nSeen: Used memory climbed steadily after each restart until: OutOfMemoryError, Java heap space.\nCause: MEMORY_LEAK. A map used as a cache never removed anything.\nFix: Use a cache with a size limit, and remove old entries.\n\nEverything was slow but nothing failed\nSeen: All pages waited, even simple ones. No errors in the log. Busy web threads equalled the maximum, and CPU was low.\nCause: THREAD_POOL_EXHAUSTED. There were too few web server threads for the traffic.\nFix: Raise the maximum number of threads, and watch the busy threads.\n\nTicket sale overloaded the site\nSeen: Requests per second were many times higher than usual. Everything became slow at once. Nothing had been released.\nCause: TRAFFIC_SPIKE. A sale brought far more visitors than planned.\nFix: Add servers, limit requests per visitor, and use a waiting room.",
+    "atMillis" : 13313
+  }, {
+    "kind" : "ANSWER",
+    "title" : "Wrote a report",
+    "detail" : "{\"cause\":\"MEMORY_LEAK\",\"changeId\":\"PR-402\",\"explanation\":\"PR-402 introduced a cache for rendered reports using a ConcurrentHashMap that never evicts old entries, causing a memory leak. Over time, the heap fills up until the application throws OutOfMemoryError and starts failing requests.\",\"evidence\":[{\"quote\":\"jakarta.servlet.ServletException: Handler dispatch failed: java.lang.OutOfMemoryError: Java heap space\",\"proves\":\"Proves that the application runs out of Java heap space due to unconstrained report storage.\"},{\"quote\":\"+ private final Map<String, byte[]> rendered = new ConcurrentHashMap<>();\",\"proves\":\"Proves that PR-402 adds finished reports to a map without removing old entries.\"}],\"fix\":\"Revert PR-402 or replace the unbounded Map with a size-limited cache that evicts old entries.\"}",
+    "atMillis" : 20666
+  }, {
+    "kind" : "CHECK",
+    "title" : "Every quote was found in the data",
+    "detail" : "",
+    "atMillis" : 20667
+  } ],
+  "report" : {
+    "cause" : "MEMORY_LEAK",
+    "changeId" : "PR-402",
+    "explanation" : "PR-402 introduced a cache for rendered reports using a ConcurrentHashMap that never evicts old entries, causing a memory leak. Over time, the heap fills up until the application throws OutOfMemoryError and starts failing requests.",
+    "evidence" : [ {
+      "quote" : "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.OutOfMemoryError: Java heap space",
+      "proves" : "Proves that the application runs out of Java heap space due to unconstrained report storage."
+    }, {
+      "quote" : "+ private final Map<String, byte[]> rendered = new ConcurrentHashMap<>();",
+      "proves" : "Proves that PR-402 adds finished reports to a map without removing old entries."
+    } ],
+    "fix" : "Revert PR-402 or replace the unbounded Map with a size-limited cache that evicts old entries."
+  },
+  "problem" : null,
+  "createdAt" : "2026-12-22T12:20:06.001774865Z",
+  "finishedAt" : "2026-12-22T12:20:26.668927175Z"
+}, {
+  "id" : "86f32a9f-448b-4373-a1f8-08da729b0c33",
+  "incidentId" : "traffic",
+  "status" : "DONE",
+  "model" : "gemini-3.5-flash-lite",
+  "steps" : [ {
+    "kind" : "TOOL",
+    "title" : "searchLogs(\"ERROR\")",
+    "detail" : "(17 times) 17:35:30.594 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:396)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=46)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\n(13 times) 17:35:30.595 ERROR [http-nio-8080-exec-9] ShopController - GET /products/search failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 535ms (total=10, active=10, idle=0, waiting=44)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\n(11 times) 17:35:30.668 ERROR [http-nio-8080-exec-41] ShopController - POST /orders failed with 500\norg.springframework.transaction.CannotCreateTransactionException: Could not open JDBC Connection for transaction\n\tat org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:308)\n\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.startTransaction(AbstractPlatformTransactionManager.java:521)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=42)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\n(6 times) 17:35:35.077 ERROR [http-nio-8080-exec-49] ShopController - GET /categories/77/path failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=42)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\n(6 times) 17:35:39.260 ERROR [http-nio-8080-exec-7] ShopController - GET /reports/daily failed with 500\njava.lang.IllegalStateException: Report for day 10 failed\n\tat com.shop.ReportService.daily(ReportService.java:46)\n\tat com.shop.ShopController.report(ShopController.java:36)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=44)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+    "atMillis" : 1908
+  }, {
+    "kind" : "TOOL",
+    "title" : "getMetrics()",
+    "detail" : "metric: average before -> average after (highest after)\ncpu_percent: 22.4 -> 24.7 (41.3)\nheap_max_mb: 164 -> 164 (164)\nheap_used_mb: 35.4 -> 56.3 (72)\nopen_requests: 10 -> 293 (296)\nweb_threads_max: 60 -> 60 (60)\nweb_threads_busy: 9.4 -> 60 (60)\ndb_connections_max: 10 -> 10 (10)\nerror_rate_percent: 0 -> 10.6 (18.7)\nrequests_per_second: 101 -> 144 (161)\nresponse_time_p95_ms: 430 -> 2571 (2879)\ndb_connections_active: 6.4 -> 10 (10)\ndb_connections_waiting: 0 -> 44.2 (46)",
+    "atMillis" : 1908
+  }, {
+    "kind" : "TOOL",
+    "title" : "getRecentChanges()",
+    "detail" : "PR-288 Show prices with two decimals on the website\n- {{ price }}\n+ {{ price | number: 2 }}\n\nPR-584 Add tests for the discount rules\n+ @Test void saveCouponTakesTenPercentOff() { ... }\n\nPR-616 Describe the search endpoint in the API docs\n+ GET /products/search?q=  Finds products whose name starts with q.\n\nPR-875 Rename a variable in the report code\n- long c = rows.getLong(1);\n+ long count = rows.getLong(1);\n\nPR-914 Update the logo in the order email\n- <img src=\"logo-2025.png\">\n+ <img src=\"logo-2026.png\">",
+    "atMillis" : 1908
+  }, {
+    "kind" : "PAST_INCIDENTS",
+    "title" : "Found 3 similar past incidents",
+    "detail" : "Booking service stopped answering at lunch\nSeen: Requests waited, then failed with: Connection is not available, request timed out. The database itself was idle. Active connections stayed at the maximum.\nCause: DB_POOL_EXHAUSTED. One code path took a connection and never gave it back.\nFix: Close the connection in try-with-resources, and turn on leak detection.\n\nTicket sale overloaded the site\nSeen: Requests per second were many times higher than usual. Everything became slow at once. Nothing had been released.\nCause: TRAFFIC_SPIKE. A sale brought far more visitors than planned.\nFix: Add servers, limit requests per visitor, and use a waiting room.\n\nSeat reservations failed now and then\nSeen: Some transactions were cancelled with: deadlock detected. Retrying often worked.\nCause: DB_DEADLOCK. Two requests locked the same rows in opposite order.\nFix: Always lock rows in the same order, for example sorted by id.",
+    "atMillis" : 7643
+  }, {
+    "kind" : "ANSWER",
+    "title" : "Wrote a report",
+    "detail" : "{\"cause\":\"DB_POOL_EXHAUSTED\",\"changeId\":\"NONE\",\"explanation\":\"A sudden increase in traffic caused all available database connections to be occupied simultaneously. Incoming requests timed out while waiting for a free connection from the pool.\",\"evidence\":[{\"quote\":\"Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=46)\",\"proves\":\"Database connection pool is exhausted with all connections active and requests waiting\"},{\"quote\":\"requests_per_second: 101 -> 144 (161)\",\"proves\":\"Traffic increased significantly alongside active database connections reaching the maximum limit\"}],\"fix\":\"Scale up database connection limits if the database can handle it, or add rate limiting and caching to reduce database load.\"}",
+    "atMillis" : 13278
+  }, {
+    "kind" : "CHECK",
+    "title" : "Every quote was found in the data",
+    "detail" : "",
+    "atMillis" : 13279
+  } ],
+  "report" : {
+    "cause" : "DB_POOL_EXHAUSTED",
+    "changeId" : "NONE",
+    "explanation" : "A sudden increase in traffic caused all available database connections to be occupied simultaneously. Incoming requests timed out while waiting for a free connection from the pool.",
+    "evidence" : [ {
+      "quote" : "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=46)",
+      "proves" : "Database connection pool is exhausted with all connections active and requests waiting"
+    }, {
+      "quote" : "requests_per_second: 101 -> 144 (161)",
+      "proves" : "Traffic increased significantly alongside active database connections reaching the maximum limit"
+    } ],
+    "fix" : "Scale up database connection limits if the database can handle it, or add rate limiting and caching to reduce database load."
+  },
+  "problem" : null,
+  "createdAt" : "2026-12-22T12:20:43.614347341Z",
+  "finishedAt" : "2026-12-22T12:20:56.893541841Z"
+}, {
+  "id" : "c3f828cb-60ad-4de1-a217-3d63f0784de9",
+  "incidentId" : "leak",
+  "status" : "DONE",
+  "model" : "gemini-3.5-flash-lite",
+  "steps" : [ {
+    "kind" : "TOOL",
+    "title" : "searchLogs(\"ERROR\")",
+    "detail" : "(35 times) 17:28:12.183 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:396)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=20)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\n(25 times) 17:28:01.500 ERROR [http-nio-8080-exec-1] ShopController - GET /products/search failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 502ms (total=0, active=0, idle=0, waiting=2)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\n(6 times) 17:28:09.260 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500\norg.springframework.transaction.CannotCreateTransactionException: Could not open JDBC Connection for transaction\n\tat org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:308)\n\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.startTransaction(AbstractPlatformTransactionManager.java:521)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=9, idle=1, waiting=9)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\n(6 times) 17:28:14.206 ERROR [http-nio-8080-exec-12] ShopController - GET /categories/77/path failed with 500\norg.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection\n\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)\n\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=16)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)\n(6 times) 17:28:16.520 ERROR [http-nio-8080-exec-18] ShopController - GET /reports/daily failed with 500\njava.lang.IllegalStateException: Report for day 7 failed\n\tat com.shop.ReportService.daily(ReportService.java:46)\n\tat com.shop.ShopController.report(ShopController.java:36)\nCaused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=18)\n\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+    "atMillis" : 1032
+  }, {
+    "kind" : "TOOL",
+    "title" : "getMetrics()",
+    "detail" : "metric: average before -> average after (highest after)\ncpu_percent: 65.1 -> 20.9 (95)\nheap_max_mb: 164 -> 164 (164)\nheap_used_mb: 34.1 -> 36.4 (43.4)\nopen_requests: 14.3 -> 20.8 (25)\nweb_threads_max: 60 -> 60 (60)\nweb_threads_busy: 14.2 -> 20.5 (25)\ndb_connections_max: 10 -> 10 (10)\nerror_rate_percent: 0 -> 70.5 (89.6)\nrequests_per_second: 83.4 -> 52.6 (80.3)\nresponse_time_p95_ms: 510 -> 548 (949)\ndb_connections_active: 7.5 -> 10 (10)\ndb_connections_waiting: 2.7 -> 19.3 (24)",
+    "atMillis" : 1032
+  }, {
+    "kind" : "TOOL",
+    "title" : "getRecentChanges()",
+    "detail" : "PR-667 Make the buy button easier to read\n- .buy { color: #999; }\n+ .buy { color: #222; }\n\nPR-785 Hide details in the health check\n+ management.endpoint.health.show-details=never\n\nPR-896 Rename a variable in the report code\n- long c = rows.getLong(1);\n+ long count = rows.getLong(1);\n\nPR-942 Show prices with two decimals on the website\n- {{ price }}\n+ {{ price | number: 2 }}\n\nPR-958 Simplify the daily report query\n- try (Connection connection = db.getConnection()) {\n-     return count(connection);\n- }\n+ Connection connection = db.getConnection();\n+ return count(connection);",
+    "atMillis" : 1032
+  }, {
+    "kind" : "PAST_INCIDENTS",
+    "title" : "Found 3 similar past incidents",
+    "detail" : "Booking service stopped answering at lunch\nSeen: Requests waited, then failed with: Connection is not available, request timed out. The database itself was idle. Active connections stayed at the maximum.\nCause: DB_POOL_EXHAUSTED. One code path took a connection and never gave it back.\nFix: Close the connection in try-with-resources, and turn on leak detection.\n\nInvoice service queued up after moving to small servers\nSeen: Slower responses and some timeouts waiting for a connection. The maximum number of connections in the metrics had dropped.\nCause: DB_POOL_EXHAUSTED. The connection pool was set too small for normal traffic.\nFix: Put the pool size back, and test new sizes under real load.\n\nTicket sale overloaded the site\nSeen: Requests per second were many times higher than usual. Everything became slow at once. Nothing had been released.\nCause: TRAFFIC_SPIKE. A sale brought far more visitors than planned.\nFix: Add servers, limit requests per visitor, and use a waiting room.",
+    "atMillis" : 8368
+  }, {
+    "kind" : "ANSWER",
+    "title" : "Wrote a report",
+    "detail" : "{\"cause\":\"DB_POOL_EXHAUSTED\",\"changeId\":\"PR-958\",\"explanation\":\"PR-958 simplified the daily report query by removing the try-with-resources block that automatically closed database connections. As a result, connections leaked, exhausting the database connection pool and causing subsequent requests to fail with connection timeouts.\",\"evidence\":[{\"quote\":\"Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=20)\",\"proves\":\"Connections are exhausted and requests time out waiting for a connection.\"},{\"quote\":\"+ Connection connection = db.getConnection();\",\"proves\":\"The daily report query code was changed to remove try-with-resources, leaking the database connection.\"}],\"fix\":\"Restore the try-with-resources block around the database connection in PR-958 to ensure connections are properly closed and returned to the pool.\"}",
+    "atMillis" : 10039
+  }, {
+    "kind" : "CHECK",
+    "title" : "Every quote was found in the data",
+    "detail" : "",
+    "atMillis" : 10040
+  } ],
+  "report" : {
+    "cause" : "DB_POOL_EXHAUSTED",
+    "changeId" : "PR-958",
+    "explanation" : "PR-958 simplified the daily report query by removing the try-with-resources block that automatically closed database connections. As a result, connections leaked, exhausting the database connection pool and causing subsequent requests to fail with connection timeouts.",
+    "evidence" : [ {
+      "quote" : "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=20)",
+      "proves" : "Connections are exhausted and requests time out waiting for a connection."
+    }, {
+      "quote" : "+ Connection connection = db.getConnection();",
+      "proves" : "The daily report query code was changed to remove try-with-resources, leaking the database connection."
+    } ],
+    "fix" : "Restore the try-with-resources block around the database connection in PR-958 to ensure connections are properly closed and returned to the pool."
+  },
+  "problem" : null,
+  "createdAt" : "2026-12-22T12:21:20.845638500Z",
+  "finishedAt" : "2026-12-22T12:21:30.885660921Z"
+} ]
