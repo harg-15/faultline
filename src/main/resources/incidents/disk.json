@@ -2,7 +2,7 @@
  "id": "disk",
  "title": "Orders fail a while after the release",
  "symptom": "Orders worked at first. Then every one failed.",
- "failureStartsAtSecond": 28,
+ "failureStartsAtSecond": 32,
  "releasedDuringIncident": true,
  "changes": [
   {
@@ -40,47 +40,43 @@
   "open_requests": [
    [
     3,
-    14
-   ],
-   [
-    6,
-    18
-   ],
-   [
-    9,
-    10
-   ],
-   [
-    12,
-    12
-   ],
-   [
-    15,
-    14
-   ],
-   [
-    18,
-    7
-   ],
-   [
-    30,
-    15
-   ],
-   [
-    33,
-    15
-   ],
-   [
-    36,
     16
    ],
    [
+    6,
+    12
+   ],
+   [
+    9,
+    12
+   ],
+   [
+    12,
+    16
+   ],
+   [
+    15,
+    16
+   ],
+   [
+    18,
+    9
+   ],
+   [
+    33,
+    17
+   ],
+   [
+    36,
+    12
+   ],
+   [
     39,
-    11
+    9
    ],
    [
     42,
-    10
+    7
    ],
    [
     45,
@@ -96,101 +92,105 @@
    ],
    [
     54,
-    10
-   ],
-   [
-    57,
     13
    ],
    [
+    57,
+    11
+   ],
+   [
     60,
-    8
+    16
    ],
    [
     63,
-    8
+    20
    ],
    [
     66,
-    12
+    13
+   ],
+   [
+    69,
+    14
    ]
   ],
   "heap_used_mb": [
    [
     3,
-    39.8
+    37.0
    ],
    [
     6,
-    38.9
+    32.7
    ],
    [
     9,
-    33.4
+    39.7
    ],
    [
     12,
-    31.0
+    35.3
    ],
    [
     15,
-    41.1
+    29.9
    ],
    [
     18,
-    37.3
-   ],
-   [
-    30,
-    32.0
+    37.2
    ],
    [
     33,
-    39.2
+    39.3
    ],
    [
     36,
-    41.4
+    42.1
    ],
    [
     39,
-    34.6
+    36.3
    ],
    [
     42,
-    37.4
+    27.4
    ],
    [
     45,
-    41.1
+    41.7
    ],
    [
     48,
-    31.2
+    42.8
    ],
    [
     51,
-    32.3
+    28.2
    ],
    [
     54,
-    33.7
+    31.8
    ],
    [
     57,
-    34.6
+    34.4
    ],
    [
     60,
-    36.6
+    38.1
    ],
    [
     63,
-    37.1
+    40.4
    ],
    [
     66,
-    37.7
+    42.4
+   ],
+   [
+    69,
+    43.8
    ]
   ],
   "heap_max_mb": [
@@ -219,10 +219,6 @@
     164.4
    ],
    [
-    30,
-    164.4
-   ],
-   [
     33,
     164.4
    ],
@@ -268,41 +264,41 @@
    ],
    [
     66,
+    164.4
+   ],
+   [
+    69,
     164.4
    ]
   ],
   "db_connections_active": [
    [
     3,
-    7.0
+    8.0
    ],
    [
     6,
-    10.0
+    4.0
    ],
    [
     9,
-    3.0
+    9.0
    ],
    [
     12,
-    7.0
+    8.0
    ],
    [
     15,
-    7.0
+    10.0
    ],
    [
     18,
-    3.0
-   ],
-   [
-    30,
-    10.0
+    7.0
    ],
    [
     33,
-    10.0
+    8.0
    ],
    [
     36,
@@ -310,43 +306,47 @@
    ],
    [
     39,
-    7.0
+    2.0
    ],
    [
     42,
-    5.0
-   ],
-   [
-    45,
-    4.0
-   ],
-   [
-    48,
-    4.0
-   ],
-   [
-    51,
-    5.0
-   ],
-   [
-    54,
-    5.0
-   ],
-   [
-    57,
-    8.0
-   ],
-   [
-    60,
     6.0
    ],
    [
-    63,
+    45,
+    6.0
+   ],
+   [
+    48,
     3.0
    ],
    [
-    66,
+    51,
     4.0
+   ],
+   [
+    54,
+    9.0
+   ],
+   [
+    57,
+    5.0
+   ],
+   [
+    60,
+    8.0
+   ],
+   [
+    63,
+    10.0
+   ],
+   [
+    66,
+    8.0
+   ],
+   [
+    69,
+    7.0
    ]
   ],
   "db_connections_waiting": [
@@ -356,7 +356,7 @@
    ],
    [
     6,
-    6.0
+    0.0
    ],
    [
     9,
@@ -375,12 +375,8 @@
     0.0
    ],
    [
-    30,
-    0.0
-   ],
-   [
     33,
-    3.0
+    0.0
    ],
    [
     36,
@@ -420,10 +416,14 @@
    ],
    [
     63,
-    0.0
+    6.0
    ],
    [
     66,
+    0.0
+   ],
+   [
+    69,
     0.0
    ]
   ],
@@ -453,10 +453,6 @@
     10.0
    ],
    [
-    30,
-    10.0
-   ],
-   [
     33,
     10.0
    ],
@@ -502,85 +498,89 @@
    ],
    [
     66,
+    10.0
+   ],
+   [
+    69,
     10.0
    ]
   ],
   "web_threads_busy": [
    [
     3,
-    14.0
+    8.0
    ],
    [
     6,
-    18.0
+    9.0
    ],
    [
     9,
-    10.0
-   ],
-   [
-    12,
-    12.0
-   ],
-   [
-    15,
-    14.0
-   ],
-   [
-    18,
-    8.0
-   ],
-   [
-    30,
-    17.0
-   ],
-   [
-    33,
-    16.0
-   ],
-   [
-    36,
     15.0
    ],
    [
-    39,
-    10.0
+    12,
+    15.0
    ],
    [
-    42,
-    9.0
+    15,
+    16.0
    ],
    [
-    45,
-    11.0
-   ],
-   [
-    48,
-    8.0
-   ],
-   [
-    51,
-    9.0
-   ],
-   [
-    54,
-    10.0
-   ],
-   [
-    57,
+    18,
     13.0
    ],
    [
-    60,
+    33,
+    13.0
+   ],
+   [
+    36,
     11.0
    ],
    [
-    63,
+    39,
     8.0
    ],
    [
+    42,
+    8.0
+   ],
+   [
+    45,
+    10.0
+   ],
+   [
+    48,
+    7.0
+   ],
+   [
+    51,
+    10.0
+   ],
+   [
+    54,
+    14.0
+   ],
+   [
+    57,
+    10.0
+   ],
+   [
+    60,
+    15.0
+   ],
+   [
+    63,
+    22.0
+   ],
+   [
     66,
-    12.0
+    13.0
+   ],
+   [
+    69,
+    14.0
    ]
   ],
   "web_threads_max": [
@@ -609,10 +609,6 @@
     60.0
    ],
    [
-    30,
-    60.0
-   ],
-   [
     33,
     60.0
    ],
@@ -658,159 +654,163 @@
    ],
    [
     66,
+    60.0
+   ],
+   [
+    69,
     60.0
    ]
   ],
   "cpu_percent": [
    [
     3,
-    93.4
+    75.9
    ],
    [
     6,
-    32.8
+    80.5
    ],
    [
     9,
-    21.0
+    70.2
    ],
    [
     12,
-    23.3
+    45.8
    ],
    [
     15,
-    24.8
+    41.0
    ],
    [
     18,
-    19.7
-   ],
-   [
-    30,
-    96.3
+    43.8
    ],
    [
     33,
-    52.7
+    99.3
    ],
    [
     36,
-    29.5
+    87.1
    ],
    [
     39,
-    24.2
+    51.4
    ],
    [
     42,
-    35.8
+    30.7
    ],
    [
     45,
-    30.8
+    50.3
    ],
    [
     48,
-    21.5
+    44.5
    ],
    [
     51,
-    17.3
+    44.2
    ],
    [
     54,
-    18.0
+    32.8
    ],
    [
     57,
-    27.0
+    44.2
    ],
    [
     60,
-    15.7
+    33.7
    ],
    [
     63,
-    17.7
+    22.0
    ],
    [
     66,
-    15.0
+    24.0
+   ],
+   [
+    69,
+    19.7
    ]
   ],
   "requests_per_second": [
    [
     3,
-    98.3
+    68.0
    ],
    [
     6,
-    101.0
+    85.7
    ],
    [
     9,
-    89.3
+    102.0
    ],
    [
     12,
-    105.7
+    101.0
    ],
    [
     15,
-    109.7
+    100.7
    ],
    [
     18,
-    98.3
-   ],
-   [
-    33,
-    96.7
+    102.0
    ],
    [
     36,
-    86.0
+    98.7
    ],
    [
     39,
-    109.3
+    104.3
    ],
    [
     42,
-    99.3
+    95.3
    ],
    [
     45,
-    103.3
+    91.3
    ],
    [
     48,
-    106.7
+    95.3
    ],
    [
     51,
-    100.0
+    105.7
    ],
    [
     54,
-    94.0
+    108.3
    ],
    [
     57,
-    113.0
+    97.0
    ],
    [
     60,
-    96.7
+    102.7
    ],
    [
     63,
-    99.7
+    97.3
    ],
    [
     66,
-    102.3
+    101.0
+   ],
+   [
+    69,
+    99.3
    ]
   ],
   "error_rate_percent": [
@@ -839,10 +839,6 @@
     0.0
    ],
    [
-    33,
-    0.0
-   ],
-   [
     36,
     0.0
    ],
@@ -852,169 +848,175 @@
    ],
    [
     42,
-    49.3
+    0.0
    ],
    [
     45,
-    51.6
+    35.8
    ],
    [
     48,
-    45.6
+    52.1
    ],
    [
     51,
-    49.0
+    47.6
    ],
    [
     54,
-    54.3
+    48.3
    ],
    [
     57,
-    47.8
+    54.3
    ],
    [
     60,
-    53.1
+    51.9
    ],
    [
     63,
-    47.8
+    54.8
    ],
    [
     66,
-    46.6
+    50.5
+   ],
+   [
+    69,
+    51.3
    ]
   ],
   "response_time_p95_ms": [
    [
     3,
-    443.9
+    317.8
    ],
    [
     6,
-    340.7
+    448.1
    ],
    [
     9,
-    550.1
+    377.6
    ],
    [
     12,
-    335.1
+    358.1
    ],
    [
     15,
-    333.7
+    400.3
    ],
    [
     18,
-    418.3
-   ],
-   [
-    33,
-    398.1
+    401.9
    ],
    [
     36,
-    487.8
+    433.4
    ],
    [
     39,
-    364.2
+    393.1
    ],
    [
     42,
-    398.8
+    452.7
    ],
    [
     45,
-    339.7
+    463.9
    ],
    [
     48,
-    371.4
+    472.1
    ],
    [
     51,
-    473.7
+    374.2
    ],
    [
     54,
-    454.0
+    328.6
    ],
    [
     57,
-    324.2
+    514.9
    ],
    [
     60,
-    432.4
+    360.2
    ],
    [
     63,
-    460.0
+    387.8
    ],
    [
     66,
-    433.5
+    489.3
+   ],
+   [
+    69,
+    444.0
    ]
   ]
  },
  "log": [
-  "16:47:34.459 WARN  [http-nio-8080-exec-2] ShopController - GET /categories/77/path not found",
-  "16:47:34.463 WARN  [http-nio-8080-exec-14] ShopController - GET /categories/77/path not found",
-  "16:47:34.560 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5002 placed by neel, total 91, payment pay_566695",
-  "16:47:34.593 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-5007 placed by neel, total 148, payment pay_709881",
-  "16:47:34.660 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5008 placed by vikram, total 123, payment pay_814160",
-  "16:47:34.677 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-5010 placed by tara, total 93, payment pay_354246",
-  "16:47:34.699 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5004 placed by tara, total 560, payment pay_555649",
-  "16:47:34.760 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-5011 placed by tara, total 285, payment pay_475784",
-  "16:47:35.469 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-5045 placed by ishaan, total 266, payment pay_428546",
-  "16:47:35.578 INFO  [http-nio-8080-exec-21] ReportService - Report for day 11 rendered",
-  "16:47:35.775 WARN  [http-nio-8080-exec-17] ShopController - GET /categories/77/path not found",
-  "16:47:35.857 INFO  [http-nio-8080-exec-9] ReportService - Report for day 29 rendered",
-  "16:47:35.900 WARN  [http-nio-8080-exec-10] ShopController - GET /categories/77/path not found",
-  "16:47:36.241 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5082 placed by ishaan, total 517, payment pay_538962",
-  "16:47:36.387 INFO  [http-nio-8080-exec-17] ReportService - Report for day 16 rendered",
-  "16:47:36.441 INFO  [http-nio-8080-exec-20] ReportService - Report for day 18 rendered",
-  "16:47:36.616 INFO  [http-nio-8080-exec-26] ReportService - Report for day 19 rendered",
-  "16:47:36.851 WARN  [http-nio-8080-exec-3] ShopController - GET /categories/77/path not found",
-  "16:47:36.940 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-5123 placed by zoya, total 229, payment pay_422665",
-  "16:47:36.970 WARN  [http-nio-8080-exec-29] ShopController - GET /categories/77/path not found",
-  "16:47:37.258 INFO  [http-nio-8080-exec-11] ReportService - Report for day 24 rendered",
-  "16:47:37.703 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-5150 placed by ishaan, total 793, payment pay_824957",
-  "16:47:38.623 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5205 placed by zoya, total 558, payment pay_462214",
-  "16:47:39.296 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5241 placed by ishaan, total 292, payment pay_457587",
-  "16:47:40.092 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5285 placed by zoya, total 267, payment pay_205000",
-  "16:47:41.224 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5314 placed by tara, total 610, payment pay_867434",
-  "16:47:42.123 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5363 placed by zoya, total 825, payment pay_906265",
-  "16:47:42.754 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-5396 placed by zoya, total 766, payment pay_033583",
-  "16:47:43.575 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-5438 placed by zoya, total 745, payment pay_101595",
-  "16:47:44.298 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5484 placed by asha, total 481, payment pay_816868",
-  "16:47:45.113 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5519 placed by tara, total 710, payment pay_524063",
-  "16:47:45.913 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5562 placed by zoya, total 711, payment pay_184199",
-  "16:47:46.129 WARN  [http-nio-8080-exec-8] ShopController - GET /categories/77/path not found",
-  "16:47:46.737 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5599 placed by tara, total 829, payment pay_822158",
-  "16:47:47.395 INFO  [http-nio-8080-exec-27] OrderService - Order ORD-5646 placed by tara, total 159, payment pay_913134",
-  "16:47:48.139 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5685 placed by tara, total 275, payment pay_790595",
-  "16:47:48.909 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5713 placed by ishaan, total 735, payment pay_849980",
-  "16:47:49.736 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5765 placed by neel, total 714, payment pay_308155",
-  "16:47:50.408 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5810 placed by asha, total 103, payment pay_222788",
-  "16:47:50.976 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5843 placed by tara, total 133, payment pay_875592",
-  "16:47:52.014 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-5866 placed by tara, total 596, payment pay_774610",
-  "16:47:52.839 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5925 placed by vikram, total 473, payment pay_836459",
-  "16:47:53.503 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-5958 placed by zoya, total 722, payment pay_637922",
-  "16:47:54.316 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-5994 placed by neel, total 737, payment pay_673531",
-  "16:47:55.020 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...",
-  "16:47:55.026 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.",
-  "16:47:56.989 INFO  [main] ShopApplication - Starting ShopApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/shop.jar started by root in /)",
-  "16:47:56.994 INFO  [main] ShopApplication - No active profile set, falling back to 1 default profile: \"default\"",
-  "16:48:02.093 INFO  [main] ShopApplication - Started ShopApplication in 5.877 seconds (process running for 6.585)",
-  "16:48:02.680 INFO  [http-nio-8080-exec-19] HikariDataSource - HikariPool-1 - Starting...",
-  "16:48:02.736 INFO  [http-nio-8080-exec-19] HikariDataSource - HikariPool-1 - Start completed.",
-  "16:48:03.283 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
+  "17:32:04.882 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5025 placed by tara, total 149, payment pay_584476",
+  "17:32:04.949 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5026 placed by zoya, total 120, payment pay_449568",
+  "17:32:05.158 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5028 placed by ishaan, total 125, payment pay_851376",
+  "17:32:05.202 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5027 placed by vikram, total 361, payment pay_266643",
+  "17:32:05.334 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5029 placed by zoya, total 689, payment pay_639991",
+  "17:32:05.349 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5030 placed by ishaan, total 766, payment pay_283271",
+  "17:32:05.539 INFO  [http-nio-8080-exec-2] ReportService - Report for day 19 rendered",
+  "17:32:06.149 INFO  [http-nio-8080-exec-8] ReportService - Report for day 11 rendered",
+  "17:32:06.373 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5065 placed by zoya, total 255, payment pay_795647",
+  "17:32:06.474 INFO  [http-nio-8080-exec-2] ReportService - Report for day 29 rendered",
+  "17:32:07.101 INFO  [http-nio-8080-exec-12] ReportService - Report for day 16 rendered",
+  "17:32:07.119 INFO  [http-nio-8080-exec-11] ReportService - Report for day 2 rendered",
+  "17:32:07.236 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5109 placed by tara, total 317, payment pay_399020",
+  "17:32:07.398 INFO  [http-nio-8080-exec-17] ReportService - Report for day 20 rendered",
+  "17:32:08.246 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5141 placed by zoya, total 601, payment pay_680318",
+  "17:32:08.354 WARN  [http-nio-8080-exec-4] ShopController - GET /categories/77/path not found",
+  "17:32:08.606 WARN  [http-nio-8080-exec-14] ShopController - GET /categories/77/path not found",
+  "17:32:09.290 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5177 placed by neel, total 647, payment pay_425075",
+  "17:32:10.259 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5231 placed by neel, total 139, payment pay_296569",
+  "17:32:11.089 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5258 placed by vikram, total 491, payment pay_216940",
+  "17:32:11.861 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5309 placed by tara, total 102, payment pay_775879",
+  "17:32:12.759 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5341 placed by tara, total 871, payment pay_600579",
+  "17:32:13.423 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5382 placed by asha, total 511, payment pay_723627",
+  "17:32:14.236 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5419 placed by neel, total 806, payment pay_876294",
+  "17:32:14.604 WARN  [http-nio-8080-exec-18] ShopController - GET /categories/77/path not found",
+  "17:32:15.019 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5464 placed by tara, total 752, payment pay_614866",
+  "17:32:15.546 WARN  [http-nio-8080-exec-1] ShopController - GET /categories/77/path not found",
+  "17:32:15.817 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-5508 placed by vikram, total 247, payment pay_001342",
+  "17:32:16.298 WARN  [http-nio-8080-exec-6] ShopController - GET /categories/77/path not found",
+  "17:32:16.573 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5548 placed by tara, total 302, payment pay_112584",
+  "17:32:17.471 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5588 placed by neel, total 288, payment pay_141487",
+  "17:32:17.733 WARN  [http-nio-8080-exec-9] ShopController - GET /categories/77/path not found",
+  "17:32:18.313 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5622 placed by vikram, total 237, payment pay_494892",
+  "17:32:19.142 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5664 placed by tara, total 635, payment pay_411940",
+  "17:32:20.116 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5707 placed by ishaan, total 250, payment pay_615906",
+  "17:32:20.805 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5748 placed by asha, total 206, payment pay_941474",
+  "17:32:21.629 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5789 placed by ishaan, total 263, payment pay_426285",
+  "17:32:22.434 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-5820 placed by zoya, total 396, payment pay_534002",
+  "17:32:23.176 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5858 placed by asha, total 257, payment pay_041732",
+  "17:32:24.122 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-5882 placed by vikram, total 698, payment pay_240074",
+  "17:32:25.347 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...",
+  "17:32:25.354 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.",
+  "17:32:27.773 INFO  [main] ShopApplication - Starting ShopApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/shop.jar started by root in /)",
+  "17:32:27.781 INFO  [main] ShopApplication - No active profile set, falling back to 1 default profile: \"default\"",
+  "17:32:34.251 INFO  [main] ShopApplication - Started ShopApplication in 7.492 seconds (process running for 8.342)",
+  "17:32:34.679 INFO  [http-nio-8080-exec-2] HikariDataSource - HikariPool-1 - Starting...",
+  "17:32:34.711 INFO  [http-nio-8080-exec-2] HikariDataSource - HikariPool-1 - Start completed.",
+  "17:32:35.207 WARN  [http-nio-8080-exec-4] CatalogService - Slow query took 540 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
+  "17:32:35.209 WARN  [http-nio-8080-exec-2] CatalogService - Slow query took 542 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
+  "17:32:35.212 WARN  [http-nio-8080-exec-3] CatalogService - Slow query took 545 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
+  "17:32:35.237 WARN  [http-nio-8080-exec-1] CatalogService - Slow query took 570 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
+  "17:32:37.239 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5952 placed by asha, total 147, payment pay_853563",
+  "17:32:37.259 WARN  [http-nio-8080-exec-27] CatalogService - Slow query took 520 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
+  "17:32:37.265 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
   "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
   "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:396)",
@@ -1022,29 +1024,43 @@
   "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:490)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:522)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:528)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=5, active=5, idle=0, waiting=16)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=4)",
   "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
   "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
   "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
-  "16:48:03.855 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-6044 placed by ishaan, total 535, payment pay_827072",
-  "16:48:04.638 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-6073 placed by ishaan, total 527, payment pay_673554",
-  "16:48:05.474 INFO  [http-nio-8080-exec-30] OrderService - Order ORD-6117 placed by vikram, total 683, payment pay_257734",
-  "16:48:06.143 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-6161 placed by neel, total 232, payment pay_447144",
-  "16:48:06.989 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-6208 placed by neel, total 261, payment pay_067995",
-  "16:48:07.724 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-6247 placed by vikram, total 550, payment pay_657036",
-  "16:48:08.515 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-6288 placed by ishaan, total 154, payment pay_222444",
-  "16:48:09.348 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-6311 placed by tara, total 715, payment pay_119241",
-  "16:48:10.193 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-6366 placed by ishaan, total 100, payment pay_833365",
-  "16:48:10.937 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-6406 placed by zoya, total 282, payment pay_950318",
-  "16:48:11.556 INFO  [http-nio-8080-exec-17] ReportService - Report for day 20 rendered",
-  "16:48:11.731 INFO  [http-nio-8080-exec-30] OrderService - Order ORD-6444 placed by tara, total 155, payment pay_020761",
-  "16:48:11.928 WARN  [http-nio-8080-exec-18] ShopController - GET /categories/77/path not found",
-  "16:48:12.531 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-6471 placed by tara, total 800, payment pay_011093",
-  "16:48:13.460 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-6526 placed by neel, total 143, payment pay_676674",
-  "16:48:13.536 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
-  "java.io.UncheckedIOException: Could not write invoice ORD-6529",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:107)",
+  "17:32:37.265 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:396)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:480)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:490)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:522)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:528)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=5)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
+  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:107)",
+  "17:32:37.962 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5981 placed by asha, total 485, payment pay_968776",
+  "17:32:38.700 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-6025 placed by zoya, total 258, payment pay_524742",
+  "17:32:39.602 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-6069 placed by ishaan, total 551, payment pay_920413",
+  "17:32:40.366 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-6108 placed by asha, total 257, payment pay_234608",
+  "17:32:40.367 WARN  [http-nio-8080-exec-13] ShopController - GET /categories/77/path not found",
+  "17:32:41.260 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-6145 placed by zoya, total 581, payment pay_906560",
+  "17:32:42.026 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-6186 placed by asha, total 692, payment pay_193608",
+  "17:32:42.813 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-6197 placed by tara, total 674, payment pay_110882",
+  "17:32:43.588 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-6265 placed by tara, total 94, payment pay_547615",
+  "17:32:44.416 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-6302 placed by tara, total 804, payment pay_316429",
+  "17:32:45.384 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-6352 placed by asha, total 119, payment pay_464375",
+  "17:32:46.181 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-6391 placed by tara, total 121, payment pay_060795",
+  "17:32:46.836 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-6428 placed by zoya, total 272, payment pay_545952",
+  "17:32:47.660 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6461",
   "\tat com.shop.OrderService.writeInvoice(OrderService.java:74)",
   "\tat com.shop.OrderService.place(OrderService.java:56)",
   "\tat com.shop.ShopController.order(ShopController.java:33)",
@@ -1057,70 +1073,212 @@
   "\tat java.base/sun.nio.ch.IOUtil.writeFromNativeBuffer(Unknown Source)",
   "\tat java.base/sun.nio.ch.IOUtil.write(Unknown Source)",
   "\tat java.base/sun.nio.ch.IOUtil.write(Unknown Source)",
-  "16:48:13.557 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
-  "16:48:13.560 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
-  "16:48:13.597 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:48:13.623 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
-  "16:48:13.926 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
-  "16:48:14.500 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
-  "16:48:14.987 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
-  "16:48:15.397 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
-  "16:48:15.902 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
-  "16:48:16.323 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
-  "16:48:16.819 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
-  "16:48:17.319 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:48:17.780 ERROR [http-nio-8080-exec-30] ShopController - POST /orders failed with 500",
-  "16:48:18.200 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:48:18.745 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
-  "16:48:19.205 ERROR [http-nio-8080-exec-30] ShopController - POST /orders failed with 500",
-  "16:48:19.644 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:48:20.114 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
-  "16:48:20.802 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
-  "16:48:21.271 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
-  "16:48:21.693 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
-  "16:48:21.985 WARN  [http-nio-8080-exec-8] ShopController - GET /categories/77/path not found",
-  "16:48:22.263 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
-  "16:48:22.724 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
-  "16:48:23.362 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
-  "16:48:23.896 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
-  "16:48:24.340 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:48:24.865 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
-  "16:48:25.300 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
-  "16:48:25.818 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
-  "16:48:26.177 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:48:26.659 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:48:27.303 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
-  "16:48:27.763 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:48:28.220 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:48:28.723 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
-  "16:48:29.197 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
-  "16:48:29.612 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
-  "16:48:29.986 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
-  "16:48:30.399 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
-  "16:48:30.937 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
-  "16:48:31.466 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:48:32.179 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
-  "16:48:32.586 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
-  "16:48:33.007 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
-  "16:48:33.531 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:48:34.006 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
-  "16:48:34.404 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
-  "16:48:35.113 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:48:35.299 WARN  [http-nio-8080-exec-2] ShopController - GET /categories/77/path not found",
-  "16:48:35.659 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
-  "16:48:36.168 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
-  "16:48:36.663 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
-  "16:48:37.031 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
-  "16:48:37.652 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:48:38.163 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:48:38.639 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
-  "16:48:39.055 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
-  "16:48:39.560 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
-  "16:48:40.244 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
-  "16:48:40.673 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:48:41.361 ERROR [http-nio-8080-exec-30] ShopController - POST /orders failed with 500",
-  "16:48:41.891 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
-  "16:48:42.439 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500"
+  "\tat java.base/sun.nio.ch.FileChannelImpl.write(Unknown Source)",
+  "17:32:47.682 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6435",
+  "\tat com.shop.OrderService.writeInvoice(OrderService.java:74)",
+  "\tat com.shop.OrderService.place(OrderService.java:56)",
+  "\tat com.shop.ShopController.order(ShopController.java:33)",
+  "\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)",
+  "\tat java.base/java.lang.reflect.Method.invoke(Unknown Source)",
+  "\tat org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:241)",
+  "Caused by: java.io.IOException: No space left on device",
+  "\tat java.base/sun.nio.ch.UnixFileDispatcherImpl.write0(Native Method)",
+  "\tat java.base/sun.nio.ch.UnixFileDispatcherImpl.write(Unknown Source)",
+  "\tat java.base/sun.nio.ch.IOUtil.writeFromNativeBuffer(Unknown Source)",
+  "\tat java.base/sun.nio.ch.IOUtil.write(Unknown Source)",
+  "\tat java.base/sun.nio.ch.IOUtil.write(Unknown Source)",
+  "\tat java.base/sun.nio.ch.FileChannelImpl.write(Unknown Source)",
+  "17:32:47.696 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6464",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:47.739 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6466",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:47.755 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6467",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:47.758 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6465",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:48.055 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6478",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:48.631 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6509",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:49.130 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6535",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:49.653 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6558",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:50.276 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6576",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:50.726 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6609",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:51.157 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6625",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:51.705 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6647",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:51.780 WARN  [http-nio-8080-exec-10] ShopController - GET /categories/77/path not found",
+  "17:32:52.124 INFO  [http-nio-8080-exec-8] ReportService - Report for day 16 rendered",
+  "17:32:52.223 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6670",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:52.674 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6695",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:53.308 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6739",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:53.773 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6758",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:54.266 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6784",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:54.702 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6790",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:55.203 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6831",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:55.660 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6855",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:56.178 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6885",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:56.651 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6898",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:57.106 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6925",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:57.546 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6944",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:58.019 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6971",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:58.558 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-6996",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:59.021 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7035",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:32:59.531 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7056",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:00.022 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7086",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:00.462 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7112",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:00.905 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7122",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:00.955 WARN  [http-nio-8080-exec-16] ShopController - GET /categories/77/path not found",
+  "17:33:01.443 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7155",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:01.922 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7183",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:02.303 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7209",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:02.807 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7225",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:03.250 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7257",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:03.662 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7277",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:04.238 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7304",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:04.631 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7337",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:05.019 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7354",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:05.414 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7379",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:05.978 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7406",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:06.477 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7419",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:07.028 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7452",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:07.370 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7455",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:07.829 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7509",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:08.422 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7537",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:08.888 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7561",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:09.457 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7578",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:09.926 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7610",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:10.369 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7632",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:10.868 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7657",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:11.400 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7675",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:11.907 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7708",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:12.374 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7733",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:12.956 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7751",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:13.396 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7775",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:13.803 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7803",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:14.358 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7828",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:14.414 WARN  [http-nio-8080-exec-6] ShopController - GET /categories/77/path not found",
+  "17:33:14.944 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7860",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:15.409 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7880",
+  "Caused by: java.io.IOException: No space left on device",
+  "17:33:15.955 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "java.io.UncheckedIOException: Could not write invoice ORD-7909",
+  "Caused by: java.io.IOException: No space left on device"
  ],
  "answer": {
   "category": "DISK_FULL",

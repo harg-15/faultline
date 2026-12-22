@@ -40,27 +40,27 @@
   "open_requests": [
    [
     3,
-    12
+    16
    ],
    [
     6,
-    15
+    16
    ],
    [
     9,
-    20
+    13
    ],
    [
     12,
-    15
+    13
    ],
    [
     15,
-    11
+    14
    ],
    [
     18,
-    9
+    10
    ],
    [
     21,
@@ -72,19 +72,19 @@
    ],
    [
     27,
-    27
+    23
    ],
    [
     30,
-    22
+    24
    ],
    [
     33,
-    26
+    28
    ],
    [
     36,
-    30
+    28
    ],
    [
     39,
@@ -92,113 +92,113 @@
    ],
    [
     42,
-    22
+    23
    ],
    [
     45,
-    24
+    25
    ],
    [
     48,
-    25
+    27
    ],
    [
     51,
-    22
+    24
    ],
    [
     54,
-    26
+    24
    ],
    [
     57,
-    25
+    29
    ],
    [
     60,
-    23
+    25
    ]
   ],
   "heap_used_mb": [
    [
     3,
-    35.5
+    37.2
    ],
    [
     6,
-    33.7
+    34.2
    ],
    [
     9,
-    40.2
+    38.7
    ],
    [
     12,
-    36.3
+    32.5
    ],
    [
     15,
-    31.5
+    37.7
    ],
    [
     18,
-    39.5
+    32.3
    ],
    [
     21,
-    32.3
+    33.6
    ],
    [
     24,
-    39.5
+    40.2
    ],
    [
     27,
-    35.8
+    37.7
    ],
    [
     30,
-    28.6
+    29.6
    ],
    [
     33,
-    36.2
+    36.8
    ],
    [
     36,
-    42.3
+    28.5
    ],
    [
     39,
-    34.7
+    35.5
    ],
    [
     42,
-    43.2
+    43.4
    ],
    [
     45,
-    34.7
+    35.2
    ],
    [
     48,
-    42.1
+    42.4
    ],
    [
     51,
-    33.4
+    34.2
    ],
    [
     54,
-    41.2
+    41.4
    ],
    [
     57,
-    32.3
+    32.4
    ],
    [
     60,
-    40.1
+    39.4
    ]
   ],
   "heap_max_mb": [
@@ -290,19 +290,19 @@
    ],
    [
     6,
-    8.0
+    7.0
    ],
    [
     9,
-    10.0
+    9.0
    ],
    [
     12,
-    10.0
+    6.0
    ],
    [
     15,
-    8.0
+    7.0
    ],
    [
     18,
@@ -314,7 +314,7 @@
    ],
    [
     24,
-    0.0
+    1.0
    ],
    [
     27,
@@ -322,7 +322,7 @@
    ],
    [
     30,
-    1.0
+    5.0
    ],
    [
     33,
@@ -334,19 +334,19 @@
    ],
    [
     39,
-    4.0
+    0.0
    ],
    [
     42,
-    1.0
+    0.0
    ],
    [
     45,
-    1.0
+    3.0
    ],
    [
     48,
-    1.0
+    0.0
    ],
    [
     51,
@@ -354,21 +354,21 @@
    ],
    [
     54,
-    0.0
+    2.0
    ],
    [
     57,
-    0.0
+    1.0
    ],
    [
     60,
-    2.0
+    0.0
    ]
   ],
   "db_connections_waiting": [
    [
     3,
-    2.0
+    1.0
    ],
    [
     6,
@@ -376,7 +376,7 @@
    ],
    [
     9,
-    8.0
+    0.0
    ],
    [
     12,
@@ -532,31 +532,31 @@
   "web_threads_busy": [
    [
     3,
-    19.0
+    12.0
    ],
    [
     6,
-    12.0
-   ],
-   [
-    9,
-    20.0
-   ],
-   [
-    12,
-    15.0
-   ],
-   [
-    15,
     11.0
    ],
    [
+    9,
+    15.0
+   ],
+   [
+    12,
+    13.0
+   ],
+   [
+    15,
+    13.0
+   ],
+   [
     18,
-    12.0
+    8.0
    ],
    [
     21,
-    29.0
+    30.0
    ],
    [
     24,
@@ -564,51 +564,51 @@
    ],
    [
     27,
-    25.0
+    23.0
    ],
    [
     30,
-    23.0
+    24.0
    ],
    [
     33,
-    26.0
+    27.0
    ],
    [
     36,
-    30.0
-   ],
-   [
-    39,
     28.0
    ],
    [
+    39,
+    27.0
+   ],
+   [
     42,
-    22.0
+    21.0
    ],
    [
     45,
-    23.0
+    27.0
    ],
    [
     48,
-    25.0
+    27.0
    ],
    [
     51,
-    22.0
+    24.0
    ],
    [
     54,
-    26.0
+    24.0
    ],
    [
     57,
-    25.0
+    29.0
    ],
    [
     60,
-    24.0
+    25.0
    ]
   ],
   "web_threads_max": [
@@ -696,165 +696,165 @@
   "cpu_percent": [
    [
     3,
-    98.7
+    75.3
    ],
    [
     6,
-    81.9
+    77.6
    ],
    [
     9,
-    54.2
+    63.1
    ],
    [
     12,
-    32.5
+    55.5
    ],
    [
     15,
-    42.7
+    64.5
    ],
    [
     18,
-    33.5
+    63.3
    ],
    [
     21,
-    24.3
+    41.8
    ],
    [
     24,
-    15.4
+    27.8
    ],
    [
     27,
-    13.3
+    21.5
    ],
    [
     30,
-    17.2
+    32.9
    ],
    [
     33,
-    9.5
+    17.9
    ],
    [
     36,
-    10.0
+    15.7
    ],
    [
     39,
-    5.7
+    23.9
    ],
    [
     42,
-    6.5
+    20.9
    ],
    [
     45,
-    11.7
+    22.8
    ],
    [
     48,
-    5.0
+    10.0
    ],
    [
     51,
-    10.8
+    9.8
    ],
    [
     54,
-    6.0
+    20.3
    ],
    [
     57,
-    5.3
+    23.3
    ],
    [
     60,
-    9.3
+    14.8
    ]
   ],
   "requests_per_second": [
    [
     3,
-    85.0
+    60.3
    ],
    [
     6,
-    98.7
+    79.7
    ],
    [
     9,
-    95.0
+    88.7
    ],
    [
     12,
-    101.7
+    91.7
    ],
    [
     15,
-    99.0
+    86.7
    ],
    [
     18,
-    104.0
+    96.0
    ],
    [
     21,
-    75.0
+    55.7
    ],
    [
     24,
-    23.0
+    18.7
    ],
    [
     27,
-    21.7
+    25.0
    ],
    [
     30,
-    29.0
-   ],
-   [
-    33,
-    22.7
-   ],
-   [
-    36,
-    16.0
-   ],
-   [
-    39,
-    25.3
-   ],
-   [
-    42,
     26.7
    ],
    [
-    45,
+    33,
+    20.3
+   ],
+   [
+    36,
+    21.0
+   ],
+   [
+    39,
+    21.7
+   ],
+   [
+    42,
     27.3
+   ],
+   [
+    45,
+    26.7
    ],
    [
     48,
-    23.3
+    22.0
    ],
    [
     51,
-    23.3
+    26.0
    ],
    [
     54,
-    22.7
+    22.3
    ],
    [
     57,
-    26.3
+    21.0
    ],
    [
     60,
-    27.3
+    21.7
    ]
   ],
   "error_rate_percent": [
@@ -888,187 +888,184 @@
    ],
    [
     24,
-    43.5
+    53.6
    ],
    [
     27,
-    53.8
+    54.7
    ],
    [
     30,
-    54.0
+    50.0
    ],
    [
     33,
-    52.9
+    57.4
    ],
    [
     36,
-    64.6
+    55.6
    ],
    [
     39,
-    50.0
+    52.3
    ],
    [
     42,
-    56.2
+    47.6
    ],
    [
     45,
-    42.7
+    48.8
    ],
    [
     48,
-    50.0
+    53.0
    ],
    [
     51,
-    52.9
+    48.7
    ],
    [
     54,
-    55.9
+    53.7
    ],
    [
     57,
-    43.0
+    58.7
    ],
    [
     60,
-    43.9
+    56.9
    ]
   ],
   "response_time_p95_ms": [
    [
     3,
-    523.9
+    405.3
    ],
    [
     6,
-    379.1
+    584.6
    ],
    [
     9,
-    370.7
+    464.2
    ],
    [
     12,
-    397.6
+    447.0
    ],
    [
     15,
-    438.3
+    469.2
    ],
    [
     18,
-    372.0
+    428.6
    ],
    [
     21,
-    322.6
+    602.1
    ],
    [
     24,
-    2530.3
+    2544.8
    ],
    [
     27,
-    2195.4
+    2209.1
    ],
    [
     30,
-    2172.1
+    2194.4
    ],
    [
     33,
-    2167.5
+    2290.1
    ],
    [
     36,
-    2173.3
+    2174.6
    ],
    [
     39,
-    2157.0
+    2188.2
    ],
    [
     42,
-    2155.4
+    2190.7
    ],
    [
     45,
-    2155.8
+    2166.4
    ],
    [
     48,
-    2200.9
+    2162.3
    ],
    [
     51,
-    2156.1
+    2163.0
    ],
    [
     54,
-    2185.5
+    2162.6
    ],
    [
     57,
-    2157.6
+    2164.6
    ],
    [
     60,
-    2181.6
+    2160.7
    ]
   ]
  },
  "log": [
-  "16:45:00.330 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5002 placed by zoya, total 154, payment pay_900960",
-  "16:45:00.432 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5006 placed by asha, total 105, payment pay_885555",
-  "16:45:00.455 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5008 placed by zoya, total 113, payment pay_678760",
-  "16:45:00.480 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5004 placed by vikram, total 543, payment pay_477417",
-  "16:45:00.480 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5005 placed by tara, total 204, payment pay_705955",
-  "16:45:00.530 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5013 placed by asha, total 158, payment pay_920756",
-  "16:45:01.336 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5036 placed by tara, total 834, payment pay_036919",
-  "16:45:01.539 INFO  [http-nio-8080-exec-1] ReportService - Report for day 13 rendered",
-  "16:45:01.731 INFO  [http-nio-8080-exec-23] ReportService - Report for day 19 rendered",
-  "16:45:02.150 WARN  [http-nio-8080-exec-24] ShopController - GET /categories/77/path not found",
-  "16:45:02.179 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5087 placed by tara, total 131, payment pay_780889",
-  "16:45:02.237 WARN  [http-nio-8080-exec-12] ShopController - GET /categories/77/path not found",
-  "16:45:02.282 WARN  [http-nio-8080-exec-24] ShopController - GET /categories/77/path not found",
-  "16:45:02.580 WARN  [http-nio-8080-exec-23] ShopController - GET /categories/77/path not found",
-  "16:45:02.996 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5125 placed by tara, total 134, payment pay_264694",
-  "16:45:03.433 INFO  [http-nio-8080-exec-9] ReportService - Report for day 10 rendered",
-  "16:45:03.562 WARN  [http-nio-8080-exec-15] ShopController - GET /categories/77/path not found",
-  "16:45:03.834 WARN  [http-nio-8080-exec-23] ShopController - GET /categories/77/path not found",
-  "16:45:03.971 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5166 placed by neel, total 714, payment pay_935298",
-  "16:45:04.739 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5198 placed by ishaan, total 732, payment pay_302538",
-  "16:45:05.432 INFO  [http-nio-8080-exec-2] ReportService - Report for day 22 rendered",
-  "16:45:05.469 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-5242 placed by neel, total 509, payment pay_611352",
-  "16:45:05.623 INFO  [http-nio-8080-exec-11] ReportService - Report for day 24 rendered",
-  "16:45:06.081 INFO  [http-nio-8080-exec-14] ReportService - Report for day 8 rendered",
-  "16:45:06.342 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5279 placed by ishaan, total 566, payment pay_418959",
-  "16:45:07.158 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5322 placed by neel, total 542, payment pay_775229",
-  "16:45:08.116 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5360 placed by ishaan, total 807, payment pay_373195",
-  "16:45:08.877 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-5396 placed by zoya, total 737, payment pay_852682",
-  "16:45:09.727 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-5437 placed by asha, total 771, payment pay_275625",
-  "16:45:10.593 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5484 placed by neel, total 109, payment pay_153434",
-  "16:45:11.337 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-5521 placed by neel, total 774, payment pay_560156",
-  "16:45:12.098 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-5568 placed by neel, total 109, payment pay_072353",
-  "16:45:12.859 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-5606 placed by zoya, total 115, payment pay_561640",
-  "16:45:13.791 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-5642 placed by ishaan, total 789, payment pay_679013",
-  "16:45:14.601 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5687 placed by tara, total 114, payment pay_391025",
-  "16:45:15.357 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5720 placed by asha, total 778, payment pay_808740",
-  "16:45:16.131 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5754 placed by vikram, total 577, payment pay_255676",
-  "16:45:16.879 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5808 placed by tara, total 264, payment pay_235657",
-  "16:45:17.721 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5827 placed by neel, total 222, payment pay_270603",
-  "16:45:18.478 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5884 placed by asha, total 124, payment pay_432085",
-  "16:45:19.156 WARN  [http-nio-8080-exec-12] ShopController - GET /categories/77/path not found",
-  "16:45:19.228 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-5918 placed by ishaan, total 224, payment pay_705805",
-  "16:45:20.066 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-5962 placed by zoya, total 123, payment pay_622457",
-  "16:45:22.225 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider call failed for order ORD-5975 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:22.227 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
-  "java.lang.IllegalStateException: Payment failed for order ORD-5975",
+  "17:29:06.263 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5027 placed by vikram, total 476, payment pay_496028",
+  "17:29:06.405 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5028 placed by vikram, total 558, payment pay_553615",
+  "17:29:06.410 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5029 placed by asha, total 128, payment pay_976607",
+  "17:29:06.466 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5030 placed by zoya, total 449, payment pay_679541",
+  "17:29:06.552 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5031 placed by neel, total 257, payment pay_019596",
+  "17:29:06.608 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5032 placed by asha, total 116, payment pay_310200",
+  "17:29:07.335 WARN  [http-nio-8080-exec-15] ShopController - GET /categories/77/path not found",
+  "17:29:07.989 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-5068 placed by neel, total 134, payment pay_316815",
+  "17:29:08.026 WARN  [http-nio-8080-exec-6] ShopController - GET /categories/77/path not found",
+  "17:29:08.410 WARN  [http-nio-8080-exec-12] ShopController - GET /categories/77/path not found",
+  "17:29:08.463 WARN  [http-nio-8080-exec-4] ShopController - GET /categories/77/path not found",
+  "17:29:08.465 WARN  [http-nio-8080-exec-3] ShopController - GET /categories/77/path not found",
+  "17:29:08.907 INFO  [http-nio-8080-exec-13] ReportService - Report for day 6 rendered",
+  "17:29:08.934 INFO  [http-nio-8080-exec-19] ReportService - Report for day 14 rendered",
+  "17:29:08.959 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5111 placed by asha, total 293, payment pay_834583",
+  "17:29:09.541 INFO  [http-nio-8080-exec-3] ReportService - Report for day 4 rendered",
+  "17:29:09.777 INFO  [http-nio-8080-exec-13] ReportService - Report for day 22 rendered",
+  "17:29:09.819 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-5139 placed by asha, total 741, payment pay_216647",
+  "17:29:10.464 WARN  [http-nio-8080-exec-5] ShopController - GET /categories/77/path not found",
+  "17:29:10.796 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5176 placed by zoya, total 451, payment pay_511728",
+  "17:29:11.112 INFO  [http-nio-8080-exec-17] ReportService - Report for day 16 rendered",
+  "17:29:11.151 INFO  [http-nio-8080-exec-12] ReportService - Report for day 10 rendered",
+  "17:29:11.542 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-5229 placed by asha, total 455, payment pay_217715",
+  "17:29:12.376 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5267 placed by tara, total 145, payment pay_165627",
+  "17:29:13.511 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5296 placed by zoya, total 652, payment pay_754482",
+  "17:29:14.364 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5350 placed by tara, total 113, payment pay_381174",
+  "17:29:15.327 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5387 placed by zoya, total 547, payment pay_488215",
+  "17:29:16.258 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5418 placed by neel, total 688, payment pay_115206",
+  "17:29:17.257 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-5452 placed by tara, total 593, payment pay_416313",
+  "17:29:18.084 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5494 placed by vikram, total 792, payment pay_740291",
+  "17:29:18.922 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5549 placed by tara, total 265, payment pay_681139",
+  "17:29:19.976 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5583 placed by zoya, total 526, payment pay_997827",
+  "17:29:20.832 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-5610 placed by ishaan, total 657, payment pay_900566",
+  "17:29:21.286 WARN  [http-nio-8080-exec-21] ShopController - GET /categories/77/path not found",
+  "17:29:21.679 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-5671 placed by vikram, total 291, payment pay_717091",
+  "17:29:22.321 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-5706 placed by vikram, total 536, payment pay_487494",
+  "17:29:23.241 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5740 placed by tara, total 510, payment pay_273742",
+  "17:29:24.081 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5791 placed by vikram, total 208, payment pay_530712",
+  "17:29:25.107 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-5825 placed by zoya, total 700, payment pay_412829",
+  "17:29:25.955 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5838 placed by ishaan, total 575, payment pay_827683",
+  "17:29:28.090 ERROR [http-nio-8080-exec-8] PaymentClient - Payment provider call failed for order ORD-5878 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:28.092 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-5878",
   "\tat com.shop.PaymentClient.charge(PaymentClient.java:39)",
   "\tat com.shop.OrderService.place(OrderService.java:55)",
   "\tat com.shop.ShopController.order(ShopController.java:33)",
@@ -1081,10 +1078,11 @@
   "\tat com.shop.PaymentClient.charge(PaymentClient.java:35)",
   "\tat com.shop.OrderService.place(OrderService.java:55)",
   "\tat com.shop.ShopController.order(ShopController.java:33)",
-  "16:45:22.249 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider call failed for order ORD-5968 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:22.249 ERROR [http-nio-8080-exec-27] PaymentClient - Payment provider call failed for order ORD-5980 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:22.249 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
-  "java.lang.IllegalStateException: Payment failed for order ORD-5980",
+  "\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)",
+  "17:29:28.135 ERROR [http-nio-8080-exec-6] PaymentClient - Payment provider call failed for order ORD-5864 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:28.137 ERROR [http-nio-8080-exec-10] PaymentClient - Payment provider call failed for order ORD-5874 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:28.136 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-5864",
   "\tat com.shop.PaymentClient.charge(PaymentClient.java:39)",
   "\tat com.shop.OrderService.place(OrderService.java:55)",
   "\tat com.shop.ShopController.order(ShopController.java:33)",
@@ -1097,51 +1095,99 @@
   "\tat com.shop.PaymentClient.charge(PaymentClient.java:35)",
   "\tat com.shop.OrderService.place(OrderService.java:55)",
   "\tat com.shop.ShopController.order(ShopController.java:33)",
-  "16:45:22.249 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:45:22.275 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider call failed for order ORD-5960 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:22.276 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
-  "16:45:22.300 ERROR [http-nio-8080-exec-16] PaymentClient - Payment provider call failed for order ORD-5977 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:22.300 ERROR [http-nio-8080-exec-8] PaymentClient - Payment provider call failed for order ORD-5969 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:22.300 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:45:22.300 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
-  "16:45:22.816 ERROR [http-nio-8080-exec-19] PaymentClient - Payment provider call failed for order ORD-5995 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:22.816 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
-  "16:45:25.148 ERROR [http-nio-8080-exec-6] PaymentClient - Payment provider call failed for order ORD-6022 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:25.149 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
-  "16:45:27.488 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider call failed for order ORD-6045 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:27.489 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
-  "16:45:29.723 ERROR [http-nio-8080-exec-26] PaymentClient - Payment provider call failed for order ORD-6069 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:29.724 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
-  "16:45:31.985 ERROR [http-nio-8080-exec-26] PaymentClient - Payment provider call failed for order ORD-6096 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:31.985 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
-  "16:45:33.851 ERROR [http-nio-8080-exec-19] PaymentClient - Payment provider call failed for order ORD-6120 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:33.851 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
-  "16:45:35.432 ERROR [http-nio-8080-exec-16] PaymentClient - Payment provider call failed for order ORD-6146 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:35.432 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:45:37.274 ERROR [http-nio-8080-exec-10] PaymentClient - Payment provider call failed for order ORD-6169 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:37.274 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
-  "16:45:39.501 ERROR [http-nio-8080-exec-28] PaymentClient - Payment provider call failed for order ORD-6195 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:39.501 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:45:41.545 ERROR [http-nio-8080-exec-22] PaymentClient - Payment provider call failed for order ORD-6219 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:41.545 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
-  "16:45:43.701 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider call failed for order ORD-6245 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:43.702 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
-  "16:45:45.747 ERROR [http-nio-8080-exec-3] PaymentClient - Payment provider call failed for order ORD-6270 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:45.748 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
-  "16:45:47.595 ERROR [http-nio-8080-exec-30] PaymentClient - Payment provider call failed for order ORD-6295 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:47.595 ERROR [http-nio-8080-exec-30] ShopController - POST /orders failed with 500",
-  "16:45:49.728 ERROR [http-nio-8080-exec-10] PaymentClient - Payment provider call failed for order ORD-6319 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:49.728 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
-  "16:45:51.506 ERROR [http-nio-8080-exec-28] PaymentClient - Payment provider call failed for order ORD-6344 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:51.506 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:45:53.590 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider call failed for order ORD-6369 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:53.590 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
-  "16:45:55.767 ERROR [http-nio-8080-exec-16] PaymentClient - Payment provider call failed for order ORD-6395 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:55.767 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:45:57.918 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider call failed for order ORD-6419 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:45:57.918 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
-  "16:46:00.120 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider call failed for order ORD-6447 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
-  "16:46:00.120 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500"
+  "\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)",
+  "17:29:28.137 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-5874",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:28.162 ERROR [http-nio-8080-exec-15] PaymentClient - Payment provider call failed for order ORD-5879 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:28.162 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider call failed for order ORD-5880 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:28.162 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-5879",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:28.163 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-5880",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:28.187 ERROR [http-nio-8080-exec-5] PaymentClient - Payment provider call failed for order ORD-5848 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:28.191 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-5867",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:28.582 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider call failed for order ORD-5888 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:28.582 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-5888",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:30.854 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider call failed for order ORD-5922 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:30.855 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-5922",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:33.181 ERROR [http-nio-8080-exec-18] PaymentClient - Payment provider call failed for order ORD-5948 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:33.182 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-5948",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:35.519 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider call failed for order ORD-5972 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:35.521 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-5974",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:37.738 ERROR [http-nio-8080-exec-17] PaymentClient - Payment provider call failed for order ORD-5997 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:37.739 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-5997",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:39.271 ERROR [http-nio-8080-exec-30] PaymentClient - Payment provider call failed for order ORD-6022 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:39.271 ERROR [http-nio-8080-exec-30] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6022",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:41.266 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider call failed for order ORD-6047 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:41.266 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6047",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:43.314 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider call failed for order ORD-6073 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:43.315 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6073",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:45.561 ERROR [http-nio-8080-exec-8] PaymentClient - Payment provider call failed for order ORD-6096 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:45.562 ERROR [http-nio-8080-exec-8] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6096",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:47.773 ERROR [http-nio-8080-exec-10] PaymentClient - Payment provider call failed for order ORD-6123 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:47.773 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6123",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:49.813 ERROR [http-nio-8080-exec-15] PaymentClient - Payment provider call failed for order ORD-6148 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:49.813 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6148",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:51.785 ERROR [http-nio-8080-exec-30] PaymentClient - Payment provider call failed for order ORD-6173 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:51.785 ERROR [http-nio-8080-exec-30] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6173",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:53.608 ERROR [http-nio-8080-exec-18] PaymentClient - Payment provider call failed for order ORD-6196 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:53.608 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6196",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:55.750 ERROR [http-nio-8080-exec-3] PaymentClient - Payment provider call failed for order ORD-6223 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:55.751 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6223",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:57.768 ERROR [http-nio-8080-exec-11] PaymentClient - Payment provider call failed for order ORD-6248 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:57.768 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6248",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:59.073 WARN  [http-nio-8080-exec-30] ShopController - GET /categories/77/path not found",
+  "17:29:59.788 ERROR [http-nio-8080-exec-7] PaymentClient - Payment provider call failed for order ORD-6272 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:29:59.788 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6272",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out",
+  "17:30:02.010 ERROR [http-nio-8080-exec-24] PaymentClient - Payment provider call failed for order ORD-6297 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:30:02.011 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6297",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out",
+  "17:30:03.729 ERROR [http-nio-8080-exec-6] PaymentClient - Payment provider call failed for order ORD-6322 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:30:03.729 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6322",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out",
+  "17:30:05.952 ERROR [http-nio-8080-exec-30] PaymentClient - Payment provider call failed for order ORD-6347 at http://payments.internal:8182: java.net.http.HttpTimeoutException: request timed out",
+  "17:30:05.953 ERROR [http-nio-8080-exec-30] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment failed for order ORD-6347",
+  "Caused by: java.net.http.HttpTimeoutException: request timed out"
  ],
  "answer": {
   "category": "DOWNSTREAM_TIMEOUT",

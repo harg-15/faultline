@@ -196,6 +196,19 @@ class FaultlineTest {
         }
     }
 
+    /** An answer can only be judged if the recording holds a clue. This caught recordings where the real error had been cut out. */
+    @Test
+    void everyRecordingContainsItsRealCause() {
+        Map<String, String> clues = new HashMap<>(Map.of("leak", "Connection is not available", "slow-query", "Slow query took", "deadlock", "deadlock detected",
+                "schema", "column \"gift_note\"", "db-password", "password authentication failed", "memory", "OutOfMemoryError", "payment-slow", "request timed out",
+                "payment-down", "answered 503", "payment-url", "ConnectException"));
+        clues.putAll(Map.of("payment-key", "key_expired", "client-format", "expected field 'payment_id'", "provider-format", "expected field 'paymentId'", "null-coupon", "NullPointerException",
+                "recursion", "StackOverflowError", "divide", "/ by zero", "disk", "No space left on device", "duplicate-number", "duplicate key value", "pool-size", "(total=2, active=2"));
+        clues.forEach((id, clue) -> assertThat(String.join("\n", incidents.find(id).orElseThrow().log())).as(id).contains(clue));
+        assertThat(new IncidentTools(incidents.find("threads").orElseThrow(), (c, r) -> {}).getMetrics()).contains("web_threads_busy: ", "-> 2 (2)");
+        assertThat(incidents.find("traffic").orElseThrow().metrics().get("open_requests").getLast()[1]).isGreaterThan(200);
+    }
+
     @Test
     void marksInterruptedInvestigationsAsFailed() {
         UUID id = investigations.start("traffic", "fake");

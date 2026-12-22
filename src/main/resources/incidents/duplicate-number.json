@@ -2,7 +2,7 @@
  "id": "duplicate-number",
  "title": "Orders fail at busy moments",
  "symptom": "Orders fail now and then, more often when it is busy.",
- "failureStartsAtSecond": 28,
+ "failureStartsAtSecond": 32,
  "releasedDuringIncident": true,
  "changes": [
   {
@@ -44,67 +44,63 @@
    ],
    [
     6,
-    15
+    10
    ],
    [
     9,
-    11
+    12
    ],
    [
     12,
-    12
+    10
    ],
    [
     15,
-    9
-   ],
-   [
-    18,
-    14
-   ],
-   [
-    30,
-    15
-   ],
-   [
-    33,
-    16
-   ],
-   [
-    36,
-    10
-   ],
-   [
-    39,
-    15
-   ],
-   [
-    42,
-    12
-   ],
-   [
-    45,
-    10
-   ],
-   [
-    48,
     13
    ],
    [
-    51,
-    12
-   ],
-   [
-    54,
+    18,
     9
    ],
    [
-    57,
+    33,
+    15
+   ],
+   [
+    36,
+    17
+   ],
+   [
+    39,
+    11
+   ],
+   [
+    42,
+    11
+   ],
+   [
+    45,
     14
    ],
    [
+    48,
+    14
+   ],
+   [
+    51,
+    11
+   ],
+   [
+    54,
+    12
+   ],
+   [
+    57,
+    9
+   ],
+   [
     60,
-    17
+    20
    ],
    [
     63,
@@ -112,85 +108,89 @@
    ],
    [
     66,
-    10
+    7
+   ],
+   [
+    69,
+    20
    ]
   ],
   "heap_used_mb": [
    [
     3,
-    34.9
+    37.5
    ],
    [
     6,
-    34.4
+    32.7
    ],
    [
     9,
-    38.5
+    39.6
    ],
    [
     12,
-    33.6
+    34.1
    ],
    [
     15,
-    41.8
+    40.8
    ],
    [
     18,
-    36.3
-   ],
-   [
-    30,
-    35.6
+    37.3
    ],
    [
     33,
-    31.3
+    35.6
    ],
    [
     36,
-    32.3
+    34.0
    ],
    [
     39,
-    35.1
+    30.4
    ],
    [
     42,
-    38.1
+    38.8
    ],
    [
     45,
-    40.0
+    31.0
    ],
    [
     48,
-    42.7
+    39.0
    ],
    [
     51,
-    27.3
+    35.9
    ],
    [
     54,
-    29.1
+    32.8
    ],
    [
     57,
-    32.3
+    41.6
    ],
    [
     60,
-    34.2
+    41.8
    ],
    [
     63,
-    36.0
+    27.1
    ],
    [
     66,
-    37.1
+    29.1
+   ],
+   [
+    69,
+    29.8
    ]
   ],
   "heap_max_mb": [
@@ -219,10 +219,6 @@
     164.4
    ],
    [
-    30,
-    164.4
-   ],
-   [
     33,
     164.4
    ],
@@ -269,20 +265,24 @@
    [
     66,
     164.4
+   ],
+   [
+    69,
+    164.4
    ]
   ],
   "db_connections_active": [
    [
     3,
-    6.0
+    3.0
    ],
    [
     6,
-    10.0
+    6.0
    ],
    [
     9,
-    8.0
+    9.0
    ],
    [
     12,
@@ -290,27 +290,23 @@
    ],
    [
     15,
-    6.0
+    8.0
    ],
    [
     18,
-    10.0
-   ],
-   [
-    30,
-    10.0
+    7.0
    ],
    [
     33,
-    10.0
+    9.0
    ],
    [
     36,
-    5.0
+    10.0
    ],
    [
     39,
-    10.0
+    6.0
    ],
    [
     42,
@@ -318,23 +314,23 @@
    ],
    [
     45,
-    6.0
+    4.0
    ],
    [
     48,
-    7.0
+    5.0
    ],
    [
     51,
-    6.0
+    8.0
    ],
    [
     54,
-    7.0
+    9.0
    ],
    [
     57,
-    10.0
+    8.0
    ],
    [
     60,
@@ -342,11 +338,15 @@
    ],
    [
     63,
-    5.0
+    9.0
    ],
    [
     66,
     7.0
+   ],
+   [
+    69,
+    10.0
    ]
   ],
   "db_connections_waiting": [
@@ -356,7 +356,7 @@
    ],
    [
     6,
-    2.0
+    0.0
    ],
    [
     9,
@@ -372,23 +372,19 @@
    ],
    [
     18,
-    1.0
-   ],
-   [
-    30,
-    2.0
-   ],
-   [
-    33,
-    4.0
-   ],
-   [
-    36,
     0.0
    ],
    [
+    33,
+    0.0
+   ],
+   [
+    36,
+    6.0
+   ],
+   [
     39,
-    4.0
+    0.0
    ],
    [
     42,
@@ -416,7 +412,7 @@
    ],
    [
     60,
-    2.0
+    6.0
    ],
    [
     63,
@@ -425,6 +421,10 @@
    [
     66,
     0.0
+   ],
+   [
+    69,
+    8.0
    ]
   ],
   "db_connections_max": [
@@ -453,10 +453,6 @@
     10.0
    ],
    [
-    30,
-    10.0
-   ],
-   [
     33,
     10.0
    ],
@@ -502,6 +498,10 @@
    ],
    [
     66,
+    10.0
+   ],
+   [
+    69,
     10.0
    ]
   ],
@@ -512,51 +512,47 @@
    ],
    [
     6,
-    15.0
-   ],
-   [
-    9,
-    10.0
-   ],
-   [
-    12,
     11.0
    ],
    [
+    9,
+    14.0
+   ],
+   [
+    12,
+    13.0
+   ],
+   [
     15,
-    8.0
+    13.0
    ],
    [
     18,
-    15.0
-   ],
-   [
-    30,
-    17.0
+    10.0
    ],
    [
     33,
-    18.0
+    14.0
    ],
    [
     36,
-    10.0
-   ],
-   [
-    39,
     18.0
    ],
    [
+    39,
+    12.0
+   ],
+   [
     42,
-    10.0
+    12.0
    ],
    [
     45,
-    9.0
+    13.0
    ],
    [
     48,
-    12.0
+    14.0
    ],
    [
     51,
@@ -564,15 +560,15 @@
    ],
    [
     54,
-    11.0
+    13.0
    ],
    [
     57,
-    15.0
+    9.0
    ],
    [
     60,
-    18.0
+    19.0
    ],
    [
     63,
@@ -580,7 +576,11 @@
    ],
    [
     66,
-    11.0
+    7.0
+   ],
+   [
+    69,
+    20.0
    ]
   ],
   "web_threads_max": [
@@ -609,10 +609,6 @@
     60.0
    ],
    [
-    30,
-    60.0
-   ],
-   [
     33,
     60.0
    ],
@@ -658,165 +654,169 @@
    ],
    [
     66,
+    60.0
+   ],
+   [
+    69,
     60.0
    ]
   ],
   "cpu_percent": [
    [
     3,
-    91.6
+    80.3
    ],
    [
     6,
-    36.3
+    69.8
    ],
    [
     9,
-    20.7
+    65.5
    ],
    [
     12,
-    22.0
+    48.0
    ],
    [
     15,
-    30.8
+    35.3
    ],
    [
     18,
-    27.0
-   ],
-   [
-    30,
-    95.5
+    44.8
    ],
    [
     33,
-    55.2
+    97.6
    ],
    [
     36,
-    31.0
+    85.6
    ],
    [
     39,
-    22.3
+    48.8
    ],
    [
     42,
-    22.8
+    32.2
    ],
    [
     45,
-    27.2
+    38.0
    ],
    [
     48,
-    24.3
+    37.8
    ],
    [
     51,
-    14.5
+    33.7
    ],
    [
     54,
-    18.0
+    30.7
    ],
    [
     57,
-    26.0
+    45.7
    ],
    [
     60,
-    17.0
+    25.7
    ],
    [
     63,
-    17.0
+    16.0
    ],
    [
     66,
-    11.3
+    25.8
+   ],
+   [
+    69,
+    19.2
    ]
   ],
   "requests_per_second": [
    [
     3,
-    66.0
+    59.7
    ],
    [
     6,
-    108.0
+    73.0
    ],
    [
     9,
-    84.3
+    96.3
    ],
    [
     12,
-    98.0
-   ],
-   [
-    15,
-    106.3
-   ],
-   [
-    18,
     94.0
    ],
    [
-    33,
-    92.0
+    15,
+    94.0
    ],
    [
-    36,
-    91.3
-   ],
-   [
-    39,
-    107.3
-   ],
-   [
-    42,
-    105.3
-   ],
-   [
-    45,
-    106.0
-   ],
-   [
-    48,
-    104.0
-   ],
-   [
-    51,
-    99.7
-   ],
-   [
-    54,
+    18,
     107.0
    ],
    [
+    36,
+    98.7
+   ],
+   [
+    39,
+    107.0
+   ],
+   [
+    42,
+    106.7
+   ],
+   [
+    45,
+    76.0
+   ],
+   [
+    48,
+    105.3
+   ],
+   [
+    51,
+    110.3
+   ],
+   [
+    54,
+    106.3
+   ],
+   [
     57,
-    108.0
+    110.0
    ],
    [
     60,
-    101.0
+    85.7
    ],
    [
     63,
-    101.7
+    107.3
    ],
    [
     66,
-    101.7
+    105.0
+   ],
+   [
+    69,
+    95.3
    ]
   ],
   "error_rate_percent": [
    [
     3,
-    1.0
+    0.0
    ],
    [
     6,
@@ -839,138 +839,179 @@
     0.0
    ],
    [
-    33,
-    4.0
-   ],
-   [
     36,
-    1.5
-   ],
-   [
-    39,
-    1.6
-   ],
-   [
-    42,
-    2.5
-   ],
-   [
-    45,
-    1.3
-   ],
-   [
-    48,
-    1.9
-   ],
-   [
-    51,
-    1.7
-   ],
-   [
-    54,
-    1.6
-   ],
-   [
-    57,
-    2.5
-   ],
-   [
-    60,
-    2.0
-   ],
-   [
-    63,
     3.0
    ],
    [
+    39,
+    3.4
+   ],
+   [
+    42,
+    2.2
+   ],
+   [
+    45,
+    2.2
+   ],
+   [
+    48,
+    1.6
+   ],
+   [
+    51,
+    2.1
+   ],
+   [
+    54,
+    2.5
+   ],
+   [
+    57,
+    2.7
+   ],
+   [
+    60,
+    2.3
+   ],
+   [
+    63,
+    1.6
+   ],
+   [
     66,
-    1.0
+    2.2
+   ],
+   [
+    69,
+    3.5
    ]
   ],
   "response_time_p95_ms": [
    [
     3,
-    883.9
+    482.3
    ],
    [
     6,
-    343.5
+    745.1
    ],
    [
     9,
-    522.5
+    439.0
    ],
    [
     12,
-    492.1
+    551.0
    ],
    [
     15,
-    391.1
+    501.0
    ],
    [
     18,
-    469.6
-   ],
-   [
-    33,
-    511.5
+    363.7
    ],
    [
     36,
-    481.4
+    459.0
    ],
    [
     39,
-    339.5
+    381.7
    ],
    [
     42,
-    371.8
+    327.8
    ],
    [
     45,
-    381.1
+    741.4
    ],
    [
     48,
-    333.3
+    369.5
    ],
    [
     51,
-    514.4
+    346.8
    ],
    [
     54,
-    355.9
+    312.5
    ],
    [
     57,
-    366.1
+    338.4
    ],
    [
     60,
-    385.1
+    607.5
    ],
    [
     63,
-    418.7
+    334.1
    ],
    [
     66,
-    336.0
+    371.7
+   ],
+   [
+    69,
+    430.1
    ]
   ]
  },
  "log": [
-  "16:47:35.284 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5012 placed by ishaan, total 772, payment pay_842066",
-  "16:47:35.284 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5004 placed by zoya, total 445, payment pay_147571",
-  "16:47:35.284 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-5016 placed by ishaan, total 103, payment pay_581365",
-  "16:47:35.285 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5007 placed by ishaan, total 545, payment pay_941776",
-  "16:47:35.284 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5001 placed by vikram, total 149, payment pay_170830",
-  "16:47:35.284 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5005 placed by neel, total 232, payment pay_420090",
-  "16:47:35.296 WARN  [http-nio-8080-exec-6] ShopController - GET /categories/77/path not found",
-  "16:47:35.382 ERROR [http-nio-8080-exec-8] ShopController - GET /products/search failed with 500",
+  "17:32:05.233 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5018 placed by neel, total 237, payment pay_997452",
+  "17:32:05.410 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5019 placed by asha, total 696, payment pay_890618",
+  "17:32:05.571 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5021 placed by neel, total 129, payment pay_643470",
+  "17:32:05.624 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5020 placed by zoya, total 488, payment pay_245925",
+  "17:32:05.718 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5022 placed by ishaan, total 122, payment pay_981352",
+  "17:32:05.783 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5024 placed by tara, total 156, payment pay_227452",
+  "17:32:06.047 WARN  [http-nio-8080-exec-10] ShopController - GET /categories/77/path not found",
+  "17:32:06.367 INFO  [http-nio-8080-exec-1] ReportService - Report for day 4 rendered",
+  "17:32:06.821 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5058 placed by neel, total 140, payment pay_827107",
+  "17:32:06.974 INFO  [http-nio-8080-exec-2] ReportService - Report for day 28 rendered",
+  "17:32:07.431 WARN  [http-nio-8080-exec-12] ShopController - GET /categories/77/path not found",
+  "17:32:07.811 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5094 placed by asha, total 727, payment pay_996892",
+  "17:32:08.108 WARN  [http-nio-8080-exec-9] ShopController - GET /categories/77/path not found",
+  "17:32:08.370 INFO  [http-nio-8080-exec-16] ReportService - Report for day 4 rendered",
+  "17:32:08.793 WARN  [http-nio-8080-exec-23] ShopController - GET /categories/77/path not found",
+  "17:32:08.899 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5137 placed by zoya, total 142, payment pay_564683",
+  "17:32:10.119 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5183 placed by tara, total 524, payment pay_731728",
+  "17:32:10.134 INFO  [http-nio-8080-exec-9] ReportService - Report for day 29 rendered",
+  "17:32:10.354 INFO  [http-nio-8080-exec-3] ReportService - Report for day 7 rendered",
+  "17:32:10.364 INFO  [http-nio-8080-exec-6] ReportService - Report for day 16 rendered",
+  "17:32:10.999 WARN  [http-nio-8080-exec-7] ShopController - GET /categories/77/path not found",
+  "17:32:11.070 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5170 placed by asha, total 747, payment pay_390352",
+  "17:32:11.918 WARN  [http-nio-8080-exec-11] ShopController - GET /categories/77/path not found",
+  "17:32:11.999 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5257 placed by asha, total 492, payment pay_570656",
+  "17:32:12.834 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-5292 placed by zoya, total 503, payment pay_773353",
+  "17:32:13.742 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5325 placed by vikram, total 426, payment pay_363877",
+  "17:32:14.565 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5381 placed by ishaan, total 582, payment pay_649832",
+  "17:32:15.477 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5426 placed by asha, total 158, payment pay_649381",
+  "17:32:16.490 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5460 placed by vikram, total 616, payment pay_322679",
+  "17:32:17.274 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-5461 placed by tara, total 449, payment pay_989436",
+  "17:32:17.913 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5533 placed by neel, total 518, payment pay_759870",
+  "17:32:18.956 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-5581 placed by zoya, total 433, payment pay_689812",
+  "17:32:19.614 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-5621 placed by neel, total 146, payment pay_034149",
+  "17:32:20.448 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-5661 placed by ishaan, total 265, payment pay_866217",
+  "17:32:21.147 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5699 placed by zoya, total 237, payment pay_968132",
+  "17:32:21.939 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5740 placed by ishaan, total 461, payment pay_828400",
+  "17:32:22.536 WARN  [http-nio-8080-exec-18] ShopController - GET /categories/77/path not found",
+  "17:32:22.852 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-5783 placed by vikram, total 281, payment pay_119045",
+  "17:32:23.551 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5819 placed by tara, total 102, payment pay_315707",
+  "17:32:24.230 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5855 placed by asha, total 289, payment pay_664778",
+  "17:32:25.029 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5897 placed by asha, total 389, payment pay_793417",
+  "17:32:25.826 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...",
+  "17:32:25.832 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.",
+  "17:32:28.270 INFO  [main] ShopApplication - Starting ShopApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/shop.jar started by root in /)",
+  "17:32:28.310 INFO  [main] ShopApplication - No active profile set, falling back to 1 default profile: \"default\"",
+  "17:32:34.534 INFO  [main] ShopApplication - Started ShopApplication in 7.191 seconds (process running for 8.135)",
+  "17:32:35.215 INFO  [http-nio-8080-exec-4] HikariDataSource - HikariPool-1 - Starting...",
+  "17:32:35.269 INFO  [http-nio-8080-exec-4] HikariDataSource - HikariPool-1 - Start completed.",
+  "17:32:35.806 ERROR [http-nio-8080-exec-1] ShopController - GET /products/search failed with 500",
   "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
   "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
@@ -978,71 +1019,37 @@
   "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:798)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.queryForList(JdbcTemplate.java:937)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=8, active=8, idle=0, waiting=13)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 503ms (total=0, active=0, idle=0, waiting=0)",
   "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
   "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
   "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
-  "16:47:35.403 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
-  "org.springframework.transaction.CannotCreateTransactionException: Could not open JDBC Connection for transaction",
-  "\tat org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:308)",
-  "\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.startTransaction(AbstractPlatformTransactionManager.java:521)",
-  "\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.getTransaction(AbstractPlatformTransactionManager.java:394)",
-  "\tat org.springframework.transaction.support.TransactionTemplate.execute(TransactionTemplate.java:123)",
-  "\tat com.shop.OrderService.place(OrderService.java:40)",
-  "\tat com.shop.ShopController.order(ShopController.java:33)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=8, active=8, idle=0, waiting=10)",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:107)",
+  "17:32:35.806 ERROR [http-nio-8080-exec-3] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:721)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:798)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForList(JdbcTemplate.java:937)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 503ms (total=0, active=0, idle=0, waiting=0)",
   "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
   "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
-  "\tat org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:259)",
-  "16:47:35.518 WARN  [http-nio-8080-exec-2] ShopController - GET /categories/77/path not found",
-  "16:47:35.581 INFO  [http-nio-8080-exec-5] ReportService - Report for day 19 rendered",
-  "16:47:35.766 INFO  [http-nio-8080-exec-6] ReportService - Report for day 19 rendered",
-  "16:47:35.774 INFO  [http-nio-8080-exec-10] ReportService - Report for day 6 rendered",
-  "16:47:36.052 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5047 placed by asha, total 119, payment pay_983039",
-  "16:47:37.264 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5079 placed by ishaan, total 737, payment pay_687902",
-  "16:47:37.938 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-5115 placed by neel, total 674, payment pay_317928",
-  "16:47:38.045 WARN  [http-nio-8080-exec-29] ShopController - GET /categories/77/path not found",
-  "16:47:38.045 INFO  [http-nio-8080-exec-8] ReportService - Report for day 13 rendered",
-  "16:47:38.273 WARN  [http-nio-8080-exec-1] ShopController - GET /categories/77/path not found",
-  "16:47:38.682 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5162 placed by tara, total 124, payment pay_802043",
-  "16:47:38.962 INFO  [http-nio-8080-exec-28] ReportService - Report for day 8 rendered",
-  "16:47:39.116 INFO  [http-nio-8080-exec-15] ReportService - Report for day 7 rendered",
-  "16:47:39.387 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-5195 placed by ishaan, total 572, payment pay_762425",
-  "16:47:39.821 WARN  [http-nio-8080-exec-28] ShopController - GET /categories/77/path not found",
-  "16:47:39.850 WARN  [http-nio-8080-exec-15] ShopController - GET /categories/77/path not found",
-  "16:47:40.162 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-5235 placed by zoya, total 799, payment pay_475970",
-  "16:47:40.987 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5278 placed by ishaan, total 488, payment pay_882497",
-  "16:47:42.009 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5328 placed by vikram, total 143, payment pay_229181",
-  "16:47:43.062 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5340 placed by asha, total 505, payment pay_604646",
-  "16:47:44.060 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-5388 placed by tara, total 210, payment pay_081175",
-  "16:47:44.786 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5446 placed by neel, total 117, payment pay_647736",
-  "16:47:45.505 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5475 placed by asha, total 521, payment pay_176703",
-  "16:47:46.391 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-5519 placed by ishaan, total 698, payment pay_688052",
-  "16:47:47.279 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-5567 placed by tara, total 111, payment pay_995301",
-  "16:47:48.019 INFO  [http-nio-8080-exec-27] OrderService - Order ORD-5607 placed by neel, total 425, payment pay_384634",
-  "16:47:48.794 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-5646 placed by tara, total 146, payment pay_409842",
-  "16:47:49.558 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-5668 placed by tara, total 779, payment pay_395735",
-  "16:47:50.412 INFO  [http-nio-8080-exec-30] OrderService - Order ORD-5716 placed by neel, total 809, payment pay_978256",
-  "16:47:50.544 WARN  [http-nio-8080-exec-19] ShopController - GET /categories/77/path not found",
-  "16:47:51.243 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-5765 placed by tara, total 154, payment pay_156071",
-  "16:47:52.063 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5780 placed by neel, total 802, payment pay_505303",
-  "16:47:52.826 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5828 placed by tara, total 759, payment pay_211007",
-  "16:47:53.558 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-5881 placed by zoya, total 345, payment pay_455459",
-  "16:47:54.250 INFO  [http-nio-8080-exec-27] OrderService - Order ORD-5922 placed by vikram, total 530, payment pay_184685",
-  "16:47:55.303 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...",
-  "16:47:55.306 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.",
-  "16:47:57.327 INFO  [main] ShopApplication - Starting ShopApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/shop.jar started by root in /)",
-  "16:47:57.331 INFO  [main] ShopApplication - No active profile set, falling back to 1 default profile: \"default\"",
-  "16:48:02.313 INFO  [main] ShopApplication - Started ShopApplication in 5.744 seconds (process running for 6.502)",
-  "16:48:02.962 INFO  [http-nio-8080-exec-5] HikariDataSource - HikariPool-1 - Starting...",
-  "16:48:03.034 INFO  [http-nio-8080-exec-5] HikariDataSource - HikariPool-1 - Start completed.",
-  "16:48:03.551 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:107)",
+  "17:32:35.806 ERROR [http-nio-8080-exec-4] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 511ms (total=0, active=0, idle=0, waiting=0)",
+  "17:32:35.806 ERROR [http-nio-8080-exec-2] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 508ms (total=0, active=0, idle=0, waiting=0)",
+  "17:32:37.354 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
   "org.springframework.dao.DuplicateKeyException: PreparedStatementCallback; SQL [INSERT INTO orders(number, customer, total) VALUES (?, ?, ?)]; ERROR: duplicate key value violates unique constraint \"orders_number_key\"",
-  "  Detail: Key (number)=(ORD-1797938283103) already exists.",
+  "  Detail: Key (number)=(ORD-1797940957156) already exists.",
   "\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:131)",
   "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:91)",
   "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:100)",
@@ -1050,70 +1057,103 @@
   "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:678)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.update(JdbcTemplate.java:955)",
   "Caused by: org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint \"orders_number_key\"",
-  "  Detail: Key (number)=(ORD-1797938283103) already exists.",
+  "  Detail: Key (number)=(ORD-1797940957156) already exists.",
   "\tat org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:3050)",
   "\tat org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2709)",
   "\tat org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:467)",
-  "16:48:03.551 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
-  "16:48:03.602 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
-  "16:48:03.625 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:48:03.625 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
-  "16:48:04.053 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-1797938283848 placed by asha, total 288, payment pay_901278",
-  "16:48:04.921 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-1797938284168 placed by asha, total 515, payment pay_520874",
-  "16:48:05.702 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-1797938285490 placed by zoya, total 113, payment pay_242008",
-  "16:48:05.976 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
-  "16:48:06.708 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-1797938286551 placed by vikram, total 137, payment pay_364642",
-  "16:48:07.633 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-1797938287417 placed by asha, total 579, payment pay_378457",
-  "16:48:08.484 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-1797938288375 placed by ishaan, total 139, payment pay_228225",
-  "16:48:09.397 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-1797938288999 placed by tara, total 486, payment pay_893758",
-  "16:48:10.171 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-1797938289986 placed by zoya, total 548, payment pay_463775",
-  "16:48:10.805 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-1797938290697 placed by neel, total 159, payment pay_238453",
-  "16:48:11.676 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-1797938291542 placed by tara, total 279, payment pay_603586",
-  "16:48:12.475 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-1797938292367 placed by vikram, total 115, payment pay_216199",
-  "16:48:13.005 WARN  [http-nio-8080-exec-3] ShopController - GET /categories/77/path not found",
-  "16:48:13.290 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-1797938293075 placed by ishaan, total 530, payment pay_464831",
-  "16:48:14.269 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-1797938294034 placed by zoya, total 537, payment pay_764504",
-  "16:48:14.984 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-1797938294851 placed by vikram, total 246, payment pay_576620",
-  "16:48:15.732 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-1797938295558 placed by asha, total 229, payment pay_395869",
-  "16:48:16.419 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-1797938296180 placed by zoya, total 840, payment pay_986600",
-  "16:48:16.996 INFO  [http-nio-8080-exec-17] ReportService - Report for day 29 rendered",
-  "16:48:17.230 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-1797938297123 placed by zoya, total 154, payment pay_737620",
-  "16:48:18.232 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-1797938298124 placed by vikram, total 135, payment pay_910745",
-  "16:48:18.928 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:48:19.037 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-1797938298633 placed by asha, total 821, payment pay_368400",
-  "16:48:19.850 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-1797938299743 placed by ishaan, total 133, payment pay_465218",
-  "16:48:20.607 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-1797938300475 placed by tara, total 278, payment pay_901668",
-  "16:48:21.376 INFO  [http-nio-8080-exec-30] OrderService - Order ORD-1797938301164 placed by neel, total 535, payment pay_951059",
-  "16:48:22.167 INFO  [http-nio-8080-exec-27] OrderService - Order ORD-1797938301975 placed by zoya, total 303, payment pay_803708",
-  "16:48:23.049 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-1797938302658 placed by neel, total 517, payment pay_395346",
-  "16:48:23.803 INFO  [http-nio-8080-exec-27] OrderService - Order ORD-1797938303619 placed by neel, total 584, payment pay_461595",
-  "16:48:24.611 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-1797938304012 placed by zoya, total 227, payment pay_649064",
-  "16:48:25.376 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-1797938305269 placed by vikram, total 127, payment pay_074537",
-  "16:48:26.249 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-1797938306116 placed by zoya, total 260, payment pay_493391",
-  "16:48:26.905 WARN  [http-nio-8080-exec-25] ShopController - GET /categories/77/path not found",
-  "16:48:27.109 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-1797938306839 placed by ishaan, total 582, payment pay_100591",
-  "16:48:28.029 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-1797938307922 placed by ishaan, total 152, payment pay_550353",
-  "16:48:28.801 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-1797938308525 placed by zoya, total 796, payment pay_885926",
-  "16:48:29.605 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-1797938309389 placed by vikram, total 217, payment pay_906398",
-  "16:48:30.376 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-1797938310269 placed by tara, total 151, payment pay_394271",
-  "16:48:31.156 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-1797938310973 placed by tara, total 543, payment pay_062091",
-  "16:48:31.395 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
-  "16:48:31.914 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-1797938311538 placed by vikram, total 652, payment pay_732056",
-  "16:48:32.711 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-1797938312592 placed by neel, total 123, payment pay_193947",
-  "16:48:33.389 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-1797938313282 placed by zoya, total 111, payment pay_501549",
-  "16:48:34.151 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-1797938313766 placed by vikram, total 244, payment pay_505341",
-  "16:48:34.967 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-1797938314809 placed by ishaan, total 414, payment pay_129441",
-  "16:48:35.700 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-1797938315516 placed by ishaan, total 536, payment pay_452541",
-  "16:48:36.466 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-1797938316185 placed by ishaan, total 784, payment pay_985857",
-  "16:48:37.271 INFO  [http-nio-8080-exec-30] OrderService - Order ORD-1797938316882 placed by vikram, total 126, payment pay_662601",
-  "16:48:38.023 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-1797938317629 placed by zoya, total 682, payment pay_328616",
-  "16:48:38.743 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-1797938318636 placed by vikram, total 110, payment pay_462333",
-  "16:48:38.842 WARN  [http-nio-8080-exec-4] ShopController - GET /categories/77/path not found",
-  "16:48:39.515 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-1797938319263 placed by tara, total 653, payment pay_299164",
-  "16:48:40.256 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-1797938320011 placed by zoya, total 534, payment pay_688312",
-  "16:48:41.098 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-1797938320991 placed by vikram, total 141, payment pay_059167",
-  "16:48:41.918 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-1797938321661 placed by vikram, total 830, payment pay_224307",
-  "16:48:42.657 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-1797938322548 placed by vikram, total 150, payment pay_044197"
+  "\tat org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)",
+  "\tat org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)",
+  "\tat org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)",
+  "17:32:37.411 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.DuplicateKeyException: PreparedStatementCallback; SQL [INSERT INTO orders(number, customer, total) VALUES (?, ?, ?)]; ERROR: duplicate key value violates unique constraint \"orders_number_key\"",
+  "  Detail: Key (number)=(ORD-1797940957155) already exists.",
+  "\tat org.springframework.jdbc.support.SQLStateSQLExceptionTranslator.doTranslate(SQLStateSQLExceptionTranslator.java:131)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:91)",
+  "\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:100)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.translateException(JdbcTemplate.java:1539)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:678)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.update(JdbcTemplate.java:955)",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint \"orders_number_key\"",
+  "  Detail: Key (number)=(ORD-1797940957155) already exists.",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:3050)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2709)",
+  "\tat org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:467)",
+  "\tat org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:533)",
+  "\tat org.postgresql.jdbc.PgStatement.execute(PgStatement.java:449)",
+  "\tat org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:197)",
+  "17:32:37.411 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.DuplicateKeyException: PreparedStatementCallback; SQL [INSERT INTO orders(number, customer, total) VALUES (?, ?, ?)]; ERROR: duplicate key value violates unique constraint \"orders_number_key\"",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint \"orders_number_key\"",
+  "17:32:37.411 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.DuplicateKeyException: PreparedStatementCallback; SQL [INSERT INTO orders(number, customer, total) VALUES (?, ?, ?)]; ERROR: duplicate key value violates unique constraint \"orders_number_key\"",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint \"orders_number_key\"",
+  "17:32:37.450 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.DuplicateKeyException: PreparedStatementCallback; SQL [INSERT INTO orders(number, customer, total) VALUES (?, ?, ?)]; ERROR: duplicate key value violates unique constraint \"orders_number_key\"",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint \"orders_number_key\"",
+  "17:32:37.450 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.DuplicateKeyException: PreparedStatementCallback; SQL [INSERT INTO orders(number, customer, total) VALUES (?, ?, ?)]; ERROR: duplicate key value violates unique constraint \"orders_number_key\"",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint \"orders_number_key\"",
+  "17:32:38.492 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-1797940958250 placed by tara, total 252, payment pay_334963",
+  "17:32:39.605 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-1797940959332 placed by ishaan, total 578, payment pay_982537",
+  "17:32:40.236 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.DuplicateKeyException: PreparedStatementCallback; SQL [INSERT INTO orders(number, customer, total) VALUES (?, ?, ?)]; ERROR: duplicate key value violates unique constraint \"orders_number_key\"",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint \"orders_number_key\"",
+  "17:32:40.551 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-1797940960320 placed by tara, total 522, payment pay_158459",
+  "17:32:41.395 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-1797940961154 placed by ishaan, total 266, payment pay_130000",
+  "17:32:42.195 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-1797940962086 placed by asha, total 151, payment pay_113975",
+  "17:32:42.969 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-1797940962587 placed by neel, total 674, payment pay_846684",
+  "17:32:43.753 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-1797940963621 placed by asha, total 152, payment pay_085337",
+  "17:32:44.595 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-1797940964399 placed by ishaan, total 270, payment pay_500536",
+  "17:32:45.329 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-1797940965195 placed by tara, total 270, payment pay_513287",
+  "17:32:46.104 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-1797940965790 placed by ishaan, total 756, payment pay_119529",
+  "17:32:46.931 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-1797940966659 placed by vikram, total 479, payment pay_029406",
+  "17:32:47.603 WARN  [http-nio-8080-exec-19] ShopController - GET /categories/77/path not found",
+  "17:32:47.805 INFO  [http-nio-8080-exec-27] OrderService - Order ORD-1797940967489 placed by tara, total 501, payment pay_767235",
+  "17:32:48.878 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-1797940968688 placed by tara, total 116, payment pay_935502",
+  "17:32:49.836 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-1797940969633 placed by asha, total 213, payment pay_668762",
+  "17:32:50.491 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-1797940970255 placed by tara, total 542, payment pay_975539",
+  "17:32:50.823 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.DuplicateKeyException: PreparedStatementCallback; SQL [INSERT INTO orders(number, customer, total) VALUES (?, ?, ?)]; ERROR: duplicate key value violates unique constraint \"orders_number_key\"",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint \"orders_number_key\"",
+  "17:32:51.326 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-1797940971138 placed by tara, total 121, payment pay_128257",
+  "17:32:52.198 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-1797940971811 placed by tara, total 97, payment pay_505758",
+  "17:32:52.293 INFO  [http-nio-8080-exec-13] ReportService - Report for day 3 rendered",
+  "17:32:53.046 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-1797940972719 placed by zoya, total 738, payment pay_957600",
+  "17:32:53.816 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-1797940973641 placed by asha, total 272, payment pay_214731",
+  "17:32:54.596 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-1797940974381 placed by ishaan, total 245, payment pay_671878",
+  "17:32:55.502 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-1797940975250 placed by neel, total 851, payment pay_981587",
+  "17:32:56.273 INFO  [http-nio-8080-exec-27] OrderService - Order ORD-1797940976007 placed by tara, total 775, payment pay_504142",
+  "17:32:57.060 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-1797940976875 placed by neel, total 571, payment pay_605079",
+  "17:32:57.819 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-1797940977711 placed by zoya, total 159, payment pay_728708",
+  "17:32:58.529 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-1797940978318 placed by asha, total 562, payment pay_594056",
+  "17:32:59.401 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-1797940979213 placed by tara, total 510, payment pay_017353",
+  "17:33:00.276 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-1797940979165 placed by ishaan, total 779, payment pay_624332",
+  "17:33:01.102 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-1797940980990 placed by asha, total 141, payment pay_724670",
+  "17:33:01.622 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.DuplicateKeyException: PreparedStatementCallback; SQL [INSERT INTO orders(number, customer, total) VALUES (?, ?, ?)]; ERROR: duplicate key value violates unique constraint \"orders_number_key\"",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint \"orders_number_key\"",
+  "17:33:01.863 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-1797940981626 placed by zoya, total 728, payment pay_765823",
+  "17:33:03.006 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-1797940982265 placed by zoya, total 738, payment pay_568663",
+  "17:33:04.003 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-1797940982929 placed by tara, total 772, payment pay_591981",
+  "17:33:04.897 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-1797940984790 placed by ishaan, total 129, payment pay_389065",
+  "17:33:05.642 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-1797940985534 placed by ishaan, total 125, payment pay_547441",
+  "17:33:06.469 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-1797940986136 placed by neel, total 691, payment pay_579605",
+  "17:33:07.131 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-1797940986998 placed by ishaan, total 266, payment pay_346397",
+  "17:33:07.962 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-1797940987827 placed by neel, total 235, payment pay_786701",
+  "17:33:08.762 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-1797940988333 placed by vikram, total 107, payment pay_075247",
+  "17:33:09.469 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-1797940989084 placed by neel, total 722, payment pay_405890",
+  "17:33:09.629 WARN  [http-nio-8080-exec-16] ShopController - GET /categories/77/path not found",
+  "17:33:10.205 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-1797940990047 placed by zoya, total 331, payment pay_445492",
+  "17:33:10.946 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-1797940990732 placed by ishaan, total 536, payment pay_575378",
+  "17:33:11.827 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-1797940991615 placed by asha, total 643, payment pay_133182",
+  "17:33:12.440 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
+  "org.springframework.dao.DuplicateKeyException: PreparedStatementCallback; SQL [INSERT INTO orders(number, customer, total) VALUES (?, ?, ?)]; ERROR: duplicate key value violates unique constraint \"orders_number_key\"",
+  "Caused by: org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint \"orders_number_key\"",
+  "17:33:12.591 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-1797940992484 placed by ishaan, total 153, payment pay_095735",
+  "17:33:13.409 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-1797940993226 placed by tara, total 553, payment pay_029966",
+  "17:33:14.567 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-1797940994310 placed by tara, total 798, payment pay_000388",
+  "17:33:15.450 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-1797940995114 placed by tara, total 782, payment pay_755393",
+  "17:33:16.278 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-1797940995957 placed by vikram, total 780, payment pay_219851"
  ],
  "answer": {
   "category": "CODE_BUG",

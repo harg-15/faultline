@@ -2,7 +2,7 @@
  "id": "memory",
  "title": "The shop gets worse the longer it runs",
  "symptom": "It was fine right after the release. Later some requests started to fail.",
- "failureStartsAtSecond": 29,
+ "failureStartsAtSecond": 36,
  "releasedDuringIncident": true,
  "changes": [
   {
@@ -40,165 +40,165 @@
   "open_requests": [
    [
     3,
-    11
+    15
    ],
    [
     6,
-    12
+    15
    ],
    [
     9,
-    9
+    16
    ],
    [
     12,
-    13
+    12
    ],
    [
     15,
-    12
-   ],
-   [
-    18,
-    12
-   ],
-   [
-    30,
-    21
-   ],
-   [
-    33,
     19
    ],
    [
-    36,
+    18,
     16
+   ],
+   [
+    36,
+    14
    ],
    [
     39,
-    11
+    19
    ],
    [
     42,
-    10
+    11
    ],
    [
     45,
-    13
+    5
    ],
    [
     48,
-    13
+    20
    ],
    [
     51,
-    15
+    7
    ],
    [
     54,
-    16
-   ],
-   [
-    57,
     15
    ],
    [
+    57,
+    29
+   ],
+   [
     60,
-    12
+    25
    ],
    [
     63,
-    13
+    20
    ],
    [
     66,
-    10
+    23
    ],
    [
     69,
-    11
+    9
+   ],
+   [
+    72,
+    7
+   ],
+   [
+    75,
+    30
    ]
   ],
   "heap_used_mb": [
    [
     3,
-    37.6
+    37.4
    ],
    [
     6,
-    30.7
+    34.6
    ],
    [
     9,
-    34.1
+    29.7
    ],
    [
     12,
-    36.4
+    35.2
    ],
    [
     15,
-    38.5
+    40.4
    ],
    [
     18,
-    39.6
-   ],
-   [
-    30,
-    36.6
-   ],
-   [
-    33,
-    51.8
+    36.2
    ],
    [
     36,
-    49.7
+    31.0
    ],
    [
     39,
-    93.3
+    35.0
    ],
    [
     42,
-    115.8
+    66.6
    ],
    [
     45,
-    142.6
+    61.5
    ],
    [
     48,
-    138.7
+    84.7
    ],
    [
     51,
-    150.1
+    114.8
    ],
    [
     54,
-    145.9
+    143.1
    ],
    [
     57,
-    150.4
+    145.8
    ],
    [
     60,
-    156.7
+    146.6
    ],
    [
     63,
-    151.1
+    146.0
    ],
    [
     66,
-    151.9
+    146.4
    ],
    [
     69,
-    152.2
+    148.7
+   ],
+   [
+    72,
+    148.2
+   ],
+   [
+    75,
+    146.5
    ]
   ],
   "heap_max_mb": [
@@ -227,14 +227,6 @@
     164.4
    ],
    [
-    30,
-    164.4
-   ],
-   [
-    33,
-    164.4
-   ],
-   [
     36,
     164.4
    ],
@@ -280,6 +272,14 @@
    ],
    [
     69,
+    164.4
+   ],
+   [
+    72,
+    164.4
+   ],
+   [
+    75,
     164.4
    ]
   ],
@@ -290,55 +290,47 @@
    ],
    [
     6,
-    8.0
-   ],
-   [
-    9,
-    6.0
-   ],
-   [
-    12,
-    8.0
-   ],
-   [
-    15,
-    6.0
-   ],
-   [
-    18,
-    2.0
-   ],
-   [
-    30,
     3.0
    ],
    [
-    33,
+    9,
+    4.0
+   ],
+   [
+    12,
+    7.0
+   ],
+   [
+    15,
+    7.0
+   ],
+   [
+    18,
     10.0
    ],
    [
     36,
-    10.0
+    7.0
    ],
    [
     39,
-    6.0
-   ],
-   [
-    42,
-    8.0
-   ],
-   [
-    45,
     10.0
    ],
    [
+    42,
+    7.0
+   ],
+   [
+    45,
+    2.0
+   ],
+   [
     48,
-    6.0
+    10.0
    ],
    [
     51,
-    7.0
+    3.0
    ],
    [
     54,
@@ -346,29 +338,37 @@
    ],
    [
     57,
-    9.0
+    10.0
    ],
    [
     60,
-    2.0
+    10.0
    ],
    [
     63,
-    9.0
+    10.0
    ],
    [
     66,
-    5.0
+    10.0
    ],
    [
     69,
-    7.0
+    5.0
+   ],
+   [
+    72,
+    5.0
+   ],
+   [
+    75,
+    10.0
    ]
   ],
   "db_connections_waiting": [
    [
     3,
-    0.0
+    3.0
    ],
    [
     6,
@@ -388,23 +388,15 @@
    ],
    [
     18,
-    0.0
-   ],
-   [
-    30,
-    19.0
-   ],
-   [
-    33,
-    6.0
-   ],
-   [
-    36,
     1.0
    ],
    [
+    36,
+    16.0
+   ],
+   [
     39,
-    0.0
+    6.0
    ],
    [
     42,
@@ -412,11 +404,11 @@
    ],
    [
     45,
-    2.0
+    0.0
    ],
    [
     48,
-    0.0
+    4.0
    ],
    [
     51,
@@ -428,23 +420,31 @@
    ],
    [
     57,
-    0.0
+    9.0
    ],
    [
     60,
-    0.0
+    10.0
    ],
    [
     63,
-    0.0
+    13.0
    ],
    [
     66,
-    0.0
+    14.0
    ],
    [
     69,
     0.0
+   ],
+   [
+    72,
+    0.0
+   ],
+   [
+    75,
+    4.0
    ]
   ],
   "db_connections_max": [
@@ -473,14 +473,6 @@
     10.0
    ],
    [
-    30,
-    10.0
-   ],
-   [
-    33,
-    10.0
-   ],
-   [
     36,
     10.0
    ],
@@ -526,89 +518,97 @@
    ],
    [
     69,
+    10.0
+   ],
+   [
+    72,
+    10.0
+   ],
+   [
+    75,
     10.0
    ]
   ],
   "web_threads_busy": [
    [
     3,
-    12.0
-   ],
-   [
-    6,
-    14.0
-   ],
-   [
-    9,
-    10.0
-   ],
-   [
-    12,
-    12.0
-   ],
-   [
-    15,
-    10.0
-   ],
-   [
-    18,
-    8.0
-   ],
-   [
-    30,
-    27.0
-   ],
-   [
-    33,
-    18.0
-   ],
-   [
-    36,
-    14.0
-   ],
-   [
-    39,
-    12.0
-   ],
-   [
-    42,
-    9.0
-   ],
-   [
-    45,
-    12.0
-   ],
-   [
-    48,
-    13.0
-   ],
-   [
-    51,
     15.0
    ],
    [
-    54,
-    23.0
+    6,
+    7.0
    ],
    [
-    57,
+    9,
     14.0
    ],
    [
-    60,
+    12,
+    15.0
+   ],
+   [
+    15,
     12.0
    ],
    [
+    18,
+    16.0
+   ],
+   [
+    36,
+    28.0
+   ],
+   [
+    39,
+    21.0
+   ],
+   [
+    42,
+    11.0
+   ],
+   [
+    45,
+    4.0
+   ],
+   [
+    48,
+    16.0
+   ],
+   [
+    51,
+    7.0
+   ],
+   [
+    54,
+    22.0
+   ],
+   [
+    57,
+    22.0
+   ],
+   [
+    60,
+    16.0
+   ],
+   [
     63,
-    14.0
+    25.0
    ],
    [
     66,
-    9.0
+    25.0
    ],
    [
     69,
-    11.0
+    10.0
+   ],
+   [
+    72,
+    8.0
+   ],
+   [
+    75,
+    18.0
    ]
   ],
   "web_threads_max": [
@@ -637,14 +637,6 @@
     60.0
    ],
    [
-    30,
-    60.0
-   ],
-   [
-    33,
-    60.0
-   ],
-   [
     36,
     60.0
    ],
@@ -690,173 +682,181 @@
    ],
    [
     69,
+    60.0
+   ],
+   [
+    72,
+    60.0
+   ],
+   [
+    75,
     60.0
    ]
   ],
   "cpu_percent": [
    [
     3,
-    95.4
+    74.4
    ],
    [
     6,
-    94.4
+    65.0
    ],
    [
     9,
-    65.2
+    68.4
    ],
    [
     12,
-    54.8
+    62.2
    ],
    [
     15,
-    45.3
+    49.2
    ],
    [
     18,
-    42.0
-   ],
-   [
-    30,
-    95.6
-   ],
-   [
-    33,
-    96.2
+    63.3
    ],
    [
     36,
-    68.1
+    95.9
    ],
    [
     39,
-    43.3
+    96.8
    ],
    [
     42,
-    31.2
+    88.3
    ],
    [
     45,
-    28.3
+    76.6
    ],
    [
     48,
-    26.5
+    49.2
    ],
    [
     51,
-    27.2
+    43.2
    ],
    [
     54,
-    33.7
+    46.8
    ],
    [
     57,
-    25.0
+    55.9
    ],
    [
     60,
-    27.3
+    43.2
    ],
    [
     63,
-    28.3
+    64.9
    ],
    [
     66,
-    38.0
+    55.9
    ],
    [
     69,
-    31.7
+    64.6
+   ],
+   [
+    72,
+    61.5
+   ],
+   [
+    75,
+    53.1
    ]
   ],
   "requests_per_second": [
    [
     3,
-    57.0
+    64.0
    ],
    [
     6,
-    91.7
+    85.7
    ],
    [
     9,
-    106.7
+    94.7
    ],
    [
     12,
-    101.0
+    93.7
    ],
    [
     15,
-    104.0
+    87.3
    ],
    [
     18,
-    97.3
-   ],
-   [
-    33,
-    81.0
-   ],
-   [
-    36,
-    99.0
+    102.0
    ],
    [
     39,
-    105.7
+    53.3
    ],
    [
     42,
-    102.3
+    83.3
    ],
    [
     45,
-    105.0
+    104.7
    ],
    [
     48,
-    94.3
+    104.3
    ],
    [
     51,
-    91.0
+    99.7
    ],
    [
     54,
-    86.0
+    107.7
    ],
    [
     57,
-    90.3
+    77.7
    ],
    [
     60,
-    89.3
+    56.0
    ],
    [
     63,
-    89.3
+    80.7
    ],
    [
     66,
-    87.7
+    51.0
    ],
    [
     69,
-    90.7
+    69.3
+   ],
+   [
+    72,
+    65.7
+   ],
+   [
+    75,
+    73.7
    ]
   ],
   "error_rate_percent": [
    [
     3,
-    1.8
+    0.0
    ],
    [
     6,
@@ -879,16 +879,8 @@
     0.0
    ],
    [
-    33,
-    0.8
-   ],
-   [
-    36,
-    0.0
-   ],
-   [
     39,
-    0.0
+    1.2
    ],
    [
     42,
@@ -904,121 +896,169 @@
    ],
    [
     51,
-    0.7
+    0.0
    ],
    [
     54,
-    1.9
+    0.0
    ],
    [
     57,
-    1.1
+    0.0
    ],
    [
     60,
-    1.1
+    3.6
    ],
    [
     63,
-    2.2
+    1.7
    ],
    [
     66,
-    2.3
+    3.9
    ],
    [
     69,
-    0.7
+    1.4
+   ],
+   [
+    72,
+    1.5
+   ],
+   [
+    75,
+    0.5
    ]
   ],
   "response_time_p95_ms": [
    [
     3,
-    981.2
+    462.2
    ],
    [
     6,
-    580.3
+    654.6
    ],
    [
     9,
-    340.3
+    363.0
    ],
    [
     12,
-    381.3
+    407.0
    ],
    [
     15,
-    379.7
+    475.3
    ],
    [
     18,
-    413.4
-   ],
-   [
-    33,
-    1014.0
-   ],
-   [
-    36,
-    443.8
+    328.8
    ],
    [
     39,
-    385.7
+    1279.3
    ],
    [
     42,
-    388.0
+    918.8
    ],
    [
     45,
-    364.7
+    375.7
    ],
    [
     48,
-    508.5
+    284.2
    ],
    [
     51,
-    527.2
+    512.7
    ],
    [
     54,
-    599.8
+    321.0
    ],
    [
     57,
-    489.0
+    477.0
    ],
    [
     60,
-    564.5
+    1443.4
    ],
    [
     63,
-    550.5
+    772.5
    ],
    [
     66,
-    593.9
+    824.6
    ],
    [
     69,
-    469.7
+    1043.7
+   ],
+   [
+    72,
+    1017.0
+   ],
+   [
+    75,
+    544.7
    ]
   ]
  },
  "log": [
-  "16:44:51.207 WARN  [http-nio-8080-exec-19] ShopController - GET /categories/77/path not found",
-  "16:44:51.999 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5003 placed by neel, total 427, payment pay_316052",
-  "16:44:52.000 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5002 placed by vikram, total 464, payment pay_746255",
-  "16:44:51.999 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5014 placed by vikram, total 111, payment pay_466650",
-  "16:44:52.000 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-5005 placed by tara, total 141, payment pay_443944",
-  "16:44:52.000 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5011 placed by zoya, total 241, payment pay_956042",
-  "16:44:52.001 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-5007 placed by asha, total 748, payment pay_323993",
-  "16:44:52.087 ERROR [http-nio-8080-exec-8] ShopController - GET /products/search failed with 500",
+  "17:29:02.260 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5020 placed by asha, total 392, payment pay_621236",
+  "17:29:02.409 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5021 placed by tara, total 131, payment pay_164489",
+  "17:29:02.543 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5022 placed by tara, total 284, payment pay_314280",
+  "17:29:02.626 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5023 placed by neel, total 547, payment pay_871129",
+  "17:29:02.674 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5024 placed by ishaan, total 235, payment pay_176461",
+  "17:29:02.701 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5027 placed by ishaan, total 227, payment pay_147691",
+  "17:29:02.834 WARN  [http-nio-8080-exec-1] ShopController - GET /categories/77/path not found",
+  "17:29:03.594 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5061 placed by zoya, total 360, payment pay_631572",
+  "17:29:04.130 WARN  [http-nio-8080-exec-14] ShopController - GET /categories/77/path not found",
+  "17:29:04.575 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5100 placed by neel, total 574, payment pay_243795",
+  "17:29:04.912 INFO  [http-nio-8080-exec-11] ReportService - Report for day 24 rendered",
+  "17:29:04.997 INFO  [http-nio-8080-exec-7] ReportService - Report for day 7 rendered",
+  "17:29:05.219 WARN  [http-nio-8080-exec-22] ShopController - GET /categories/77/path not found",
+  "17:29:05.440 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-5146 placed by asha, total 122, payment pay_545626",
+  "17:29:05.552 WARN  [http-nio-8080-exec-15] ShopController - GET /categories/77/path not found",
+  "17:29:05.552 WARN  [http-nio-8080-exec-18] ShopController - GET /categories/77/path not found",
+  "17:29:05.684 WARN  [http-nio-8080-exec-9] ShopController - GET /categories/77/path not found",
+  "17:29:05.948 INFO  [http-nio-8080-exec-14] ReportService - Report for day 9 rendered",
+  "17:29:06.084 INFO  [http-nio-8080-exec-5] ReportService - Report for day 27 rendered",
+  "17:29:06.353 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-5182 placed by tara, total 116, payment pay_209291",
+  "17:29:07.328 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-5227 placed by tara, total 121, payment pay_549719",
+  "17:29:08.419 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5255 placed by tara, total 731, payment pay_361501",
+  "17:29:09.373 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-5296 placed by tara, total 487, payment pay_364515",
+  "17:29:09.475 INFO  [http-nio-8080-exec-16] ReportService - Report for day 2 rendered",
+  "17:29:10.111 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5330 placed by vikram, total 724, payment pay_344717",
+  "17:29:10.967 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-5379 placed by zoya, total 514, payment pay_052101",
+  "17:29:11.110 INFO  [http-nio-8080-exec-17] ReportService - Report for day 25 rendered",
+  "17:29:11.763 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-5419 placed by vikram, total 552, payment pay_642036",
+  "17:29:12.733 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5461 placed by tara, total 380, payment pay_679815",
+  "17:29:13.819 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-5496 placed by ishaan, total 825, payment pay_121686",
+  "17:29:14.754 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-5545 placed by vikram, total 148, payment pay_329225",
+  "17:29:15.281 WARN  [http-nio-8080-exec-18] ShopController - GET /categories/77/path not found",
+  "17:29:15.741 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5579 placed by asha, total 259, payment pay_123355",
+  "17:29:16.617 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-5618 placed by ishaan, total 798, payment pay_830017",
+  "17:29:17.538 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-5658 placed by vikram, total 245, payment pay_816294",
+  "17:29:18.324 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-5697 placed by neel, total 507, payment pay_701710",
+  "17:29:19.110 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5742 placed by ishaan, total 157, payment pay_242215",
+  "17:29:20.042 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-5780 placed by vikram, total 214, payment pay_409377",
+  "17:29:20.833 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5821 placed by neel, total 365, payment pay_226653",
+  "17:29:21.685 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-5866 placed by vikram, total 150, payment pay_988311",
+  "17:29:22.855 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...",
+  "17:29:22.861 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.",
+  "17:29:26.072 INFO  [main] ShopApplication - Starting ShopApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/shop.jar started by root in /)",
+  "17:29:26.082 INFO  [main] ShopApplication - No active profile set, falling back to 1 default profile: \"default\"",
+  "17:29:35.619 INFO  [main] ShopApplication - Started ShopApplication in 10.867 seconds (process running for 12.119)",
+  "17:29:36.366 INFO  [http-nio-8080-exec-1] HikariDataSource - HikariPool-1 - Starting...",
+  "17:29:36.405 INFO  [http-nio-8080-exec-1] HikariDataSource - HikariPool-1 - Start completed.",
+  "17:29:36.969 ERROR [http-nio-8080-exec-2] ShopController - GET /products/search failed with 500",
   "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
   "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
@@ -1026,27 +1066,14 @@
   "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:798)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.queryForList(JdbcTemplate.java:937)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=6, active=6, idle=0, waiting=10)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 501ms (total=1, active=1, idle=0, waiting=0)",
   "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
   "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
   "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
-  "16:44:52.095 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
-  "org.springframework.transaction.CannotCreateTransactionException: Could not open JDBC Connection for transaction",
-  "\tat org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:308)",
-  "\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.startTransaction(AbstractPlatformTransactionManager.java:521)",
-  "\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.getTransaction(AbstractPlatformTransactionManager.java:394)",
-  "\tat org.springframework.transaction.support.TransactionTemplate.execute(TransactionTemplate.java:123)",
-  "\tat com.shop.OrderService.place(OrderService.java:40)",
-  "\tat com.shop.ShopController.order(ShopController.java:33)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=6, active=6, idle=0, waiting=9)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
-  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
-  "\tat org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:259)",
-  "16:44:52.291 ERROR [http-nio-8080-exec-29] ShopController - GET /products/search failed with 500",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:107)",
+  "17:29:36.925 ERROR [http-nio-8080-exec-3] ShopController - GET /products/search failed with 500",
   "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
   "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
@@ -1054,54 +1081,18 @@
   "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:798)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.queryForList(JdbcTemplate.java:937)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=7, active=7, idle=0, waiting=12)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 501ms (total=1, active=1, idle=0, waiting=0)",
   "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
   "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
   "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
-  "16:44:52.326 WARN  [http-nio-8080-exec-12] ShopController - GET /categories/77/path not found",
-  "16:44:52.673 WARN  [http-nio-8080-exec-18] ShopController - GET /categories/77/path not found",
-  "16:44:52.699 INFO  [http-nio-8080-exec-12] ReportService - Report for day 12 rendered",
-  "16:44:52.913 WARN  [http-nio-8080-exec-18] ShopController - GET /categories/77/path not found",
-  "16:44:52.993 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5042 placed by asha, total 434, payment pay_275838",
-  "16:44:53.639 INFO  [http-nio-8080-exec-4] ReportService - Report for day 3 rendered",
-  "16:44:53.883 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-5077 placed by vikram, total 617, payment pay_404526",
-  "16:44:54.773 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5126 placed by vikram, total 92, payment pay_427745",
-  "16:44:54.789 WARN  [http-nio-8080-exec-5] ShopController - GET /categories/77/path not found",
-  "16:44:54.873 INFO  [http-nio-8080-exec-28] ReportService - Report for day 17 rendered",
-  "16:44:54.984 WARN  [http-nio-8080-exec-13] ShopController - GET /categories/77/path not found",
-  "16:44:55.377 INFO  [http-nio-8080-exec-17] ReportService - Report for day 17 rendered",
-  "16:44:55.706 INFO  [http-nio-8080-exec-8] ReportService - Report for day 27 rendered",
-  "16:44:55.732 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5149 placed by neel, total 760, payment pay_790782",
-  "16:44:56.681 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-5192 placed by tara, total 657, payment pay_149941",
-  "16:44:57.019 INFO  [http-nio-8080-exec-18] ReportService - Report for day 12 rendered",
-  "16:44:57.439 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5244 placed by asha, total 293, payment pay_573143",
-  "16:44:58.323 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5283 placed by asha, total 524, payment pay_134535",
-  "16:44:59.152 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-5325 placed by neel, total 107, payment pay_283303",
-  "16:44:59.915 INFO  [http-nio-8080-exec-27] OrderService - Order ORD-5353 placed by asha, total 754, payment pay_477380",
-  "16:45:00.571 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-5397 placed by neel, total 126, payment pay_917587",
-  "16:45:01.476 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5447 placed by vikram, total 106, payment pay_168017",
-  "16:45:01.859 WARN  [http-nio-8080-exec-10] ShopController - GET /categories/77/path not found",
-  "16:45:02.287 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5483 placed by vikram, total 248, payment pay_660979",
-  "16:45:03.268 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-5519 placed by zoya, total 805, payment pay_961496",
-  "16:45:04.065 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5562 placed by neel, total 531, payment pay_310987",
-  "16:45:04.869 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-5601 placed by vikram, total 753, payment pay_078440",
-  "16:45:05.744 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-5645 placed by asha, total 119, payment pay_681040",
-  "16:45:06.512 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5677 placed by asha, total 786, payment pay_779769",
-  "16:45:07.385 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5725 placed by asha, total 237, payment pay_056983",
-  "16:45:08.282 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5769 placed by tara, total 108, payment pay_276810",
-  "16:45:09.110 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-5793 placed by neel, total 717, payment pay_301411",
-  "16:45:09.968 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5843 placed by zoya, total 220, payment pay_594698",
-  "16:45:10.814 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-5882 placed by neel, total 473, payment pay_746753",
-  "16:45:11.814 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...",
-  "16:45:11.820 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.",
-  "16:45:14.288 INFO  [main] ShopApplication - Starting ShopApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/shop.jar started by root in /)",
-  "16:45:14.296 INFO  [main] ShopApplication - No active profile set, falling back to 1 default profile: \"default\"",
-  "16:45:19.803 INFO  [main] ShopApplication - Started ShopApplication in 6.51 seconds (process running for 7.43)",
-  "16:45:20.573 INFO  [http-nio-8080-exec-14] HikariDataSource - HikariPool-1 - Starting...",
-  "16:45:20.610 INFO  [http-nio-8080-exec-14] HikariDataSource - HikariPool-1 - Start completed.",
-  "16:45:21.203 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:107)",
+  "17:29:36.960 ERROR [http-nio-8080-exec-1] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 501ms (total=1, active=1, idle=0, waiting=0)",
+  "17:29:36.977 WARN  [http-nio-8080-exec-4] CatalogService - Slow query took 660 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
+  "17:29:38.875 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
   "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
   "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:396)",
@@ -1109,47 +1100,61 @@
   "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:490)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:522)",
   "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:528)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 513ms (total=2, active=2, idle=0, waiting=18)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=8, active=8, idle=0, waiting=7)",
   "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
   "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
   "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
   "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
-  "16:45:21.204 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
-  "16:45:21.588 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-5912 placed by asha, total 124, payment pay_181028",
-  "16:45:22.081 INFO  [http-nio-8080-exec-9] ReportService - Report for day 5 rendered, 1 reports cached",
-  "16:45:22.426 INFO  [http-nio-8080-exec-14] ReportService - Report for day 26 rendered, 2 reports cached",
-  "16:45:22.573 WARN  [http-nio-8080-exec-10] ShopController - GET /categories/77/path not found",
-  "16:45:22.757 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-5953 placed by tara, total 807, payment pay_093971",
-  "16:45:23.454 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-6007 placed by vikram, total 150, payment pay_914248",
-  "16:45:24.272 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-6046 placed by ishaan, total 262, payment pay_853417",
-  "16:45:25.106 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-6082 placed by vikram, total 698, payment pay_798486",
-  "16:45:25.115 INFO  [http-nio-8080-exec-29] ReportService - Report for day 17 rendered, 3 reports cached",
-  "16:45:25.884 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-6123 placed by neel, total 223, payment pay_596203",
-  "16:45:26.660 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-6161 placed by tara, total 542, payment pay_967354",
-  "16:45:27.453 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-6209 placed by vikram, total 125, payment pay_092953",
-  "16:45:27.677 INFO  [http-nio-8080-exec-28] ReportService - Report for day 5 rendered, 4 reports cached",
-  "16:45:27.763 INFO  [http-nio-8080-exec-16] ReportService - Report for day 12 rendered, 5 reports cached",
-  "16:45:28.293 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-6241 placed by asha, total 393, payment pay_485668",
-  "16:45:28.678 INFO  [http-nio-8080-exec-25] ReportService - Report for day 15 rendered, 6 reports cached",
-  "16:45:28.999 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-6284 placed by neel, total 145, payment pay_343682",
-  "16:45:29.769 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-6319 placed by zoya, total 243, payment pay_344711",
-  "16:45:30.664 INFO  [http-nio-8080-exec-27] OrderService - Order ORD-6369 placed by ishaan, total 256, payment pay_218564",
-  "16:45:31.457 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-6403 placed by zoya, total 509, payment pay_863549",
-  "16:45:32.142 INFO  [http-nio-8080-exec-14] OrderService - Order ORD-6446 placed by vikram, total 266, payment pay_856122",
-  "16:45:32.886 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-6482 placed by tara, total 273, payment pay_509149",
-  "16:45:33.704 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-6524 placed by neel, total 268, payment pay_975682",
-  "16:45:34.409 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-6557 placed by ishaan, total 791, payment pay_491352",
-  "16:45:35.217 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-6593 placed by neel, total 520, payment pay_399832",
-  "16:45:35.994 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-6646 placed by neel, total 233, payment pay_642502",
-  "16:45:36.973 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-6688 placed by asha, total 121, payment pay_969089",
-  "16:45:36.980 WARN  [http-nio-8080-exec-20] ShopController - GET /categories/77/path not found",
-  "16:45:37.587 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-6725 placed by tara, total 136, payment pay_903623",
-  "16:45:38.643 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-6769 placed by tara, total 411, payment pay_409667",
-  "16:45:39.368 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-6804 placed by zoya, total 265, payment pay_514203",
-  "16:45:40.280 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-6809 placed by tara, total 781, payment pay_807488",
-  "16:45:41.095 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-6884 placed by ishaan, total 264, payment pay_014576",
-  "16:45:41.405 ERROR [http-nio-8080-exec-5] ShopController - GET /reports/daily failed with 500",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:107)",
+  "17:29:38.874 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
+  "org.springframework.transaction.CannotCreateTransactionException: Could not open JDBC Connection for transaction",
+  "\tat org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:308)",
+  "\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.startTransaction(AbstractPlatformTransactionManager.java:521)",
+  "\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.getTransaction(AbstractPlatformTransactionManager.java:394)",
+  "\tat org.springframework.transaction.support.TransactionTemplate.execute(TransactionTemplate.java:123)",
+  "\tat com.shop.OrderService.place(OrderService.java:40)",
+  "\tat com.shop.ShopController.order(ShopController.java:33)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=8, active=8, idle=0, waiting=8)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
+  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
+  "\tat org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:259)",
+  "\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.startTransaction(AbstractPlatformTransactionManager.java:521)",
+  "17:29:39.184 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-5904 placed by neel, total 752, payment pay_007864",
+  "17:29:39.971 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-5946 placed by vikram, total 252, payment pay_482600",
+  "17:29:40.977 INFO  [http-nio-8080-exec-29] ReportService - Report for day 26 rendered, 1 reports cached",
+  "17:29:41.446 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5975 placed by asha, total 531, payment pay_085059",
+  "17:29:42.089 INFO  [http-nio-8080-exec-1] ReportService - Report for day 12 rendered, 2 reports cached",
+  "17:29:42.186 INFO  [http-nio-8080-exec-10] ReportService - Report for day 29 rendered, 3 reports cached",
+  "17:29:42.627 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-6026 placed by vikram, total 151, payment pay_240973",
+  "17:29:43.351 INFO  [http-nio-8080-exec-30] OrderService - Order ORD-6066 placed by vikram, total 117, payment pay_855227",
+  "17:29:43.741 INFO  [http-nio-8080-exec-14] ReportService - Report for day 10 rendered, 4 reports cached",
+  "17:29:44.162 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-6099 placed by ishaan, total 528, payment pay_526706",
+  "17:29:45.016 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-6144 placed by asha, total 142, payment pay_882211",
+  "17:29:45.936 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-6185 placed by neel, total 257, payment pay_773979",
+  "17:29:46.076 WARN  [http-nio-8080-exec-22] ShopController - GET /categories/77/path not found",
+  "17:29:46.614 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-6223 placed by asha, total 303, payment pay_417362",
+  "17:29:47.304 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-6261 placed by tara, total 213, payment pay_750897",
+  "17:29:47.896 INFO  [http-nio-8080-exec-25] ReportService - Report for day 2 rendered, 5 reports cached",
+  "17:29:48.041 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-6296 placed by vikram, total 530, payment pay_094828",
+  "17:29:48.736 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-6335 placed by asha, total 236, payment pay_623508",
+  "17:29:49.526 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-6388 placed by tara, total 143, payment pay_526803",
+  "17:29:49.558 INFO  [http-nio-8080-exec-1] ReportService - Report for day 4 rendered, 6 reports cached",
+  "17:29:50.357 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-6408 placed by neel, total 243, payment pay_891406",
+  "17:29:51.498 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-6459 placed by zoya, total 445, payment pay_371206",
+  "17:29:52.216 INFO  [http-nio-8080-exec-23] OrderService - Order ORD-6501 placed by ishaan, total 143, payment pay_237714",
+  "17:29:52.973 INFO  [http-nio-8080-exec-24] OrderService - Order ORD-6544 placed by neel, total 257, payment pay_655486",
+  "17:29:53.819 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-6577 placed by asha, total 680, payment pay_280543",
+  "17:29:54.720 INFO  [http-nio-8080-exec-27] OrderService - Order ORD-6626 placed by vikram, total 111, payment pay_983333",
+  "17:29:55.451 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-6658 placed by tara, total 579, payment pay_564088",
+  "17:29:56.316 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-6694 placed by vikram, total 760, payment pay_258259",
+  "17:29:57.025 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-6745 placed by asha, total 290, payment pay_446603",
+  "17:29:57.212 WARN  [http-nio-8080-exec-20] ShopController - GET /categories/77/path not found",
+  "17:29:57.819 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-6773 placed by zoya, total 102, payment pay_743212",
+  "17:29:58.588 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-6826 placed by tara, total 124, payment pay_458963",
+  "17:29:59.268 ERROR [http-nio-8080-exec-17] ShopController - GET /reports/daily failed with 500",
   "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.OutOfMemoryError: Java heap space",
   "\tat org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:967)",
   "\tat org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:855)",
@@ -1160,10 +1165,11 @@
   "Caused by: java.lang.OutOfMemoryError: Java heap space",
   "\tat com.shop.ReportService.daily(ReportService.java:36)",
   "\tat com.shop.ShopController.report(ShopController.java:36)",
-  "\tat java.base/java.lang.invoke.LambdaForm$DMH/0x00007f18b4514000.invokeVirtual(LambdaForm$DMH)",
-  "\tat java.base/java.lang.invoke.LambdaForm$MH/0x00007f18b4610800.invoke(LambdaForm$MH)",
+  "\tat java.base/java.lang.invoke.LambdaForm$DMH/0x00007f687b51c000.invokeVirtual(LambdaForm$DMH)",
+  "\tat java.base/java.lang.invoke.LambdaForm$MH/0x00007f687b655400.invoke(LambdaForm$MH)",
   "\tat java.base/java.lang.invoke.Invokers$Holder.invokeExact_MT(Invokers$Holder)",
-  "16:45:41.408 ERROR [http-nio-8080-exec-27] ShopController - GET /reports/daily failed with 500",
+  "\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl(Unknown Source)",
+  "17:29:59.732 ERROR [http-nio-8080-exec-8] ShopController - GET /reports/daily failed with 500",
   "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.OutOfMemoryError: Java heap space",
   "\tat org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:967)",
   "\tat org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:855)",
@@ -1174,36 +1180,77 @@
   "Caused by: java.lang.OutOfMemoryError: Java heap space",
   "\tat com.shop.ReportService.daily(ReportService.java:36)",
   "\tat com.shop.ShopController.report(ShopController.java:36)",
-  "\tat java.base/java.lang.invoke.LambdaForm$DMH/0x00007f18b4514000.invokeVirtual(LambdaForm$DMH)",
-  "\tat java.base/java.lang.invoke.LambdaForm$MH/0x00007f18b4610800.invoke(LambdaForm$MH)",
+  "\tat java.base/java.lang.invoke.LambdaForm$DMH/0x00007f687b51c000.invokeVirtual(LambdaForm$DMH)",
+  "\tat java.base/java.lang.invoke.LambdaForm$MH/0x00007f687b655400.invoke(LambdaForm$MH)",
   "\tat java.base/java.lang.invoke.Invokers$Holder.invokeExact_MT(Invokers$Holder)",
-  "16:45:42.108 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-6929 placed by neel, total 122, payment pay_656469",
-  "16:45:42.734 INFO  [http-nio-8080-exec-30] OrderService - Order ORD-6951 placed by zoya, total 562, payment pay_180915",
-  "16:45:43.091 ERROR [http-nio-8080-exec-8] ShopController - GET /reports/daily failed with 500",
-  "16:45:43.699 ERROR [http-nio-8080-exec-13] ShopController - GET /reports/daily failed with 500",
-  "16:45:43.956 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-7008 placed by vikram, total 270, payment pay_484844",
-  "16:45:43.956 ERROR [http-nio-8080-exec-18] ShopController - GET /reports/daily failed with 500",
-  "16:45:44.255 ERROR [http-nio-8080-exec-22] ShopController - GET /reports/daily failed with 500",
-  "16:45:45.002 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-7029 placed by ishaan, total 497, payment pay_518913",
-  "16:45:45.732 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-7087 placed by zoya, total 278, payment pay_703998",
-  "16:45:46.555 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-7127 placed by ishaan, total 300, payment pay_935652",
-  "16:45:47.333 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-7169 placed by vikram, total 133, payment pay_482841",
-  "16:45:48.062 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-7207 placed by neel, total 261, payment pay_908127",
-  "16:45:49.031 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-7238 placed by tara, total 428, payment pay_076274",
-  "16:45:49.947 INFO  [http-nio-8080-exec-17] OrderService - Order ORD-7266 placed by asha, total 653, payment pay_524040",
-  "16:45:50.728 INFO  [http-nio-8080-exec-22] OrderService - Order ORD-7324 placed by tara, total 367, payment pay_038882",
-  "16:45:51.524 INFO  [http-nio-8080-exec-27] OrderService - Order ORD-7363 placed by ishaan, total 553, payment pay_377590",
-  "16:45:52.346 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-7405 placed by ishaan, total 479, payment pay_581938",
-  "16:45:53.605 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-7449 placed by tara, total 106, payment pay_845440",
-  "16:45:54.522 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-7474 placed by tara, total 550, payment pay_469458",
-  "16:45:55.279 WARN  [http-nio-8080-exec-14] ShopController - GET /categories/77/path not found",
-  "16:45:55.442 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-7523 placed by neel, total 560, payment pay_427637",
-  "16:45:56.330 ERROR [http-nio-8080-exec-29] ShopController - GET /reports/daily failed with 500",
-  "16:45:56.590 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-7566 placed by asha, total 375, payment pay_069657",
-  "16:45:57.433 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-7608 placed by asha, total 141, payment pay_937068",
-  "16:45:58.352 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-7648 placed by zoya, total 119, payment pay_840800",
-  "16:45:59.384 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-7687 placed by ishaan, total 254, payment pay_361178",
-  "16:46:00.275 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-7728 placed by asha, total 250, payment pay_399566"
+  "\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl(Unknown Source)",
+  "17:29:59.779 ERROR [http-nio-8080-exec-25] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=9)",
+  "17:29:59.780 ERROR [http-nio-8080-exec-30] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:396)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:480)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:490)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:522)",
+  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:528)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=10, active=10, idle=0, waiting=8)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
+  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
+  "\tat org.springframework.jdbc.datasource.DataSourceUtils.doGetConnection(DataSourceUtils.java:107)",
+  "17:30:00.231 ERROR [http-nio-8080-exec-5] ShopController - GET /reports/daily failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.OutOfMemoryError: Java heap space",
+  "Caused by: java.lang.OutOfMemoryError: Java heap space",
+  "17:30:00.746 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-6856 placed by neel, total 107, payment pay_909444",
+  "17:30:01.410 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-6905 placed by ishaan, total 281, payment pay_695089",
+  "17:30:01.845 ERROR [http-nio-8080-exec-13] ShopController - GET /reports/daily failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.OutOfMemoryError: Java heap space",
+  "Caused by: java.lang.OutOfMemoryError: Java heap space",
+  "17:30:02.217 ERROR [http-nio-8080-exec-4] ShopController - GET /reports/daily failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.OutOfMemoryError: Java heap space",
+  "Caused by: java.lang.OutOfMemoryError: Java heap space",
+  "17:30:02.668 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-6937 placed by vikram, total 776, payment pay_916559",
+  "17:30:03.308 ERROR [http-nio-8080-exec-27] ShopController - GET /reports/daily failed with 500",
+  "jakarta.servlet.ServletException: Handler dispatch failed: java.lang.OutOfMemoryError: Java heap space",
+  "Caused by: java.lang.OutOfMemoryError: Java heap space",
+  "17:30:03.672 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-6982 placed by vikram, total 288, payment pay_265373",
+  "17:30:04.811 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-7010 placed by vikram, total 509, payment pay_107813",
+  "17:30:06.078 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-7060 placed by tara, total 209, payment pay_675400",
+  "17:30:07.375 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-7104 placed by ishaan, total 480, payment pay_428640",
+  "17:30:09.096 INFO  [http-nio-8080-exec-26] OrderService - Order ORD-7149 placed by tara, total 260, payment pay_415152",
+  "17:30:09.739 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-7183 placed by vikram, total 149, payment pay_235404",
+  "17:30:11.089 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-7221 placed by ishaan, total 140, payment pay_534317",
+  "17:30:12.710 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-7253 placed by ishaan, total 789, payment pay_916491",
+  "17:30:13.933 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-7303 placed by asha, total 538, payment pay_605852",
+  "17:30:14.675 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-7334 placed by vikram, total 761, payment pay_781644",
+  "17:30:15.501 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-7381 placed by ishaan, total 575, payment pay_527576",
+  "17:30:17.174 WARN  [http-nio-8080-exec-26] CatalogService - Slow query took 676 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
+  "17:30:17.181 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
+  "org.springframework.transaction.CannotCreateTransactionException: Could not open JDBC Connection for transaction",
+  "\tat org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:308)",
+  "\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.startTransaction(AbstractPlatformTransactionManager.java:521)",
+  "\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.getTransaction(AbstractPlatformTransactionManager.java:394)",
+  "\tat org.springframework.transaction.support.TransactionTemplate.execute(TransactionTemplate.java:123)",
+  "\tat com.shop.OrderService.place(OrderService.java:40)",
+  "\tat com.shop.ShopController.order(ShopController.java:33)",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 651ms (total=10, active=10, idle=0, waiting=5)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
+  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
+  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
+  "\tat org.springframework.jdbc.datasource.DataSourceTransactionManager.doBegin(DataSourceTransactionManager.java:259)",
+  "\tat org.springframework.transaction.support.AbstractPlatformTransactionManager.startTransaction(AbstractPlatformTransactionManager.java:521)",
+  "17:30:17.181 ERROR [http-nio-8080-exec-29] ShopController - GET /products/search failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 651ms (total=10, active=10, idle=0, waiting=3)",
+  "17:30:17.181 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
+  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
+  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 791ms (total=10, active=10, idle=0, waiting=4)",
+  "17:30:17.675 INFO  [http-nio-8080-exec-6] OrderService - Order ORD-7425 placed by neel, total 531, payment pay_393117"
  ],
  "answer": {
   "category": "MEMORY_LEAK",

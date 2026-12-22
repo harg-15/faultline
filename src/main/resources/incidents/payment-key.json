@@ -2,7 +2,7 @@
  "id": "payment-key",
  "title": "All payments are refused",
  "symptom": "The payment provider refuses every order.",
- "failureStartsAtSecond": 29,
+ "failureStartsAtSecond": 36,
  "releasedDuringIncident": true,
  "changes": [
   {
@@ -40,157 +40,165 @@
   "open_requests": [
    [
     3,
-    10
+    14
    ],
    [
     6,
-    12
+    14
    ],
    [
     9,
-    16
+    10
    ],
    [
     12,
-    8
+    10
    ],
    [
     15,
-    15
+    14
    ],
    [
     18,
-    22
-   ],
-   [
-    30,
-    22
-   ],
-   [
-    33,
-    13
-   ],
-   [
-    36,
-    11
-   ],
-   [
-    39,
-    8
-   ],
-   [
-    42,
-    10
-   ],
-   [
-    45,
-    10
-   ],
-   [
-    48,
-    14
-   ],
-   [
-    51,
     15
    ],
    [
-    54,
+    36,
+    25
+   ],
+   [
+    39,
+    21
+   ],
+   [
+    42,
+    23
+   ],
+   [
+    45,
+    17
+   ],
+   [
+    48,
+    9
+   ],
+   [
+    51,
     14
+   ],
+   [
+    54,
+    8
    ],
    [
     57,
-    11
+    18
    ],
    [
     60,
-    11
+    18
    ],
    [
     63,
-    11
+    14
    ],
    [
     66,
-    14
+    19
+   ],
+   [
+    69,
+    20
+   ],
+   [
+    72,
+    12
+   ],
+   [
+    75,
+    11
    ]
   ],
   "heap_used_mb": [
    [
     3,
-    40.5
-   ],
-   [
-    6,
-    37.8
-   ],
-   [
-    9,
-    40.4
-   ],
-   [
-    12,
-    41.0
-   ],
-   [
-    15,
-    41.9
-   ],
-   [
-    18,
-    42.8
-   ],
-   [
-    30,
-    33.2
-   ],
-   [
-    33,
-    39.7
-   ],
-   [
-    36,
-    41.7
-   ],
-   [
-    39,
-    41.2
-   ],
-   [
-    42,
-    32.0
-   ],
-   [
-    45,
-    35.8
-   ],
-   [
-    48,
-    40.7
-   ],
-   [
-    51,
-    34.0
-   ],
-   [
-    54,
     37.0
    ],
    [
+    6,
+    35.0
+   ],
+   [
+    9,
+    29.9
+   ],
+   [
+    12,
+    36.6
+   ],
+   [
+    15,
+    31.1
+   ],
+   [
+    18,
+    38.1
+   ],
+   [
+    36,
+    30.2
+   ],
+   [
+    39,
+    27.2
+   ],
+   [
+    42,
+    29.5
+   ],
+   [
+    45,
+    33.6
+   ],
+   [
+    48,
+    39.6
+   ],
+   [
+    51,
+    44.9
+   ],
+   [
+    54,
+    32.5
+   ],
+   [
     57,
-    38.4
+    39.8
    ],
    [
     60,
-    30.8
+    44.3
    ],
    [
     63,
-    34.2
+    32.6
    ],
    [
     66,
-    38.5
+    40.3
+   ],
+   [
+    69,
+    31.5
+   ],
+   [
+    72,
+    38.7
+   ],
+   [
+    75,
+    44.8
    ]
   ],
   "heap_max_mb": [
@@ -219,14 +227,6 @@
     164.4
    ],
    [
-    30,
-    164.4
-   ],
-   [
-    33,
-    164.4
-   ],
-   [
     36,
     164.4
    ],
@@ -269,16 +269,28 @@
    [
     66,
     164.4
+   ],
+   [
+    69,
+    164.4
+   ],
+   [
+    72,
+    164.4
+   ],
+   [
+    75,
+    164.4
    ]
   ],
   "db_connections_active": [
    [
     3,
-    9.0
+    10.0
    ],
    [
     6,
-    7.0
+    10.0
    ],
    [
     9,
@@ -286,43 +298,35 @@
    ],
    [
     12,
-    5.0
+    6.0
    ],
    [
     15,
-    10.0
+    6.0
    ],
    [
     18,
-    10.0
-   ],
-   [
-    30,
-    5.0
-   ],
-   [
-    33,
-    6.0
-   ],
-   [
-    36,
     7.0
    ],
    [
+    36,
+    10.0
+   ],
+   [
     39,
-    5.0
+    10.0
    ],
    [
     42,
-    6.0
+    9.0
    ],
    [
     45,
-    8.0
+    5.0
    ],
    [
     48,
-    10.0
+    6.0
    ],
    [
     51,
@@ -330,22 +334,34 @@
    ],
    [
     54,
-    8.0
+    1.0
    ],
    [
     57,
-    5.0
+    9.0
    ],
    [
     60,
-    8.0
+    4.0
    ],
    [
     63,
-    7.0
+    8.0
    ],
    [
     66,
+    10.0
+   ],
+   [
+    69,
+    10.0
+   ],
+   [
+    72,
+    7.0
+   ],
+   [
+    75,
     7.0
    ]
   ],
@@ -356,7 +372,7 @@
    ],
    [
     6,
-    0.0
+    1.0
    ],
    [
     9,
@@ -368,31 +384,23 @@
    ],
    [
     15,
-    2.0
+    0.0
    ],
    [
     18,
-    8.0
-   ],
-   [
-    30,
-    8.0
-   ],
-   [
-    33,
     0.0
    ],
    [
     36,
-    0.0
+    10.0
    ],
    [
     39,
-    0.0
+    5.0
    ],
    [
     42,
-    0.0
+    2.0
    ],
    [
     45,
@@ -400,11 +408,11 @@
    ],
    [
     48,
-    3.0
+    0.0
    ],
    [
     51,
-    2.0
+    0.0
    ],
    [
     54,
@@ -424,6 +432,18 @@
    ],
    [
     66,
+    4.0
+   ],
+   [
+    69,
+    7.0
+   ],
+   [
+    72,
+    0.0
+   ],
+   [
+    75,
     0.0
    ]
   ],
@@ -453,14 +473,6 @@
     10.0
    ],
    [
-    30,
-    10.0
-   ],
-   [
-    33,
-    10.0
-   ],
-   [
     36,
     10.0
    ],
@@ -502,85 +514,101 @@
    ],
    [
     66,
+    10.0
+   ],
+   [
+    69,
+    10.0
+   ],
+   [
+    72,
+    10.0
+   ],
+   [
+    75,
     10.0
    ]
   ],
   "web_threads_busy": [
    [
     3,
-    14.0
+    13.0
    ],
    [
     6,
-    14.0
+    10.0
    ],
    [
     9,
-    13.0
+    10.0
    ],
    [
     12,
-    7.0
-   ],
-   [
-    15,
-    15.0
-   ],
-   [
-    18,
-    21.0
-   ],
-   [
-    30,
-    23.0
-   ],
-   [
-    33,
-    14.0
-   ],
-   [
-    36,
-    13.0
-   ],
-   [
-    39,
-    6.0
-   ],
-   [
-    42,
-    10.0
-   ],
-   [
-    45,
-    10.0
-   ],
-   [
-    48,
-    15.0
-   ],
-   [
-    51,
-    14.0
-   ],
-   [
-    54,
-    13.0
-   ],
-   [
-    57,
     9.0
    ],
    [
-    60,
+    15,
+    13.0
+   ],
+   [
+    18,
     11.0
+   ],
+   [
+    36,
+    22.0
+   ],
+   [
+    39,
+    22.0
+   ],
+   [
+    42,
+    9.0
+   ],
+   [
+    45,
+    15.0
+   ],
+   [
+    48,
+    10.0
+   ],
+   [
+    51,
+    10.0
+   ],
+   [
+    54,
+    10.0
+   ],
+   [
+    57,
+    12.0
+   ],
+   [
+    60,
+    7.0
    ],
    [
     63,
-    11.0
+    12.0
    ],
    [
     66,
-    15.0
+    18.0
+   ],
+   [
+    69,
+    22.0
+   ],
+   [
+    72,
+    14.0
+   ],
+   [
+    75,
+    12.0
    ]
   ],
   "web_threads_max": [
@@ -609,14 +637,6 @@
     60.0
    ],
    [
-    30,
-    60.0
-   ],
-   [
-    33,
-    60.0
-   ],
-   [
     36,
     60.0
    ],
@@ -658,95 +678,111 @@
    ],
    [
     66,
+    60.0
+   ],
+   [
+    69,
+    60.0
+   ],
+   [
+    72,
+    60.0
+   ],
+   [
+    75,
     60.0
    ]
   ],
   "cpu_percent": [
    [
     3,
-    98.6
+    81.4
    ],
    [
     6,
-    92.2
+    73.0
    ],
    [
     9,
-    72.1
+    55.7
    ],
    [
     12,
-    45.2
+    33.2
    ],
    [
     15,
-    42.5
+    33.0
    ],
    [
     18,
-    43.7
-   ],
-   [
-    30,
-    96.2
-   ],
-   [
-    33,
-    96.4
+    51.5
    ],
    [
     36,
-    65.3
+    94.6
    ],
    [
     39,
-    42.0
+    99.5
    ],
    [
     42,
-    44.3
+    91.7
    ],
    [
     45,
-    39.8
+    77.1
    ],
    [
     48,
-    38.3
+    67.4
    ],
    [
     51,
-    37.7
+    58.2
    ],
    [
     54,
-    37.6
+    60.5
    ],
    [
     57,
-    29.5
+    50.0
    ],
    [
     60,
-    35.3
+    51.0
    ],
    [
     63,
-    33.8
+    53.0
    ],
    [
     66,
-    42.3
+    36.3
+   ],
+   [
+    69,
+    27.7
+   ],
+   [
+    72,
+    49.8
+   ],
+   [
+    75,
+    58.9
    ]
   ],
   "requests_per_second": [
    [
     3,
-    77.0
+    72.0
    ],
    [
     6,
-    92.7
+    91.3
    ],
    [
     9,
@@ -754,69 +790,73 @@
    ],
    [
     12,
-    93.7
+    96.7
    ],
    [
     15,
-    93.3
+    94.0
    ],
    [
     18,
-    93.3
-   ],
-   [
-    33,
-    92.3
-   ],
-   [
-    36,
-    92.7
+    97.3
    ],
    [
     39,
-    89.7
+    69.3
    ],
    [
     42,
-    102.3
+    70.0
    ],
    [
     45,
-    108.0
+    86.0
    ],
    [
     48,
-    106.3
+    88.7
    ],
    [
     51,
-    114.3
+    86.0
    ],
    [
     54,
-    102.0
+    91.0
    ],
    [
     57,
-    95.3
+    96.3
    ],
    [
     60,
-    105.0
+    87.7
    ],
    [
     63,
-    102.0
+    94.0
    ],
    [
     66,
-    106.0
+    98.3
+   ],
+   [
+    69,
+    100.3
+   ],
+   [
+    72,
+    98.3
+   ],
+   [
+    75,
+    91.7
    ]
   ],
   "error_rate_percent": [
    [
     3,
-    0.4
+    0.0
    ],
    [
     6,
@@ -839,218 +879,195 @@
     0.0
    ],
    [
-    33,
-    51.3
-   ],
-   [
-    36,
-    55.4
-   ],
-   [
     39,
-    48.0
+    43.3
    ],
    [
     42,
-    47.2
+    51.9
    ],
    [
     45,
-    46.6
-   ],
-   [
-    48,
-    51.4
-   ],
-   [
-    51,
     46.1
    ],
    [
+    48,
+    54.9
+   ],
+   [
+    51,
+    50.0
+   ],
+   [
     54,
-    49.3
+    47.3
    ],
    [
     57,
-    52.4
+    47.8
    ],
    [
     60,
-    54.0
+    46.4
    ],
    [
     63,
-    52.3
+    50.7
    ],
    [
     66,
-    52.2
+    50.8
+   ],
+   [
+    69,
+    53.8
+   ],
+   [
+    72,
+    50.5
+   ],
+   [
+    75,
+    52.0
    ]
   ],
   "response_time_p95_ms": [
    [
     3,
-    860.7
-   ],
-   [
-    6,
-    451.6
-   ],
-   [
-    9,
-    417.5
-   ],
-   [
-    12,
-    494.5
-   ],
-   [
-    15,
-    440.7
-   ],
-   [
-    18,
-    416.0
-   ],
-   [
-    33,
-    626.8
-   ],
-   [
-    36,
-    422.8
-   ],
-   [
-    39,
-    514.8
-   ],
-   [
-    42,
-    412.9
-   ],
-   [
-    45,
     329.0
    ],
    [
+    6,
+    524.2
+   ],
+   [
+    9,
+    371.4
+   ],
+   [
+    12,
+    481.8
+   ],
+   [
+    15,
+    444.8
+   ],
+   [
+    18,
+    452.5
+   ],
+   [
+    39,
+    1098.2
+   ],
+   [
+    42,
+    616.9
+   ],
+   [
+    45,
+    509.0
+   ],
+   [
     48,
-    351.8
+    437.7
    ],
    [
     51,
-    333.1
+    527.6
    ],
    [
     54,
-    369.3
+    570.5
    ],
    [
     57,
-    458.9
+    376.6
    ],
    [
     60,
-    342.9
+    424.2
    ],
    [
     63,
-    368.8
+    407.5
    ],
    [
     66,
-    335.6
+    471.4
+   ],
+   [
+    69,
+    402.2
+   ],
+   [
+    72,
+    444.2
+   ],
+   [
+    75,
+    451.8
    ]
   ]
  },
  "log": [
-  "16:46:10.165 INFO  [http-nio-8080-exec-13] ReportService - Report for day 23 rendered",
-  "16:46:10.237 WARN  [http-nio-8080-exec-19] ShopController - GET /categories/77/path not found",
-  "16:46:10.252 WARN  [http-nio-8080-exec-16] ShopController - GET /categories/77/path not found",
-  "16:46:10.253 WARN  [http-nio-8080-exec-23] ShopController - GET /categories/77/path not found",
-  "16:46:10.872 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5008 placed by zoya, total 588, payment pay_659220",
-  "16:46:10.872 INFO  [http-nio-8080-exec-19] OrderService - Order ORD-5002 placed by zoya, total 108, payment pay_996229",
-  "16:46:10.872 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5004 placed by neel, total 269, payment pay_793127",
-  "16:46:10.872 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5006 placed by tara, total 103, payment pay_296653",
-  "16:46:10.872 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5011 placed by vikram, total 229, payment pay_253322",
-  "16:46:10.872 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5005 placed by tara, total 291, payment pay_197441",
-  "16:46:10.959 ERROR [http-nio-8080-exec-14] ShopController - GET /products/search failed with 500",
-  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:721)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:798)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForList(JdbcTemplate.java:937)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 501ms (total=6, active=6, idle=0, waiting=5)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
-  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
-  "16:46:11.383 WARN  [http-nio-8080-exec-11] ShopController - GET /categories/77/path not found",
-  "16:46:11.467 WARN  [http-nio-8080-exec-23] ShopController - GET /categories/77/path not found",
-  "16:46:11.486 WARN  [http-nio-8080-exec-29] ShopController - GET /categories/77/path not found",
-  "16:46:11.558 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5041 placed by asha, total 525, payment pay_393092",
-  "16:46:12.354 INFO  [http-nio-8080-exec-28] OrderService - Order ORD-5084 placed by ishaan, total 95, payment pay_962090",
-  "16:46:12.434 INFO  [http-nio-8080-exec-21] ReportService - Report for day 10 rendered",
-  "16:46:13.148 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-5120 placed by neel, total 223, payment pay_573351",
-  "16:46:13.534 INFO  [http-nio-8080-exec-17] ReportService - Report for day 25 rendered",
-  "16:46:13.563 INFO  [http-nio-8080-exec-25] ReportService - Report for day 22 rendered",
-  "16:46:13.943 INFO  [http-nio-8080-exec-21] OrderService - Order ORD-5168 placed by tara, total 242, payment pay_482213",
-  "16:46:14.718 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5198 placed by ishaan, total 759, payment pay_886984",
-  "16:46:15.626 INFO  [http-nio-8080-exec-29] OrderService - Order ORD-5236 placed by tara, total 233, payment pay_891220",
-  "16:46:16.299 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5284 placed by zoya, total 277, payment pay_323815",
-  "16:46:17.292 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5323 placed by ishaan, total 266, payment pay_336088",
-  "16:46:18.000 INFO  [http-nio-8080-exec-9] ReportService - Report for day 25 rendered",
-  "16:46:18.099 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5353 placed by zoya, total 752, payment pay_012440",
-  "16:46:18.832 INFO  [http-nio-8080-exec-28] ReportService - Report for day 6 rendered",
-  "16:46:18.872 INFO  [http-nio-8080-exec-18] OrderService - Order ORD-5406 placed by neel, total 131, payment pay_223135",
-  "16:46:19.663 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5439 placed by asha, total 446, payment pay_219441",
-  "16:46:20.349 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5486 placed by tara, total 207, payment pay_796677",
-  "16:46:20.588 WARN  [http-nio-8080-exec-29] ShopController - GET /categories/77/path not found",
-  "16:46:21.348 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-5478 placed by tara, total 788, payment pay_348929",
-  "16:46:22.285 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5558 placed by ishaan, total 729, payment pay_473793",
-  "16:46:23.255 INFO  [http-nio-8080-exec-27] OrderService - Order ORD-5608 placed by zoya, total 154, payment pay_987322",
-  "16:46:24.062 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5634 placed by tara, total 787, payment pay_361065",
-  "16:46:24.715 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5687 placed by asha, total 107, payment pay_493125",
-  "16:46:25.451 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5721 placed by ishaan, total 204, payment pay_288706",
-  "16:46:26.265 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5760 placed by neel, total 628, payment pay_202338",
-  "16:46:27.119 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5797 placed by neel, total 101, payment pay_377596",
-  "16:46:27.812 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5835 placed by ishaan, total 498, payment pay_690865",
-  "16:46:28.582 INFO  [http-nio-8080-exec-30] OrderService - Order ORD-5884 placed by ishaan, total 107, payment pay_497891",
-  "16:46:29.293 INFO  [http-nio-8080-exec-25] OrderService - Order ORD-5925 placed by ishaan, total 147, payment pay_894497",
-  "16:46:30.259 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5945 placed by vikram, total 749, payment pay_194749",
-  "16:46:30.777 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...",
-  "16:46:30.780 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.",
-  "16:46:32.770 INFO  [main] ShopApplication - Starting ShopApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/shop.jar started by root in /)",
-  "16:46:32.777 INFO  [main] ShopApplication - No active profile set, falling back to 1 default profile: \"default\"",
-  "16:46:38.342 INFO  [main] ShopApplication - Started ShopApplication in 6.373 seconds (process running for 7.06)",
-  "16:46:39.047 INFO  [http-nio-8080-exec-21] HikariDataSource - HikariPool-1 - Starting...",
-  "16:46:39.132 INFO  [http-nio-8080-exec-21] HikariDataSource - HikariPool-1 - Start completed.",
-  "16:46:39.524 WARN  [http-nio-8080-exec-9] CatalogService - Slow query took 501 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:46:39.531 WARN  [http-nio-8080-exec-18] CatalogService - Slow query took 504 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:46:39.532 WARN  [http-nio-8080-exec-8] CatalogService - Slow query took 510 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:46:39.534 WARN  [http-nio-8080-exec-13] CatalogService - Slow query took 511 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:46:39.536 WARN  [http-nio-8080-exec-19] CatalogService - Slow query took 509 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:46:39.538 WARN  [http-nio-8080-exec-11] CatalogService - Slow query took 516 ms: SELECT id, name FROM products WHERE name LIKE ? || '%' ORDER BY name LIMIT 20",
-  "16:46:39.751 ERROR [http-nio-8080-exec-30] ShopController - POST /orders failed with 500",
-  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:396)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:480)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:490)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:522)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:528)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 502ms (total=2, active=2, idle=0, waiting=17)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
-  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
-  "16:46:39.937 ERROR [http-nio-8080-exec-16] PaymentClient - Payment provider answered 401 for order ORD-5970: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:39.937 ERROR [http-nio-8080-exec-28] PaymentClient - Payment provider answered 401 for order ORD-5971: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:39.937 ERROR [http-nio-8080-exec-15] PaymentClient - Payment provider answered 401 for order ORD-5968: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:39.938 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
+  "17:30:25.461 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5017 placed by asha, total 239, payment pay_252478",
+  "17:30:25.528 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5018 placed by asha, total 242, payment pay_687157",
+  "17:30:25.608 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5019 placed by asha, total 102, payment pay_544048",
+  "17:30:25.610 WARN  [http-nio-8080-exec-2] ShopController - GET /categories/77/path not found",
+  "17:30:25.696 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5020 placed by neel, total 286, payment pay_555490",
+  "17:30:25.772 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5022 placed by ishaan, total 94, payment pay_867104",
+  "17:30:25.803 INFO  [http-nio-8080-exec-9] OrderService - Order ORD-5023 placed by asha, total 296, payment pay_650880",
+  "17:30:25.930 WARN  [http-nio-8080-exec-9] ShopController - GET /categories/77/path not found",
+  "17:30:26.261 WARN  [http-nio-8080-exec-8] ShopController - GET /categories/77/path not found",
+  "17:30:26.413 INFO  [http-nio-8080-exec-6] ReportService - Report for day 21 rendered",
+  "17:30:26.529 WARN  [http-nio-8080-exec-2] ShopController - GET /categories/77/path not found",
+  "17:30:26.605 WARN  [http-nio-8080-exec-4] ShopController - GET /categories/77/path not found",
+  "17:30:26.772 WARN  [http-nio-8080-exec-11] ShopController - GET /categories/77/path not found",
+  "17:30:26.822 INFO  [http-nio-8080-exec-9] ReportService - Report for day 16 rendered",
+  "17:30:26.959 INFO  [http-nio-8080-exec-8] OrderService - Order ORD-5057 placed by zoya, total 474, payment pay_420972",
+  "17:30:27.253 INFO  [http-nio-8080-exec-17] ReportService - Report for day 3 rendered",
+  "17:30:27.747 INFO  [http-nio-8080-exec-2] OrderService - Order ORD-5091 placed by vikram, total 501, payment pay_482431",
+  "17:30:28.441 INFO  [http-nio-8080-exec-10] ReportService - Report for day 19 rendered",
+  "17:30:28.555 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5139 placed by asha, total 241, payment pay_172442",
+  "17:30:29.330 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5183 placed by asha, total 156, payment pay_814274",
+  "17:30:29.975 INFO  [http-nio-8080-exec-13] ReportService - Report for day 28 rendered",
+  "17:30:30.213 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-5219 placed by neel, total 625, payment pay_779324",
+  "17:30:31.123 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5247 placed by asha, total 542, payment pay_206866",
+  "17:30:31.455 INFO  [http-nio-8080-exec-17] ReportService - Report for day 5 rendered",
+  "17:30:31.822 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-5291 placed by zoya, total 603, payment pay_238979",
+  "17:30:32.653 INFO  [http-nio-8080-exec-4] OrderService - Order ORD-5341 placed by ishaan, total 231, payment pay_500131",
+  "17:30:33.448 INFO  [http-nio-8080-exec-13] OrderService - Order ORD-5384 placed by tara, total 149, payment pay_340249",
+  "17:30:34.292 INFO  [http-nio-8080-exec-20] OrderService - Order ORD-5403 placed by asha, total 805, payment pay_427832",
+  "17:30:35.068 INFO  [http-nio-8080-exec-16] OrderService - Order ORD-5457 placed by tara, total 259, payment pay_944243",
+  "17:30:35.838 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5486 placed by ishaan, total 775, payment pay_586738",
+  "17:30:36.636 INFO  [http-nio-8080-exec-15] OrderService - Order ORD-5540 placed by asha, total 251, payment pay_170499",
+  "17:30:37.396 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5567 placed by ishaan, total 500, payment pay_583837",
+  "17:30:38.287 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5591 placed by tara, total 714, payment pay_512619",
+  "17:30:39.121 INFO  [http-nio-8080-exec-11] OrderService - Order ORD-5648 placed by tara, total 757, payment pay_673872",
+  "17:30:39.971 INFO  [http-nio-8080-exec-12] OrderService - Order ORD-5702 placed by vikram, total 822, payment pay_634479",
+  "17:30:40.667 INFO  [http-nio-8080-exec-5] OrderService - Order ORD-5736 placed by tara, total 536, payment pay_632490",
+  "17:30:41.390 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5769 placed by asha, total 499, payment pay_815501",
+  "17:30:42.252 INFO  [http-nio-8080-exec-1] OrderService - Order ORD-5820 placed by tara, total 675, payment pay_466136",
+  "17:30:42.335 WARN  [http-nio-8080-exec-5] ShopController - GET /categories/77/path not found",
+  "17:30:42.916 INFO  [http-nio-8080-exec-7] OrderService - Order ORD-5858 placed by tara, total 105, payment pay_524762",
+  "17:30:43.641 INFO  [http-nio-8080-exec-10] OrderService - Order ORD-5896 placed by neel, total 275, payment pay_825556",
+  "17:30:44.473 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5938 placed by tara, total 232, payment pay_596331",
+  "17:30:45.369 INFO  [http-nio-8080-exec-3] OrderService - Order ORD-5978 placed by zoya, total 202, payment pay_070198",
+  "17:30:46.012 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...",
+  "17:30:46.020 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.",
+  "17:30:49.652 INFO  [main] ShopApplication - Starting ShopApplication v1.0.0 using Java 21.0.13.1 with PID 1 (/shop.jar started by root in /)",
+  "17:30:49.661 INFO  [main] ShopApplication - No active profile set, falling back to 1 default profile: \"default\"",
+  "17:30:59.433 INFO  [main] ShopApplication - Started ShopApplication in 11.26 seconds (process running for 12.738)",
+  "17:30:59.927 INFO  [http-nio-8080-exec-4] HikariDataSource - HikariPool-1 - Starting...",
+  "17:30:59.968 INFO  [http-nio-8080-exec-4] HikariDataSource - HikariPool-1 - Start completed.",
+  "17:31:02.223 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider answered 401 for order ORD-5986: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:02.224 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider answered 401 for order ORD-5992: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:02.224 ERROR [http-nio-8080-exec-26] PaymentClient - Payment provider answered 401 for order ORD-6007: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:02.224 ERROR [http-nio-8080-exec-6] PaymentClient - Payment provider answered 401 for order ORD-6003: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:02.224 ERROR [http-nio-8080-exec-15] PaymentClient - Payment provider answered 401 for order ORD-5996: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:02.225 ERROR [http-nio-8080-exec-19] PaymentClient - Payment provider answered 401 for order ORD-5993: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:02.254 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
   "java.lang.IllegalStateException: Payment provider returned HTTP 401",
   "\tat com.shop.PaymentClient.charge(PaymentClient.java:43)",
   "\tat com.shop.OrderService.place(OrderService.java:55)",
@@ -1058,203 +1075,238 @@
   "\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)",
   "\tat java.base/java.lang.reflect.Method.invoke(Unknown Source)",
   "\tat org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:241)",
-  "16:46:39.938 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:46:39.938 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:46:39.944 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider answered 401 for order ORD-5969: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:39.945 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:46:40.006 ERROR [http-nio-8080-exec-2] PaymentClient - Payment provider answered 401 for order ORD-5974: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:40.007 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
-  "16:46:40.020 ERROR [http-nio-8080-exec-5] PaymentClient - Payment provider answered 401 for order ORD-5972: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:40.043 ERROR [http-nio-8080-exec-1] ShopController - GET /categories/5/path failed with 500",
-  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:721)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:882)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForMap(JdbcTemplate.java:911)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=4, active=4, idle=0, waiting=16)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
-  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
-  "16:46:40.132 ERROR [http-nio-8080-exec-14] ShopController - GET /categories/3/path failed with 500",
-  "org.springframework.jdbc.CannotGetJdbcConnectionException: Failed to obtain JDBC Connection",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.getConnection(DataSourceUtils.java:73)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.execute(JdbcTemplate.java:654)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:721)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.query(JdbcTemplate.java:746)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForObject(JdbcTemplate.java:882)",
-  "\tat org.springframework.jdbc.core.JdbcTemplate.queryForMap(JdbcTemplate.java:911)",
-  "Caused by: java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 500ms (total=4, active=4, idle=0, waiting=16)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.createTimeoutException(HikariPool.java:714)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:184)",
-  "\tat com.zaxxer.hikari.pool.HikariPool.getConnection(HikariPool.java:142)",
-  "\tat com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:127)",
-  "\tat org.springframework.jdbc.datasource.DataSourceUtils.fetchConnection(DataSourceUtils.java:149)",
-  "16:46:40.626 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:46:40.659 ERROR [http-nio-8080-exec-30] PaymentClient - Payment provider answered 401 for order ORD-5986: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:41.151 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
-  "16:46:41.206 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider answered 401 for order ORD-6015: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:41.631 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:46:41.658 ERROR [http-nio-8080-exec-27] PaymentClient - Payment provider answered 401 for order ORD-6029: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:42.119 ERROR [http-nio-8080-exec-19] PaymentClient - Payment provider answered 401 for order ORD-6061: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:42.120 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
-  "16:46:42.672 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:46:42.706 ERROR [http-nio-8080-exec-24] PaymentClient - Payment provider answered 401 for order ORD-6092: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:43.062 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:46:43.091 ERROR [http-nio-8080-exec-22] PaymentClient - Payment provider answered 401 for order ORD-6122: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:43.518 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
-  "16:46:43.648 ERROR [http-nio-8080-exec-17] PaymentClient - Payment provider answered 401 for order ORD-6145: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:44.075 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
-  "16:46:44.116 ERROR [http-nio-8080-exec-6] PaymentClient - Payment provider answered 401 for order ORD-6162: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:44.484 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
-  "16:46:44.556 ERROR [http-nio-8080-exec-27] PaymentClient - Payment provider answered 401 for order ORD-6195: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:44.934 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
-  "16:46:44.965 ERROR [http-nio-8080-exec-10] PaymentClient - Payment provider answered 401 for order ORD-6214: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:45.321 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
-  "16:46:45.343 ERROR [http-nio-8080-exec-1] PaymentClient - Payment provider answered 401 for order ORD-6244: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:45.983 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
-  "16:46:46.057 ERROR [http-nio-8080-exec-28] PaymentClient - Payment provider answered 401 for order ORD-6273: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:46.460 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
-  "16:46:46.556 ERROR [http-nio-8080-exec-26] PaymentClient - Payment provider answered 401 for order ORD-6294: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:46.879 WARN  [http-nio-8080-exec-24] ShopController - GET /categories/77/path not found",
-  "16:46:47.098 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
-  "16:46:47.124 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider answered 401 for order ORD-6316: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:47.887 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:46:47.962 ERROR [http-nio-8080-exec-19] PaymentClient - Payment provider answered 401 for order ORD-6350: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:48.442 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
-  "16:46:48.458 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider answered 401 for order ORD-6369: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:48.943 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
-  "16:46:48.960 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider answered 401 for order ORD-6396: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:49.575 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
-  "16:46:49.593 ERROR [http-nio-8080-exec-16] PaymentClient - Payment provider answered 401 for order ORD-6413: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:50.064 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
-  "16:46:50.084 ERROR [http-nio-8080-exec-7] PaymentClient - Payment provider answered 401 for order ORD-6440: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:50.641 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:46:50.668 ERROR [http-nio-8080-exec-19] PaymentClient - Payment provider answered 401 for order ORD-6469: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:50.826 INFO  [http-nio-8080-exec-21] ReportService - Report for day 4 rendered",
-  "16:46:51.115 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:46:51.127 ERROR [http-nio-8080-exec-2] PaymentClient - Payment provider answered 401 for order ORD-6493: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:51.586 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
-  "16:46:51.609 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider answered 401 for order ORD-6523: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:52.035 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
-  "16:46:52.079 ERROR [http-nio-8080-exec-22] PaymentClient - Payment provider answered 401 for order ORD-6544: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:52.552 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
-  "16:46:52.578 ERROR [http-nio-8080-exec-4] PaymentClient - Payment provider answered 401 for order ORD-6573: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:53.069 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
-  "16:46:53.097 ERROR [http-nio-8080-exec-18] PaymentClient - Payment provider answered 401 for order ORD-6594: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:53.589 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
-  "16:46:53.664 ERROR [http-nio-8080-exec-24] PaymentClient - Payment provider answered 401 for order ORD-6621: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:54.094 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:46:54.139 ERROR [http-nio-8080-exec-19] PaymentClient - Payment provider answered 401 for order ORD-6641: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:54.656 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
-  "16:46:54.681 ERROR [http-nio-8080-exec-13] PaymentClient - Payment provider answered 401 for order ORD-6671: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:55.038 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
-  "16:46:55.056 ERROR [http-nio-8080-exec-27] PaymentClient - Payment provider answered 401 for order ORD-6686: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:55.591 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
-  "16:46:55.616 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider answered 401 for order ORD-6725: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:55.983 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
-  "16:46:56.011 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider answered 401 for order ORD-6747: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:56.397 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
-  "16:46:56.400 ERROR [http-nio-8080-exec-4] PaymentClient - Payment provider answered 401 for order ORD-6773: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:56.819 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
-  "16:46:56.871 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider answered 401 for order ORD-6797: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:57.278 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:46:57.317 ERROR [http-nio-8080-exec-22] PaymentClient - Payment provider answered 401 for order ORD-6819: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:57.766 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
-  "16:46:57.789 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider answered 401 for order ORD-6846: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:58.254 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
-  "16:46:58.347 ERROR [http-nio-8080-exec-15] PaymentClient - Payment provider answered 401 for order ORD-6874: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:58.757 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
-  "16:46:58.859 ERROR [http-nio-8080-exec-6] PaymentClient - Payment provider answered 401 for order ORD-6889: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:59.246 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:46:59.255 ERROR [http-nio-8080-exec-15] PaymentClient - Payment provider answered 401 for order ORD-6913: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:46:59.707 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
-  "16:46:59.779 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider answered 401 for order ORD-6947: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:00.170 WARN  [http-nio-8080-exec-18] ShopController - GET /categories/77/path not found",
-  "16:47:00.235 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
-  "16:47:00.269 ERROR [http-nio-8080-exec-7] PaymentClient - Payment provider answered 401 for order ORD-6971: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:00.699 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
-  "16:47:00.735 ERROR [http-nio-8080-exec-18] PaymentClient - Payment provider answered 401 for order ORD-6992: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:01.083 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:47:01.138 ERROR [http-nio-8080-exec-18] PaymentClient - Payment provider answered 401 for order ORD-7015: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:01.473 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
-  "16:47:01.540 ERROR [http-nio-8080-exec-5] PaymentClient - Payment provider answered 401 for order ORD-7046: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:01.976 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
-  "16:47:02.002 ERROR [http-nio-8080-exec-3] PaymentClient - Payment provider answered 401 for order ORD-7069: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:02.425 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
-  "16:47:02.475 ERROR [http-nio-8080-exec-23] PaymentClient - Payment provider answered 401 for order ORD-7089: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:02.959 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
-  "16:47:02.976 ERROR [http-nio-8080-exec-3] PaymentClient - Payment provider answered 401 for order ORD-7107: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:03.441 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
-  "16:47:03.488 ERROR [http-nio-8080-exec-28] PaymentClient - Payment provider answered 401 for order ORD-7148: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:04.049 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:47:04.103 ERROR [http-nio-8080-exec-5] PaymentClient - Payment provider answered 401 for order ORD-7175: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:04.500 ERROR [http-nio-8080-exec-28] ShopController - POST /orders failed with 500",
-  "16:47:04.540 ERROR [http-nio-8080-exec-4] PaymentClient - Payment provider answered 401 for order ORD-7199: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:05.085 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
-  "16:47:05.105 ERROR [http-nio-8080-exec-3] PaymentClient - Payment provider answered 401 for order ORD-7219: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:05.674 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
-  "16:47:05.738 ERROR [http-nio-8080-exec-16] PaymentClient - Payment provider answered 401 for order ORD-7251: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:06.162 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
-  "16:47:06.189 ERROR [http-nio-8080-exec-11] PaymentClient - Payment provider answered 401 for order ORD-7267: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:06.622 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
-  "16:47:06.651 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider answered 401 for order ORD-7295: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:07.050 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
-  "16:47:07.085 ERROR [http-nio-8080-exec-13] PaymentClient - Payment provider answered 401 for order ORD-7313: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:07.532 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
-  "16:47:07.535 ERROR [http-nio-8080-exec-2] PaymentClient - Payment provider answered 401 for order ORD-7346: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:07.955 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
-  "16:47:08.008 ERROR [http-nio-8080-exec-2] PaymentClient - Payment provider answered 401 for order ORD-7364: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:08.514 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:47:08.536 ERROR [http-nio-8080-exec-5] PaymentClient - Payment provider answered 401 for order ORD-7397: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:08.871 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
-  "16:47:08.904 ERROR [http-nio-8080-exec-29] PaymentClient - Payment provider answered 401 for order ORD-7423: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:09.252 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
-  "16:47:09.329 ERROR [http-nio-8080-exec-23] PaymentClient - Payment provider answered 401 for order ORD-7440: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:09.780 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
-  "16:47:09.807 ERROR [http-nio-8080-exec-27] PaymentClient - Payment provider answered 401 for order ORD-7470: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:10.161 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
-  "16:47:10.229 ERROR [http-nio-8080-exec-26] PaymentClient - Payment provider answered 401 for order ORD-7499: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:10.639 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
-  "16:47:10.691 ERROR [http-nio-8080-exec-13] PaymentClient - Payment provider answered 401 for order ORD-7515: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:11.116 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
-  "16:47:11.137 ERROR [http-nio-8080-exec-27] PaymentClient - Payment provider answered 401 for order ORD-7545: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:11.550 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:47:11.583 ERROR [http-nio-8080-exec-16] PaymentClient - Payment provider answered 401 for order ORD-7574: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:11.982 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
-  "16:47:11.994 ERROR [http-nio-8080-exec-1] PaymentClient - Payment provider answered 401 for order ORD-7598: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:12.494 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:47:12.520 ERROR [http-nio-8080-exec-11] PaymentClient - Payment provider answered 401 for order ORD-7611: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:12.910 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
-  "16:47:12.985 ERROR [http-nio-8080-exec-10] PaymentClient - Payment provider answered 401 for order ORD-7645: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:13.423 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
-  "16:47:13.442 ERROR [http-nio-8080-exec-5] PaymentClient - Payment provider answered 401 for order ORD-7671: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:13.736 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:47:13.819 ERROR [http-nio-8080-exec-3] PaymentClient - Payment provider answered 401 for order ORD-7695: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:14.250 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
-  "16:47:14.290 ERROR [http-nio-8080-exec-18] PaymentClient - Payment provider answered 401 for order ORD-7716: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:14.693 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:47:14.708 ERROR [http-nio-8080-exec-30] PaymentClient - Payment provider answered 401 for order ORD-7736: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:15.185 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
-  "16:47:15.214 ERROR [http-nio-8080-exec-14] PaymentClient - Payment provider answered 401 for order ORD-7769: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:15.627 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
-  "16:47:15.653 ERROR [http-nio-8080-exec-18] PaymentClient - Payment provider answered 401 for order ORD-7789: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:16.107 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
-  "16:47:16.142 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider answered 401 for order ORD-7816: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:16.636 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:47:16.663 ERROR [http-nio-8080-exec-13] PaymentClient - Payment provider answered 401 for order ORD-7847: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:17.135 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
-  "16:47:17.182 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider answered 401 for order ORD-7850: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:17.726 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
-  "16:47:17.766 ERROR [http-nio-8080-exec-13] PaymentClient - Payment provider answered 401 for order ORD-7895: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:18.123 INFO  [http-nio-8080-exec-11] ReportService - Report for day 24 rendered",
-  "16:47:18.190 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
-  "16:47:18.213 ERROR [http-nio-8080-exec-1] PaymentClient - Payment provider answered 401 for order ORD-7921: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
-  "16:47:18.666 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
-  "16:47:18.732 ERROR [http-nio-8080-exec-30] PaymentClient - Payment provider answered 401 for order ORD-7943: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}"
+  "17:31:02.253 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "\tat com.shop.PaymentClient.charge(PaymentClient.java:43)",
+  "\tat com.shop.OrderService.place(OrderService.java:55)",
+  "\tat com.shop.ShopController.order(ShopController.java:33)",
+  "\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)",
+  "\tat java.base/java.lang.reflect.Method.invoke(Unknown Source)",
+  "\tat org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:241)",
+  "17:31:02.253 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:02.254 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:02.253 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:02.254 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:02.341 ERROR [http-nio-8080-exec-24] PaymentClient - Payment provider answered 401 for order ORD-6006: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:02.253 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:03.251 ERROR [http-nio-8080-exec-26] PaymentClient - Payment provider answered 401 for order ORD-6031: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:03.253 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:03.852 ERROR [http-nio-8080-exec-4] PaymentClient - Payment provider answered 401 for order ORD-6059: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:03.853 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:04.653 ERROR [http-nio-8080-exec-4] PaymentClient - Payment provider answered 401 for order ORD-6081: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:04.661 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:05.157 ERROR [http-nio-8080-exec-19] PaymentClient - Payment provider answered 401 for order ORD-6107: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:05.158 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:05.784 ERROR [http-nio-8080-exec-10] PaymentClient - Payment provider answered 401 for order ORD-6136: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:05.785 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:06.563 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider answered 401 for order ORD-6155: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:06.570 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:07.249 ERROR [http-nio-8080-exec-23] PaymentClient - Payment provider answered 401 for order ORD-6180: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:07.253 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:07.912 ERROR [http-nio-8080-exec-22] PaymentClient - Payment provider answered 401 for order ORD-6210: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:07.913 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:08.452 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider answered 401 for order ORD-6224: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:08.453 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:09.094 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider answered 401 for order ORD-6262: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:09.094 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:09.737 ERROR [http-nio-8080-exec-2] PaymentClient - Payment provider answered 401 for order ORD-6287: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:09.738 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:10.418 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider answered 401 for order ORD-6305: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:10.419 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:11.070 ERROR [http-nio-8080-exec-4] PaymentClient - Payment provider answered 401 for order ORD-6338: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:11.070 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:11.551 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider answered 401 for order ORD-6362: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:11.552 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:12.006 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider answered 401 for order ORD-6379: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:12.007 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:12.575 ERROR [http-nio-8080-exec-17] PaymentClient - Payment provider answered 401 for order ORD-6395: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:12.576 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:12.987 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider answered 401 for order ORD-6435: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:12.989 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:13.460 ERROR [http-nio-8080-exec-17] PaymentClient - Payment provider answered 401 for order ORD-6460: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:13.460 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:14.154 ERROR [http-nio-8080-exec-17] PaymentClient - Payment provider answered 401 for order ORD-6492: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:14.155 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:14.689 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider answered 401 for order ORD-6508: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:14.689 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:15.184 ERROR [http-nio-8080-exec-20] PaymentClient - Payment provider answered 401 for order ORD-6529: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:15.185 ERROR [http-nio-8080-exec-20] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:15.740 ERROR [http-nio-8080-exec-19] PaymentClient - Payment provider answered 401 for order ORD-6557: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:15.740 ERROR [http-nio-8080-exec-19] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:16.552 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider answered 401 for order ORD-6592: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:16.552 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:17.149 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider answered 401 for order ORD-6598: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:17.150 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:17.621 ERROR [http-nio-8080-exec-23] PaymentClient - Payment provider answered 401 for order ORD-6613: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:17.622 ERROR [http-nio-8080-exec-23] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:18.159 ERROR [http-nio-8080-exec-10] PaymentClient - Payment provider answered 401 for order ORD-6662: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:18.159 ERROR [http-nio-8080-exec-10] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:18.727 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider answered 401 for order ORD-6679: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:18.727 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:19.299 ERROR [http-nio-8080-exec-3] PaymentClient - Payment provider answered 401 for order ORD-6710: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:19.300 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:19.802 WARN  [http-nio-8080-exec-15] ShopController - GET /categories/77/path not found",
+  "17:31:19.860 ERROR [http-nio-8080-exec-18] PaymentClient - Payment provider answered 401 for order ORD-6738: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:19.860 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:19.947 INFO  [http-nio-8080-exec-7] ReportService - Report for day 28 rendered",
+  "17:31:20.309 ERROR [http-nio-8080-exec-17] PaymentClient - Payment provider answered 401 for order ORD-6756: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:20.310 ERROR [http-nio-8080-exec-17] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:20.721 ERROR [http-nio-8080-exec-16] PaymentClient - Payment provider answered 401 for order ORD-6776: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:20.721 ERROR [http-nio-8080-exec-16] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:21.290 ERROR [http-nio-8080-exec-1] PaymentClient - Payment provider answered 401 for order ORD-6812: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:21.291 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:21.927 ERROR [http-nio-8080-exec-18] PaymentClient - Payment provider answered 401 for order ORD-6835: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:21.928 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:22.572 ERROR [http-nio-8080-exec-13] PaymentClient - Payment provider answered 401 for order ORD-6862: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:22.573 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:23.198 ERROR [http-nio-8080-exec-25] PaymentClient - Payment provider answered 401 for order ORD-6885: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:23.199 ERROR [http-nio-8080-exec-25] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:23.714 ERROR [http-nio-8080-exec-1] PaymentClient - Payment provider answered 401 for order ORD-6911: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:23.715 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:24.363 ERROR [http-nio-8080-exec-1] PaymentClient - Payment provider answered 401 for order ORD-6932: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:24.366 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:25.017 ERROR [http-nio-8080-exec-18] PaymentClient - Payment provider answered 401 for order ORD-6953: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:25.018 ERROR [http-nio-8080-exec-18] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:25.597 ERROR [http-nio-8080-exec-6] PaymentClient - Payment provider answered 401 for order ORD-6981: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:25.597 ERROR [http-nio-8080-exec-6] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:26.116 ERROR [http-nio-8080-exec-11] PaymentClient - Payment provider answered 401 for order ORD-7007: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:26.116 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:26.643 ERROR [http-nio-8080-exec-27] PaymentClient - Payment provider answered 401 for order ORD-7031: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:26.643 ERROR [http-nio-8080-exec-27] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:27.042 ERROR [http-nio-8080-exec-1] PaymentClient - Payment provider answered 401 for order ORD-7056: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:27.042 ERROR [http-nio-8080-exec-1] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:27.723 ERROR [http-nio-8080-exec-5] PaymentClient - Payment provider answered 401 for order ORD-7090: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:27.724 ERROR [http-nio-8080-exec-14] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:28.221 ERROR [http-nio-8080-exec-5] PaymentClient - Payment provider answered 401 for order ORD-7107: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:28.221 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:28.712 ERROR [http-nio-8080-exec-24] PaymentClient - Payment provider answered 401 for order ORD-7121: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:28.712 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:29.212 ERROR [http-nio-8080-exec-24] PaymentClient - Payment provider answered 401 for order ORD-7161: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:29.213 ERROR [http-nio-8080-exec-24] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:29.796 ERROR [http-nio-8080-exec-5] PaymentClient - Payment provider answered 401 for order ORD-7191: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:29.796 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:30.284 ERROR [http-nio-8080-exec-30] PaymentClient - Payment provider answered 401 for order ORD-7209: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:30.284 ERROR [http-nio-8080-exec-30] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:30.758 ERROR [http-nio-8080-exec-21] PaymentClient - Payment provider answered 401 for order ORD-7223: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:30.759 ERROR [http-nio-8080-exec-21] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:31.239 ERROR [http-nio-8080-exec-3] PaymentClient - Payment provider answered 401 for order ORD-7262: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:31.239 ERROR [http-nio-8080-exec-3] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:31.729 ERROR [http-nio-8080-exec-17] PaymentClient - Payment provider answered 401 for order ORD-7285: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:31.730 ERROR [http-nio-8080-exec-7] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:32.080 ERROR [http-nio-8080-exec-11] PaymentClient - Payment provider answered 401 for order ORD-7312: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:32.080 ERROR [http-nio-8080-exec-11] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:32.603 ERROR [http-nio-8080-exec-15] PaymentClient - Payment provider answered 401 for order ORD-7324: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:32.603 ERROR [http-nio-8080-exec-22] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:33.024 ERROR [http-nio-8080-exec-29] PaymentClient - Payment provider answered 401 for order ORD-7359: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:33.024 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:33.559 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider answered 401 for order ORD-7378: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:33.560 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:33.954 ERROR [http-nio-8080-exec-26] PaymentClient - Payment provider answered 401 for order ORD-7411: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:33.954 ERROR [http-nio-8080-exec-26] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:34.495 ERROR [http-nio-8080-exec-2] PaymentClient - Payment provider answered 401 for order ORD-7439: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:34.495 ERROR [http-nio-8080-exec-2] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:34.988 ERROR [http-nio-8080-exec-30] PaymentClient - Payment provider answered 401 for order ORD-7441: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:34.989 ERROR [http-nio-8080-exec-30] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:35.502 ERROR [http-nio-8080-exec-29] PaymentClient - Payment provider answered 401 for order ORD-7480: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:35.502 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:35.601 WARN  [http-nio-8080-exec-25] ShopController - GET /categories/77/path not found",
+  "17:31:35.960 ERROR [http-nio-8080-exec-15] PaymentClient - Payment provider answered 401 for order ORD-7512: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:35.960 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:36.466 ERROR [http-nio-8080-exec-29] PaymentClient - Payment provider answered 401 for order ORD-7535: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:36.466 ERROR [http-nio-8080-exec-29] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:37.019 ERROR [http-nio-8080-exec-15] PaymentClient - Payment provider answered 401 for order ORD-7561: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:37.020 ERROR [http-nio-8080-exec-15] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:37.474 ERROR [http-nio-8080-exec-13] PaymentClient - Payment provider answered 401 for order ORD-7580: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:37.474 ERROR [http-nio-8080-exec-13] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:37.980 ERROR [http-nio-8080-exec-4] PaymentClient - Payment provider answered 401 for order ORD-7615: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:37.981 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:38.600 ERROR [http-nio-8080-exec-4] PaymentClient - Payment provider answered 401 for order ORD-7634: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:38.600 ERROR [http-nio-8080-exec-4] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:39.055 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider answered 401 for order ORD-7662: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:39.055 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:39.643 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider answered 401 for order ORD-7688: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:39.644 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:40.144 ERROR [http-nio-8080-exec-9] PaymentClient - Payment provider answered 401 for order ORD-7713: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:40.144 ERROR [http-nio-8080-exec-9] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:40.602 ERROR [http-nio-8080-exec-5] PaymentClient - Payment provider answered 401 for order ORD-7736: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:40.603 ERROR [http-nio-8080-exec-5] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401",
+  "17:31:41.110 ERROR [http-nio-8080-exec-12] PaymentClient - Payment provider answered 401 for order ORD-7756: {\"error\": \"key_expired\", \"message\": \"This API key is no longer valid\"}",
+  "17:31:41.111 ERROR [http-nio-8080-exec-12] ShopController - POST /orders failed with 500",
+  "java.lang.IllegalStateException: Payment provider returned HTTP 401"
  ],
  "answer": {
   "category": "BAD_CONFIG",
