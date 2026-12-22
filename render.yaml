@@ -1,0 +1,28 @@
+# Render Blueprint: New > Blueprint > pick this repo. Render asks for every value marked "sync: false".
+services:
+  - type: web
+    name: faultline
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /actuator/health
+    autoDeployTrigger: checksPass
+    envVars:
+      - key: DB_URL # jdbc:postgresql://HOST/DBNAME?sslmode=require
+        sync: false
+      - key: DB_USERNAME
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: AI_API_KEY # a Gemini API key from Google AI Studio
+        sync: false
+      - key: AI_BASE_URL
+        value: https://generativelanguage.googleapis.com/v1beta/openai
+      - key: AI_CHAT_MODEL
+        value: gemini-3.5-flash-lite
+      - key: AI_EMBEDDING_MODEL
+        value: gemini-embedding-001
+      - key: AI_REASONING
+        value: low
+      - key: AI_TIMEOUT
+        value: 20s
